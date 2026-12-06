@@ -244,7 +244,7 @@ export const GUIDES = {
       ['Does my general liability cover customer cars?', 'Usually not. General liability normally excludes property in your care, custody or control, which includes cars left for repair. That gap is what garagekeepers fills.'],
       ['How do I get a quote?', 'Text QUOTE to 904-988-5026 and answer six quick questions, or email your current policy’s declarations page to marc.kaelin@coastandmarsh.com.']
     ],
-    related: ['autoLease', 'garagekeepers', 'autoWc'],
+    related: ['autoNewShop', 'autoLease', 'garagekeepers', 'autoWc'],
     cta: AUTO_CTA,
     note: AUTO_NOTE
   },
@@ -307,7 +307,7 @@ export const GUIDES = {
       ['Can I exempt myself as the owner?', 'Corporate officers of a non-construction business can usually elect to be exempt through the Florida Division of Workers’ Compensation. Sole proprietors and partners are generally not counted as employees.'],
       ['Does workers’ comp cover a customer hurt in my shop?', 'No. Workers’ comp covers your employees. A customer injury falls under garage liability.']
     ],
-    related: ['autoRepair', 'garagekeepers'],
+    related: ['autoRepair', 'garagekeepers', 'autoNewShop'],
     cta: AUTO_CTA,
     note: AUTO_NOTE
   },
@@ -362,7 +362,7 @@ export const GUIDES = {
       ['Why did my landlord reject my insurance?', 'Common reasons are a missing additional insured endorsement, the wrong landlord name, limits below the lease, no property or glass coverage, or a wind exclusion.'],
       ['Does my lease require garagekeepers coverage?', 'Some do, especially when customer cars are stored on the landlord’s property. Even when the lease doesn’t, garagekeepers protects the customer cars in your care, which general liability usually excludes.']
     ],
-    related: ['autoRepair', 'garagekeepers', 'autoWc'],
+    related: ['autoRepair', 'autoNewShop', 'garagekeepers', 'autoWc'],
     cta: { ...AUTO_CTA, title: 'Signing a lease or renewing one?', text: 'Text QUOTE to 904-988-5026, or email the lease insurance section to marc.kaelin@coastandmarsh.com.' },
     emailSubject: 'Auto repair shop insurance for my lease',
     note: AUTO_NOTE
@@ -534,7 +534,7 @@ export const GUIDES = {
       ['Can you quote to my franchise agreement?', 'Yes. Send the insurance section of your franchise agreement or operations manual, and we check every limit, rating and endorsement against it before we send the quote. Coast & Marsh is an independent agency and is not affiliated with or endorsed by any franchisor.'],
       ['Do you work with home care agencies across Florida?', 'Yes. Coast & Marsh is an independent agency in Ponte Vedra Beach and works with home care and home health agencies statewide, by phone and email.']
     ],
-    related: ['homeCareAhca', 'homeCareFranchise', 'homeCareAbuse', 'homeCareAuto'],
+    related: ['homeCareAhca', 'homeCareWc', 'homeCareFranchise', 'homeCareAbuse', 'homeCareAuto'],
     cta: HOMECARE_CTA,
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home care agency insurance quote',
@@ -732,7 +732,7 @@ export const GUIDES = {
       ['Does general liability alone satisfy AHCA?', 'No. The statute names both malpractice (professional) liability and general liability, each at $250,000 per claim or more.'],
       ['Can Coast & Marsh help before my AHCA renewal?', 'Yes. Send your renewal month, services, caregiver count and current declarations pages, and we will put your coverage in front of our carriers and have the certificate ready before you file.']
     ],
-    related: ['homeCare', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
+    related: ['homeCare', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
     cta: { ...HOMECARE_CTA, title: 'Renewing your AHCA license soon?', text: 'Tell us your renewal month and services, and we’ll have a certificate ready before you file. Or call or text 904-988-5026.' },
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home health agency insurance for AHCA renewal',
@@ -1008,10 +1008,188 @@ export const GUIDES = {
       ['Can I exempt my employees or helpers?', 'No. Only qualifying officers and LLC members can be exempt. A construction business with one or more employees generally must carry workers’ compensation.'],
       ['What if I get declined for workers’ comp?', 'Declines are common for contractors with no prior coverage. Coast & Marsh works with markets that write new construction accounts and with employee leasing companies, and can put your coverage in front of several of them at once.']
     ],
-    related: ['contractorHub', 'newContractors'],
+    related: ['contractorHub', 'contractorLossRuns', 'newContractors'],
     cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Need a certificate before the job starts?', text: 'Send your trade, exemption certificate and the GC’s requirement, or call or text 904-988-5026.' },
     emailSubject: 'Contractor workers’ comp quote (exempt owner)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Workers’ compensation rules reflect sections 440.02, 440.05 and 440.10, Florida Statutes, and Division of Workers’ Compensation guidance as of November 2026; confirm current rules with the Division. Eligibility, pricing and terms are set by the insurer.'
+  },
+  contractorLossRuns: {
+    kind: 'article',
+    segment: 'contractors',
+    group: 'contractor',
+    date: '2026-12-06',
+    parent: 'contractorHub',
+    path: '/guides/contractor-loss-runs-florida',
+    eyebrow: 'CONTRACTOR INSURANCE',
+    title: 'Loss Runs for Florida Contractors: What They Are and Why Every Quote Asks',
+    metaTitle: 'Contractor Loss Runs in Florida: What They Are and How to Get Them',
+    description: 'What a loss run is, why underwriters ask Florida contractors for three to five years of them, how to request them from your current insurer, how prior claims and declines affect a quote, and what to send so the price reflects your real history.',
+    lead: 'Ask for a better price on contractor insurance and the first thing an underwriter wants is your loss runs. If you don’t send them, many carriers quote on the assumption that your history is worse than it is, or don’t quote at all. Here is what a loss run is, how to get one quickly, and how to use it to your advantage.',
+    sections: [
+      { h: 'What a loss run is', p: [
+        'A loss run is a report from your insurance company that lists every claim filed under your policy for a period of time: the date, a short description, what was paid, what is still reserved for future payments, and whether the claim is open or closed. A clean loss run says “no losses reported” for each policy year.',
+        'You need one for each line of coverage (general liability, workers’ comp, commercial auto, umbrella) and from each insurer you had during the period, because a new carrier only has your history if you give it to them.'
+      ] },
+      { h: 'Why underwriters ask for them', list: [
+        'Claims history is one of the biggest factors in a contractor’s price, often more than revenue or payroll',
+        'Most carriers want three years; many want five for roofing, plumbing, HVAC and other trades with frequent claims',
+        'Without loss runs, an underwriter can’t tell one old fender bender from a pattern of water damage claims',
+        'Some carriers can see prior applications and declines, and will want the loss runs to understand the full story'
+      ], p: ['A request for loss runs isn’t a sign of trouble. It is the normal first step for any contractor quote that isn’t a brand-new business.'] },
+      { h: 'How to get your loss runs', steps: [
+        ['Call or email your current agent', 'Ask for “currently valued loss runs for the last five years, all lines.” If you bought online, request them through the insurer’s customer service or portal.'],
+        ['Ask each prior insurer too', 'If you changed carriers in the last five years, request loss runs from each one. Your current insurer only reports its own policy years.'],
+        ['Check the date', 'Underwriters want loss runs valued within the last 60 to 90 days. An old printout often gets sent back.'],
+        ['Sign a letter of authorization if asked', 'Coast & Marsh can request them for you with a short signed letter, which saves you the phone calls.']
+      ] },
+      { h: 'If you have claims', p: [
+        'Claims don’t automatically mean a high price or a decline. Underwriters look at how often claims happen, how large they were, whether they are closed, and what changed afterward.'
+      ], list: [
+        'Write a short note for each claim: what happened, what it cost and what you changed (new subcontractor agreements, training, a different supplier)',
+        'Show that large claims are closed and the reserves are released',
+        'Separate one-time events, such as a storm, from your day-to-day work',
+        'Be accurate on the application. A “no claims” answer that the loss runs contradict hurts more than the claim itself'
+      ] },
+      { h: 'What to send with your loss runs', list: [
+        'Your current declarations pages for each line',
+        'A short description of the work you actually do, and the share of residential versus commercial jobs',
+        'Revenue and payroll for the last year and an estimate for the next 12 months',
+        'Payroll by job type if you have office staff or sales people who don’t work in the field',
+        'What you pay subcontractors, and whether they carry their own insurance',
+        'Your renewal date'
+      ] },
+      { h: 'How Coast & Marsh helps', p: [
+        'We request the loss runs, read them before any underwriter does, and write the story that goes with them. Then we put your coverage in front of our carriers with the full picture, so the quote you see is one you can count on at binding.'
+      ], link: 'contractorHub' }
+    ],
+    faqs: [
+      ['What is a loss run report?', 'A report from your insurance company listing every claim under your policy for a period of time, with dates, amounts paid, amounts reserved and whether each claim is open or closed.'],
+      ['How many years of loss runs do contractors need?', 'Most carriers ask for three years. Many ask for five for trades with frequent claims, such as roofing, plumbing and HVAC.'],
+      ['How long does it take to get loss runs?', 'Often a few business days, sometimes longer. Request them as soon as you start looking for a new policy, ideally 60 to 90 days before your renewal.'],
+      ['Can my agent request loss runs for me?', 'Yes. Coast & Marsh can request them with a short letter of authorization signed by you.'],
+      ['Will prior claims keep me from getting insured?', 'Usually not. Claims affect the price and which carriers will quote, but a clear explanation of what happened and what changed often matters as much as the claims themselves.'],
+      ['Why did my quote change after I sent loss runs?', 'The first price may have been an estimate based on the application alone. Loss runs show the actual history, so the price can go up or down once the underwriter sees them.']
+    ],
+    related: ['contractorHub', 'contractorExemptWc', 'newContractors'],
+    cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Ready to have your history read the right way?', text: 'Email your declarations pages and any loss runs you have, or call or text 904-988-5026. We can request the rest for you.' },
+    emailSubject: 'Contractor insurance quote (loss runs attached)',
+    note: 'General information only, not a quote or a coverage determination. Underwriting guidelines differ by insurer and trade. Eligibility, pricing and terms are set by the insurer.'
+  },
+  autoNewShop: {
+    kind: 'article',
+    segment: 'autoRepair',
+    date: '2026-12-06',
+    parent: 'autoRepair',
+    path: '/guides/opening-an-auto-repair-shop-florida-insurance-checklist',
+    eyebrow: 'AUTO REPAIR SHOP INSURANCE',
+    title: 'Opening an Auto Repair Shop in Florida: Insurance and Registration Checklist',
+    metaTitle: 'Opening an Auto Repair Shop in Florida: Insurance Checklist',
+    description: 'A step-by-step checklist for opening a new auto repair, tire, body or inspection business in Florida: FDACS motor vehicle repair shop registration under section 559.904, what to insure before you open, what your lease and lenders will ask for, and when to bind.',
+    lead: 'New repair businesses get asked for proof of insurance long before the first customer: by the landlord before you get the keys, by the city for a business tax receipt, and by equipment lenders before they deliver a lift. Here is the order things usually happen in, and what to have in place at each step.',
+    sections: [
+      { h: 'Register with the state', p: [
+        'Section 559.904, Florida Statutes, requires a motor vehicle repair shop to register with the Florida Department of Agriculture and Consumer Services before doing business. Registration is renewed every two years, the fee depends on how many employees perform repairs, and the initial application includes copies of your estimate and invoice forms.',
+        'When you apply for a local business tax receipt, the city or county will ask to see your active registration certificate. Some businesses don’t need to register, such as an individual with no employees and no established place of business, and licensed motor vehicle dealers don’t pay the fee. Check with FDACS if you aren’t sure.'
+      ] },
+      { h: 'A checklist in the order you’ll need it', steps: [
+        ['Before you sign the lease', 'Send the lease’s insurance section to your agent. It sets the minimum liability limit, how the landlord must be named, and whether you need property, glass, business income or an umbrella.'],
+        ['Before you get the keys', 'Bind general or garage liability with the landlord as additional insured, and property coverage for any improvements you are paying for during build-out.'],
+        ['Before equipment arrives', 'Lenders and leasing companies for lifts, alignment machines, diagnostic tools and inspection equipment usually want to be named as loss payee. Add the equipment to your property or inland marine coverage before delivery.'],
+        ['Before the first customer car', 'Add garagekeepers for customer vehicles in your care, sized to the most cars you’ll hold at once, including overnight.'],
+        ['Before your first hire', 'Plan for workers’ comp. A non-construction business in Florida generally needs it at four employees, and many owners buy it with the first hire.'],
+        ['Before you drive for the business', 'Shop-owned vehicles, a tow truck or a mobile service van need commercial auto. Towing needs its own coverage and is priced separately.']
+      ] },
+      { h: 'What new-business underwriters ask', list: [
+        'Your own years of experience in the trade, and where you worked before',
+        'Services you’ll offer: general repair, tires, transmission, body and paint, glass, inspections, towing or vehicle sales',
+        'Projected first-year revenue, employees and payroll',
+        'The building: construction, age, alarms, fencing and whether cars stay inside overnight',
+        'The value of tools, lifts and equipment, and any lender or lessor',
+        'Your opening date and the date the landlord needs proof'
+      ], p: ['A new business with an experienced owner is easier to place than most people expect. Lead with your experience.'] },
+      { h: 'Mobile, inspection and specialty services', p: [
+        'Mobile repair, pre-purchase or fleet inspections, and diagnostic services can each need coverage a standard repair policy doesn’t include, such as errors and omissions for an inspection report, or inland marine for equipment that travels with you. Describe every service up front so nothing is excluded after you bind.'
+      ] },
+      { h: 'How Coast & Marsh helps', p: [
+        'Coast & Marsh is an independent Florida agency, and one contact for everything above. We read your lease, put your coverage in front of our carriers, and line up certificates for the landlord, city and lenders so your opening date doesn’t wait on paperwork.'
+      ], link: 'autoLease' }
+    ],
+    faqs: [
+      ['Do I need to register my auto repair shop in Florida?', 'Yes, in most cases. Section 559.904, Florida Statutes, requires motor vehicle repair shops to register with the Florida Department of Agriculture and Consumer Services before doing business, and to renew every two years.'],
+      ['What insurance do I need before opening a repair shop?', 'Usually garage or general liability and property coverage before you take over the space, garagekeepers before the first customer car, and workers’ comp and commercial auto as you hire and add vehicles. Your lease often sets the exact limits.'],
+      ['Can I get insurance before my shop is open?', 'Yes. Many carriers write new repair businesses, especially when the owner has trade experience. Start 30 to 45 days before the landlord or lender needs proof.'],
+      ['Do I need garagekeepers if I only do mobile repairs?', 'If you never take custody of a customer’s car, you may not. If you tow vehicles back or keep them overnight, you likely do. Tell your agent exactly how the work is done.'],
+      ['Does my equipment lender need to be on my policy?', 'Usually. Lenders and lessors for lifts and diagnostic equipment commonly require being listed as loss payee on the coverage for that equipment.']
+    ],
+    related: ['autoRepair', 'autoLease', 'garagekeepers', 'autoWc'],
+    cta: { ...AUTO_CTA, title: 'Opening a new shop?', text: 'Text QUOTE to 904-988-5026, or email your opening date and lease insurance section to marc.kaelin@coastandmarsh.com.' },
+    emailSubject: 'Insurance for a new auto repair shop',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Registration rules reflect section 559.904, Florida Statutes, as of December 2026; confirm current requirements with FDACS. Eligibility, pricing and terms are set by the insurer.'
+  },
+  homeCareWc: {
+    kind: 'article',
+    segment: 'homeCare',
+    group: 'homecare',
+    date: '2026-12-06',
+    parent: 'homeCare',
+    path: '/guides/workers-comp-for-caregivers-florida',
+    eyebrow: 'HOME CARE AGENCY INSURANCE',
+    title: 'Workers’ Comp for Caregivers in Florida: W-2, 1099 and the Four-Employee Rule',
+    metaTitle: 'Workers’ Comp for Home Care Caregivers in Florida: W-2 vs 1099',
+    description: 'When a Florida home care or home health agency must carry workers’ compensation, how part-time caregivers count toward the four-employee rule, when a caregiver can be an independent contractor, how nurse registries differ under section 400.506, and what auditors look for.',
+    lead: 'Lifting, transfers and driving between visits make caregiving one of the higher-injury jobs in health care. Whether your agency must carry workers’ comp depends on how many employees you have and whether your caregivers are truly employees. Getting that wrong usually shows up at the worst time: after an injury, or at audit.',
+    sections: [
+      { h: 'The four-employee rule', p: [
+        'Under section 440.02, Florida Statutes, a business outside construction generally must carry workers’ compensation once it has four or more employees. Part-time caregivers count the same as full-time ones, so an agency with one office manager and three part-time aides is usually already there.',
+        'Corporate officers of a non-construction business can elect an exemption for themselves, but caregivers can’t be exempted. Most home care franchise agreements, and many referral contracts, require workers’ comp regardless of headcount.'
+      ], link: 'homeCareFranchise' },
+      { h: 'W-2 or 1099: who decides', p: [
+        'Calling a caregiver a contractor doesn’t make them one. For workers’ comp, section 440.02 sets out criteria for an independent contractor outside construction, and at least four generally have to be met. In short, the worker:'
+      ], list: [
+        'Runs a separate business with their own equipment or vehicle',
+        'Has a federal employer identification number, unless a sole proprietor not required to have one',
+        'Is paid through a business entity, not as an individual',
+        'Keeps business bank accounts for business expenses',
+        'Can work for others without an employment application',
+        'Is paid by the job or by bid, not by the hour'
+      ] },
+      { h: 'Where agencies get caught', p: [
+        'A typical caregiver is paid hourly, follows a care plan the agency writes, is supervised and trained by the agency, and has no business entity. That usually reads as an employee. If one of them is hurt lifting a client, the claim can land on the agency even if a 1099 was issued, and the payroll can be added at the workers’ comp audit.'
+      ] },
+      { h: 'Nurse registries are different', p: [
+        'Section 400.506 treats caregivers referred by a licensed nurse registry as independent contractors, not employees of the registry, and says the registry may not monitor, supervise, manage or train them. The registry must tell clients that status in writing.',
+        'That rule applies to nurse registries, not to home health agencies or companion and homemaker providers. A registry that starts scheduling, supervising or training its caregivers can blur the line. Registries still carry their own liability coverage, and many are asked about workers’ comp by referral sources.'
+      ] },
+      { h: 'How the premium works', list: [
+        'Payroll divided by 100, times the rate for the class code that fits your caregivers’ work',
+        'Office and clerical staff are usually rated separately, at a lower rate, when they don’t do field work',
+        'An experience modifier applies once the agency is large enough, based on your claims history',
+        'The policy is priced on estimated payroll and trued up at audit, so report new hires and growth as you go'
+      ] },
+      { h: 'Keeping claims and audits in check', list: [
+        'Train every caregiver on safe transfers and use of gait belts and lifts',
+        'Report injuries the same day and have a light-duty plan',
+        'Keep payroll records split by job type',
+        'Keep certificates of insurance on file for any true contractors you use',
+        'Consider pay-as-you-go billing, which follows each payroll and avoids a large audit bill'
+      ] },
+      { h: 'How Coast & Marsh helps', p: [
+        'We look at how your caregivers are actually hired, paid and supervised, put your workers’ comp in front of our carriers alongside the rest of the C&M Caregiver Package, and keep the payroll estimate close so audit isn’t a surprise. If the standard market declines a new agency, we also look at employee leasing options.'
+      ], link: 'homeCare' }
+    ],
+    faqs: [
+      ['Does a home care agency need workers’ comp in Florida?', 'Generally yes once it has four or more employees, counting part-time caregivers. Franchise agreements and many referral contracts require it sooner.'],
+      ['Can I pay caregivers as 1099 contractors to avoid workers’ comp?', 'Usually not safely. Florida law looks at how the work is actually done. Hourly pay, an agency-written care plan, and agency supervision and training generally point to an employee, whatever the tax form says.'],
+      ['Are nurse registry caregivers independent contractors?', 'Section 400.506, Florida Statutes, treats caregivers referred by a licensed nurse registry as independent contractors rather than registry employees. That rule doesn’t apply to home health agencies or companion and homemaker providers.'],
+      ['Do part-time caregivers count toward the four-employee rule?', 'Yes. Part-time employees count the same as full-time employees.'],
+      ['Can I exempt myself as the agency owner?', 'Corporate officers of a non-construction business can usually elect an exemption for themselves through the Division of Workers’ Compensation. Caregivers and other employees can’t be exempted.'],
+      ['What happens at a workers’ comp audit?', 'The insurer compares your actual payroll to the estimate and bills or refunds the difference. Payments to workers it treats as employees, including some paid on a 1099, can be added.']
+    ],
+    related: ['homeCare', 'homeCareAhca', 'homeCareFranchise', 'homeCareAuto'],
+    cta: { ...HOMECARE_CTA, title: 'Not sure your caregivers are set up right?', text: 'Tell us your caregiver count, how they’re paid and your services, and we’ll quote workers’ comp with the rest of your package. Or call or text 904-988-5026.' },
+    emailItems: EMAIL_QUOTE_HOME_CARE,
+    emailSubject: 'Workers’ comp for my home care agency',
+    note: 'General information only, not legal or tax advice, a quote or a coverage determination. Rules summarized here reflect sections 440.02 and 400.506, Florida Statutes, as of December 2026; confirm your situation with the Division of Workers’ Compensation or an attorney. Eligibility, pricing and terms are set by the insurer.'
   },
   privateClient: { path: '/private-client', title: 'Private client insurance for coastal Florida homes' },
   contractorHub: { path: '/contractor-insurance', title: 'Florida contractor insurance' },
