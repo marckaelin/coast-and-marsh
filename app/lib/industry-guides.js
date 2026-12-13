@@ -759,7 +759,7 @@ export const GUIDES = {
       ] },
       { h: 'How we compare options', list: [
         'We start with what you do, your lease or contracts, and what your current policy actually covers',
-        'We shop standard carriers and, when a risk needs it, specialty surplus lines markets through wholesale partners',
+        'We put your coverage in front of our standard carriers and, when a risk needs it, specialty surplus lines markets through wholesale partners',
         'We show you the differences in coverage, not just the price, before you decide',
         'Once you bind, we issue certificates and handle additional insured requests for landlords and customers'
       ] },
@@ -777,7 +777,7 @@ export const GUIDES = {
       ['What areas do you serve?', 'Ponte Vedra Beach, Nocatee, St. Johns, St. Augustine, the Jacksonville Beaches and the rest of St. Johns and Duval counties, plus businesses anywhere in Florida.'],
       ['What should I send to get a quote?', 'Your current declarations page if you have one, what your business does, your annual sales, number of employees, vehicles, and the insurance section of your lease or any contract that sets requirements.']
     ],
-    related: ['newBusiness', 'contractorHub', 'autoRepair', 'pestControl', 'hempStore'],
+    related: ['newBusiness', 'startupNoHistory', 'productLaunch', 'contractorHub', 'autoRepair', 'pestControl', 'hempStore'],
     cta: LOCAL_CTA,
     note: LOCAL_NOTE
   },
@@ -815,7 +815,7 @@ export const GUIDES = {
       ['When should I buy insurance for a new business?', 'Before you sign a lease, start a job, hire or open to customers. Landlords and customers usually want a certificate of insurance before you start.'],
       ['Do you help new businesses in St. Johns County?', 'Yes. Coast & Marsh is based in Ponte Vedra Beach and works with new businesses in St. Johns County and across Florida.']
     ],
-    related: ['localBusiness', 'newContractors', 'contractorHub'],
+    related: ['localBusiness', 'startupNoHistory', 'productLaunch', 'newContractors', 'contractorHub'],
     cta: { ...LOCAL_CTA, title: 'Starting a business?', text: 'Call or text 904-988-5026 with what you do, your lease and your start date.' },
     note: LOCAL_NOTE
   },
@@ -1070,7 +1070,7 @@ export const GUIDES = {
       ['Will prior claims keep me from getting insured?', 'Usually not. Claims affect the price and which carriers will quote, but a clear explanation of what happened and what changed often matters as much as the claims themselves.'],
       ['Why did my quote change after I sent loss runs?', 'The first price may have been an estimate based on the application alone. Loss runs show the actual history, so the price can go up or down once the underwriter sees them.']
     ],
-    related: ['contractorHub', 'contractorExemptWc', 'newContractors'],
+    related: ['contractorHub', 'contractorPayrollClass', 'contractorExemptWc', 'newContractors'],
     cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Ready to have your history read the right way?', text: 'Email your declarations pages and any loss runs you have, or call or text 904-988-5026. We can request the rest for you.' },
     emailSubject: 'Contractor insurance quote (loss runs attached)',
     note: 'General information only, not a quote or a coverage determination. Underwriting guidelines differ by insurer and trade. Eligibility, pricing and terms are set by the insurer.'
@@ -1190,6 +1190,193 @@ export const GUIDES = {
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Workers’ comp for my home care agency',
     note: 'General information only, not legal or tax advice, a quote or a coverage determination. Rules summarized here reflect sections 440.02 and 400.506, Florida Statutes, as of December 2026; confirm your situation with the Division of Workers’ Compensation or an attorney. Eligibility, pricing and terms are set by the insurer.'
+  },
+  contractorPayrollClass: {
+    kind: 'article',
+    segment: 'contractors',
+    group: 'contractor',
+    date: '2026-12-13',
+    parent: 'contractorHub',
+    path: '/guides/contractor-payroll-class-codes-florida',
+    eyebrow: 'CONTRACTOR INSURANCE',
+    title: 'Contractor Payroll by Class Code: How Florida Contractors Avoid Overpaying for Workers’ Comp',
+    metaTitle: 'Contractor Payroll by Class Code in Florida: Split It Right',
+    description: 'How Florida contractors with field crews, office staff, estimators and dispatchers can classify payroll by trade and duty so workers’ comp and general liability are priced on the work people actually do, and what records hold up at audit.',
+    lead: 'Workers’ compensation is priced on payroll, and every dollar of payroll is assigned to a class code with its own rate. Field trades carry far higher rates than office work. If all of your payroll sits in your highest-rated trade, you are likely paying for risk you don’t have. If it is split without records to back it up, the audit will undo it. Here is how to get it right.',
+    sections: [
+      { h: 'Why the split matters', p: [
+        'Your workers’ comp premium is built from payroll for each class code times that code’s rate. A plumber, an HVAC technician, a dispatcher and a bookkeeper fall in different codes with very different rates, so how payroll is divided changes the price more than almost anything except your claims history.',
+        'Many contractor general liability policies are also rated on payroll or on revenue by type of work, so the same breakdown helps there too.'
+      ] },
+      { h: 'Classify by actual duties, not job titles', list: [
+        'Your business is assigned a main class code based on the work the company does, and employees are generally included in it',
+        'Separate codes for office staff and outside sales are only allowed when the person really meets the definition',
+        'A “project manager” or “estimator” who spends time on job sites usually isn’t clerical, whatever the title says',
+        'A working owner or officer who covers part of the payroll goes in the code for the work they do most of the time, unless they elect an exemption'
+      ] },
+      { h: 'Office and clerical staff', p: [
+        'Under the national rating rules Florida uses, clerical office employees can be rated in the low-cost clerical code only when their duties are limited to office work (records, phones, email, data entry) and their workspace is physically separated from the field operations by walls, floors, counters or similar barriers.'
+      ], list: [
+        'An office in the same building as the warehouse or shop can qualify if the work area is separated',
+        'Someone who answers phones but also loads trucks or runs parts to job sites generally doesn’t qualify',
+        'Dispatchers who stay in the office may qualify; dispatchers who also drive or work in the yard usually won’t',
+        'Keep a short written job description for each office role'
+      ] },
+      { h: 'Splitting one worker between two trades', p: [
+        'Crews that do more than one type of work, such as plumbing and HVAC, can sometimes have one employee’s payroll divided between construction class codes. Under the rating rules, that split is only allowed when your payroll records show the hours or pay for each type of work. Without those records, the auditor puts the payroll in the highest-rated code that applies.'
+      ], list: [
+        'Track hours by type of work on timesheets or in your job-costing software',
+        'Use the same trade categories your policy uses',
+        'Keep the records for each policy period until the audit is closed'
+      ] },
+      { h: 'Subcontractors count too', p: [
+        'Payments to subcontractors who don’t have their own workers’ comp, and who aren’t validly exempt, are usually added to your payroll at audit in the code for the work they did. Collect a current certificate of insurance or exemption from every sub before they start, and keep it with the job file.'
+      ] },
+      { h: 'What happens at audit', p: [
+        'After each policy period, the insurer audits your actual payroll and bills or refunds the difference. Section 440.381, Florida Statutes, requires payroll audits, with physical onsite audits for construction-class policies above a premium threshold set in the law, and requires employers to make the records available. The same section sets a penalty of ten times the premium difference when payroll is understated or employee duties are misrepresented.'
+      ], list: [
+        'Payroll journals and quarterly payroll tax reports',
+        'Timesheets or job-cost reports showing hours by type of work',
+        'Job descriptions for office, sales and dispatch staff',
+        'Subcontractor payments with certificates of insurance or exemptions',
+        'Your general ledger, so the auditor can match total payroll and sub costs'
+      ] },
+      { h: 'How Coast & Marsh helps', p: [
+        'We go through your payroll with you before the application, assign each role to the code that fits the work, and flag splits you can’t support yet. Then we put your coverage in front of our carriers with a payroll breakdown that matches your records, so the audit confirms the estimate instead of rewriting it.'
+      ], link: 'contractorLossRuns' }
+    ],
+    faqs: [
+      ['How is contractor workers’ comp priced in Florida?', 'On payroll. Each employee’s pay is assigned to a class code based on the work, and each code has its own rate per $100 of payroll. Your claims history and any experience modification then adjust the result.'],
+      ['Can office staff be rated separately from field crews?', 'Yes, if their duties are limited to clerical work and their workspace is physically separated from field operations. Anyone who also works in the field, yard or warehouse generally can’t be.'],
+      ['Can I split one employee between two trade codes?', 'Only when your payroll records show the hours or pay for each type of work. Without those records, the payroll goes to the highest-rated code that applies.'],
+      ['Are dispatchers and estimators clerical?', 'It depends on what they actually do. A dispatcher who stays in the office may qualify. An estimator who visits job sites usually doesn’t.'],
+      ['What if my payroll estimate is wrong?', 'The audit corrects it and you are billed or refunded the difference. Updating your estimate mid-term when your crew grows or shrinks avoids a large audit bill.'],
+      ['Do uninsured subcontractors affect my premium?', 'Usually. Payments to subs without their own workers’ comp or a valid exemption are typically added to your payroll at audit.']
+    ],
+    related: ['contractorHub', 'contractorLossRuns', 'contractorExemptWc'],
+    cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Want your payroll split checked before renewal?', text: 'Email your payroll by role, a short description of each job and your current declarations pages, or call or text 904-988-5026.' },
+    emailSubject: 'Contractor workers’ comp: payroll by class code',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Classification rules summarized here reflect the national rating rules used in Florida and section 440.381, Florida Statutes, as of December 2026. The insurer and its auditor make the final classification. Eligibility, pricing and terms are set by the insurer.'
+  },
+  productLaunch: {
+    kind: 'article',
+    segment: 'newBusiness',
+    group: 'local',
+    date: '2026-12-13',
+    parent: 'localBusiness',
+    path: '/guides/new-product-launch-insurance',
+    eyebrow: 'NEW PRODUCT INSURANCE',
+    title: 'Insurance for a New Product Launch: Coverage That Works for You and Your Buyers',
+    metaTitle: 'New Product Launch Insurance: Products Liability Explained',
+    description: 'What a company bringing a new product to market needs: products and completed operations liability, occurrence vs claims-made, additional insured and contract requirements from OEMs and retailers, how sales projections drive rating, and why recall needs its own plan.',
+    lead: 'Bringing a new product to market usually means a buyer, distributor or manufacturing partner asks for proof of insurance before the first order ships. The right program protects you and gives your buyer what their contract requires, without paying for coverage you don’t need yet. Here is what to sort out before launch.',
+    sections: [
+      { h: 'Products and completed operations liability', p: [
+        'General liability policies cover two kinds of risk: injuries that happen while you are operating, and injuries caused by your product after it leaves your hands. The second part, products and completed operations, is the one that matters most for a product company. It usually has its own aggregate limit, separate from the general aggregate.',
+        'Check that the policy doesn’t exclude your product type, and that it covers products you design but have made by someone else.'
+      ] },
+      { h: 'Occurrence or claims-made', grid: [
+        ['Occurrence', 'Covers injuries that happen during the policy period, even if the claim comes years later. Simpler for buyers to accept, and often what contracts ask for.'],
+        ['Claims-made', 'Covers claims first made while the policy is in force, back to a retroactive date. Can be easier to place for new or technical products, but you must keep continuous coverage and may need an extended reporting period (tail) if you stop.']
+      ], p: ['Some new technologies are only available on a claims-made basis at first. If a buyer’s contract says occurrence, ask before you sign whether claims-made with a matching retroactive date will be accepted.'] },
+      { h: 'What OEMs, distributors and retailers ask for', list: [
+        'Specific per-occurrence and products aggregate limits',
+        'Additional insured status for the buyer, often through a vendors endorsement for distributors and retailers',
+        'Primary and non-contributory wording and a waiver of subrogation',
+        'An indemnity clause in the supply agreement, which your insurance may or may not fully back',
+        'Notice of cancellation and a current certificate before the first shipment'
+      ], p: ['Send us the insurance and indemnity sections of the contract early. Some requirements can be met by endorsement; others need to be negotiated before you sign.'] },
+      { h: 'How a new product is rated', p: [
+        'Products liability is usually priced on projected sales, along with what the product is, where it is sold and how it could fail. With no sales history, underwriters rely on your projections and your story.'
+      ], list: [
+        'A realistic first-year sales estimate, by product line if you have more than one',
+        'Where the product will be sold and installed, including outside the United States',
+        'Who designs, manufactures and assembles each part, and the contracts with those suppliers',
+        'Testing, certifications, warnings, labels and instructions',
+        'Warranty terms and how you handle returns and complaints'
+      ] },
+      { h: 'Recall needs its own plan', p: [
+        'Standard general liability policies exclude the cost of recalling or withdrawing your own product. If a defect means pulling units from customers, that cost isn’t covered by products liability. Separate product recall coverage exists for some products. At a minimum, have a written plan: how you would identify affected units, notify buyers and handle replacements.'
+      ] },
+      { h: 'Make suppliers share the risk', list: [
+        'Ask contract manufacturers and component suppliers to carry products liability and name you as additional insured',
+        'Get their certificates before production starts',
+        'Keep records of which supplier made which batch, so a claim can be traced'
+      ] },
+      { h: 'How Coast & Marsh helps', p: [
+        'We read your buyer and supplier contracts, build the submission around your product and projections, and put your coverage in front of our carriers, including specialty markets for new technology. One contact for the whole program, so you can answer the buyer’s insurance questions quickly and ship on time.'
+      ], link: 'newBusiness' }
+    ],
+    faqs: [
+      ['What insurance do I need to launch a new product?', 'At minimum, general liability with products and completed operations coverage. Depending on the product and contracts, you may also need property for inventory and tooling, professional liability for design work, and a plan for recall costs.'],
+      ['Can I get products liability with no sales history?', 'Yes. Underwriters rate a new product on projected sales, the product itself and your testing, supplier contracts and warnings. A clear submission makes a big difference.'],
+      ['Should my products coverage be occurrence or claims-made?', 'Occurrence is simpler and is what many buyers ask for. Claims-made can be easier to place for new technology but needs continuous coverage. Check what your buyer’s contract allows before you sign.'],
+      ['My buyer wants to be an additional insured. Is that normal?', 'Yes. OEMs, distributors and retailers commonly require it, often with primary and non-contributory wording. Send us the contract language so the endorsement matches.'],
+      ['Does products liability cover a recall?', 'Generally no. Standard general liability excludes the cost of recalling your own product. Recall coverage is separate.'],
+      ['When should I buy coverage for a new product?', 'Before the first unit ships, and before you sign a supply or distribution agreement, so the contract’s insurance terms are ones you can meet.']
+    ],
+    related: ['newBusiness', 'startupNoHistory', 'localBusiness'],
+    cta: { ...LOCAL_CTA, title: 'Launching a product?', text: 'Email what the product is, your first-year sales estimate and your buyer’s insurance requirements, or call or text 904-988-5026.' },
+    emailSubject: 'Insurance for a new product launch',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Policy forms differ by insurer; read your policy and contracts for exact terms. Eligibility, pricing and terms are set by the insurer.'
+  },
+  startupNoHistory: {
+    kind: 'article',
+    segment: 'newBusiness',
+    group: 'local',
+    date: '2026-12-13',
+    parent: 'localBusiness',
+    path: '/guides/startup-insurance-no-loss-history',
+    eyebrow: 'NEW BUSINESS INSURANCE',
+    title: 'Startup With No Loss History? What Underwriters Ask and How to Answer',
+    metaTitle: 'Startup Insurance With No Loss History: What Underwriters Ask',
+    description: 'Why a new business with no claims history still gets questions from underwriters, what they look at instead (owner experience, contracts, projections, controls), and what to send so a startup gets a real quote instead of a decline.',
+    lead: 'A brand-new business has no claims, but it also has no track record. Underwriters can’t look at three years of loss runs, so they look at the people, the plan and the paperwork instead. The startups that get the best quotes answer those questions before they are asked.',
+    sections: [
+      { h: 'Why “no losses” isn’t the same as a clean history', p: [
+        'For an established business, loss runs show how the company has actually performed. A startup has none, so the underwriter has to judge risk from everything else. Some carriers require a minimum number of years in business for certain types of work; specialty markets often fill that gap.'
+      ] },
+      { h: 'What underwriters ask instead', grid: [
+        ['The owners’ experience', 'Years in the trade or industry, prior roles, and whether the owners ran or worked for a similar business. A new company led by people with ten years in the field is a different risk from a first-time venture.'],
+        ['What you will actually do', 'A specific description of your work, products or services, and what you won’t do. Vague descriptions get classified in the riskiest category that might apply.'],
+        ['Projections', 'Expected revenue and payroll for the first 12 months, split by type of work if you do more than one thing.'],
+        ['Contracts and customers', 'Who you will work for, and what insurance your leases, customer contracts or supply agreements require.'],
+        ['Licenses and controls', 'Professional or contractor licenses, certifications, safety or quality procedures, and how you vet subcontractors and suppliers.'],
+        ['Prior insurance history', 'Claims, cancellations or declines at the owners’ prior businesses. Application questions often ask about these, so answer them accurately.']
+      ] },
+      { h: 'What to send with a startup application', list: [
+        'A one-page summary: what the business does, who runs it and their experience',
+        'Owner résumés or a short paragraph on each owner’s background',
+        'First-year revenue and payroll estimates, by type of work',
+        'Licenses, certifications and your entity documents',
+        'The insurance sections of any lease or contract you have signed or are about to sign',
+        'Your website, if you have one. Underwriters often look at it, so make sure it describes what you actually do',
+        'Loss runs from an owner’s prior business, if one existed and was clean'
+      ] },
+      { h: 'Mistakes that slow a startup quote', list: [
+        'Listing every service you might someday offer, which pulls in higher-risk classes',
+        'Projections that don’t match the business plan you gave a lender or landlord',
+        'Leaving out an owner’s prior business, then having it surface later',
+        'Waiting until the week a lease or contract starts to ask for a certificate'
+      ] },
+      { h: 'Your first year builds your history', p: [
+        'The first policy year becomes your loss history. Report payroll and revenue accurately at audit, keep certificates from subcontractors and suppliers, and report incidents promptly. At renewal, a clean first year with accurate records gives underwriters what they didn’t have the first time.'
+      ] },
+      { h: 'How Coast & Marsh helps', p: [
+        'We write the startup story underwriters need, built from your experience, plan and contracts, then put your coverage in front of our carriers, including specialty markets that work with new ventures. One contact from the first certificate through your first renewal.'
+      ], link: 'newBusiness' }
+    ],
+    faqs: [
+      ['Can a startup with no loss history get business insurance?', 'Yes. Most small business policies don’t require a track record. Underwriters look at the owners’ experience, your plan and your contracts instead, and specialty markets work with new ventures that standard carriers turn down.'],
+      ['What do underwriters look at for a new business?', 'The owners’ experience, a specific description of the work, first-year revenue and payroll projections, licenses, contracts and any prior claims or declines at the owners’ earlier businesses.'],
+      ['Can I use loss runs from my previous business?', 'If an owner ran a similar business before, its loss runs can help show experience. Send them if the history is clean and relevant.'],
+      ['Why was my startup declined?', 'Often because the description was too broad, the projections didn’t match the work, or the carrier has a minimum years-in-business rule. A clearer submission to a different market frequently gets a quote.'],
+      ['When should a startup buy insurance?', 'Before signing a lease or contract, hiring or opening to customers. Landlords and customers usually want a certificate before you start.']
+    ],
+    related: ['newBusiness', 'newContractors', 'contractorLossRuns', 'productLaunch'],
+    cta: { ...LOCAL_CTA, title: 'Starting a business with no track record?', text: 'Email what you do, the owners’ experience and your first-year estimates, or call or text 904-988-5026.' },
+    emailSubject: 'Startup insurance quote (new business)',
+    note: 'General information only, not a quote or a coverage determination. Underwriting guidelines differ by insurer and type of business. Eligibility, pricing and terms are set by the insurer.'
   },
   privateClient: { path: '/private-client', title: 'Private client insurance for coastal Florida homes' },
   contractorHub: { path: '/contractor-insurance', title: 'Florida contractor insurance' },

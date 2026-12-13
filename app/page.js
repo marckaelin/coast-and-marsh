@@ -112,7 +112,7 @@ export default function Home() {
         <details>
           <summary><span>Auto Repair Shops</span><b>03</b></summary>
           <div className="detailbody">
-            <p>Repair, tire, transmission and body shops need coverage for the work they do and for the customer cars they hold. We shop garage liability, garagekeepers and workers&apos; compensation for Florida shops.</p>
+            <p>Repair, tire, transmission and body shops need coverage for the work they do and for the customer cars they hold. We put garage liability, garagekeepers and workers&apos; compensation for Florida shops in front of our carriers.</p>
             <div className="coverage"><span>Garage Liability</span><span>Garagekeepers</span><span>Workers&apos; Compensation</span><span>Property &amp; Tools</span><span>Business Income</span><span>Umbrella</span></div>
             <p className="small"><a href="/auto-repair-shop-insurance" style={{color:'inherit'}}>Auto repair shop insurance →</a> · <a href="/guides/garage-liability-vs-garagekeepers" style={{color:'inherit'}}>Garage liability vs garagekeepers →</a></p>
           </div>
@@ -130,7 +130,7 @@ export default function Home() {
       <section className="seo-prose" aria-labelledby="at-a-glance" style={{ paddingTop: 56 }}>
         <p className="eyebrow">AT A GLANCE</p>
         <h2 id="at-a-glance" style={{ marginTop: 6 }}>An independent Florida insurance agency</h2>
-        <p>Coast &amp; Marsh Insurance Advisory is an independent agency in Ponte Vedra Beach that works with clients across Florida. Most of our commercial work is contractor insurance: general liability, workers’ compensation, commercial auto, umbrella and builders risk for electricians, roofers, HVAC and plumbing contractors, general contractors and specialty trades. We shop standard carriers and specialty surplus lines markets, so new contracting businesses, contractors moving into Florida and hard-to-place risks have options.</p>
+        <p>Coast &amp; Marsh Insurance Advisory is an independent agency in Ponte Vedra Beach that works with clients across Florida. Most of our commercial work is contractor insurance: general liability, workers’ compensation, commercial auto, umbrella and builders risk for electricians, roofers, HVAC and plumbing contractors, general contractors and specialty trades. We put your coverage in front of our standard carriers and specialty surplus lines markets, so new contracting businesses, contractors moving into Florida and hard-to-place risks have options.</p>
         <p>For coastal households, we review <a href="/private-client">private client coverage</a>: high-value homes, flood, boats, jewelry and art, golf carts and umbrella liability. We also insure auto repair shops, pest control and termite companies, and home care agencies, place boat and yacht insurance, and review coverage for smoke shop, CBD and hemp businesses. You work directly with Marc Kaelin, a licensed Florida agent (license G330108).</p>
         <p><a href="/contractor-insurance">Contractor insurance</a> · <a href="/contractor-insurance/new-contractors">New contractors</a> · <a href="/auto-repair-shop-insurance">Auto repair shops</a> · <a href="/pest-control-insurance">Pest control</a> · <a href="/home-care-agency-insurance">Home care agencies</a> · <a href="/hemp-cbd-store-insurance">Hemp and CBD</a> · <a href="/boat-insurance">Boat insurance</a> · <a href="/private-client">Private client</a> · <a href="/about">About us</a> · <a href="/faq">FAQ</a></p>
       </section>

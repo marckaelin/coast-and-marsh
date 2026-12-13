@@ -20,7 +20,7 @@ export const SMOKE_ASKS = [
 
 export const SMOKE_FAQS = [
   ['Why won’t my regular insurer cover my smoke shop?', 'Many standard business insurers exclude or decline stores that sell hemp-derived THC, kratom or vape products because of products liability and changing regulation. These stores are usually placed with specialty (surplus lines) markets that review the product mix.'],
-  ['Can you insure a store that sells Delta-8 or Delta-9 THC products?', 'We can shop it with specialty markets that review these stores. Whether a market will quote, and on what terms, depends on what you sell and how much of your sales it makes up. Ask an attorney what is legal for your store to sell.'],
+  ['Can you insure a store that sells Delta-8 or Delta-9 THC products?', 'We can put it in front of specialty markets that review these stores. Whether a market will quote, and on what terms, depends on what you sell and how much of your sales it makes up. Ask an attorney what is legal for your store to sell.'],
   ['What happens to my insurance after December 11, 2026?', 'The federal definition of hemp changes on that date, and many insurers are adding exclusions or asking new questions at renewal. Check your products liability wording before then. Our readiness guide walks through it step by step.'],
   ['Do you insure kratom retailers?', 'We can review them. Kratom narrows the list of markets, so expect more questions about suppliers, labeling and share of sales.'],
   ['My policy was non-renewed. Can you help?', 'Often. Send the non-renewal notice and your current declarations page if you have it, and we will see which specialty markets will look at the store.'],
