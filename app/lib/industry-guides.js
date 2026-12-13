@@ -759,7 +759,7 @@ export const GUIDES = {
       ] },
       { h: 'How we compare options', list: [
         'We start with what you do, your lease or contracts, and what your current policy actually covers',
-        'We shop standard carriers and, when a risk needs it, specialty surplus lines markets through wholesale partners',
+        'We put your coverage in front of our standard carriers and, when a risk needs it, specialty surplus lines markets through wholesale partners',
         'We show you the differences in coverage, not just the price, before you decide',
         'Once you bind, we issue certificates and handle additional insured requests for landlords and customers'
       ] },

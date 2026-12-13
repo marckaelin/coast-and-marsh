@@ -40,7 +40,7 @@ const faqs = [
   ['My insurer non-renewed my boat. Can you help?', 'Often, yes. Non-renewals in Florida usually follow a storm claim, a change in mooring or an insurer pulling back from the coast. Send us the non-renewal notice and your current declarations page if you have it, and we will see which marine markets will look at the boat.'],
   ['Can I insure an older boat?', 'Usually. Many insurers ask for a recent marine survey on boats over a certain age, typically 15 to 25 years, and some limit hull coverage to actual cash value. A clean survey opens up more options.'],
   ['I am a first-time boat owner. Will insurers write me?', 'Yes, though some prefer experienced owners for larger or faster boats. A boating safety course and an honest description of how you will use the boat help.'],
-  ['Can you insure a high-performance or high-horsepower boat?', 'We can shop it. Speed, horsepower and value narrow the list of insurers, so these boats are placed with marine specialists rather than standard home-and-auto carriers.'],
+  ['Can you insure a high-performance or high-horsepower boat?', 'We can put it in front of our marine carriers. Speed, horsepower and value narrow the list of insurers, so these boats are placed with marine specialists rather than standard home-and-auto carriers.'],
   ['How do I find out what mine would cost?', 'Use the free estimator for a rough range in about two minutes, then ask us for a real number. We will gather the details and approach insurers on your behalf.']
 ];
 
@@ -60,7 +60,7 @@ export default function BoatInsurance() {
     <section className="yc-intro">
       <p className="eyebrow">FLORIDA BOAT &amp; YACHT INSURANCE</p>
       <h1>Florida boat insurance, including the boats other insurers pass on.</h1>
-      <p>Older boats, high-horsepower center consoles, first-time owners, boats kept in a wet slip through hurricane season and boats non-renewed after a storm are hard to place in Florida. Coast &amp; Marsh, an independent agency in Ponte Vedra Beach, shops the marine insurers that will look at them and tells you quickly whether there is a fit. Call or text <a href="tel:+19049885026">904-988-5026</a> or email <a href="mailto:marc.kaelin@coastandmarsh.com?subject=Boat%20insurance%20quote">marc.kaelin@coastandmarsh.com</a> with the year, make, length and where the boat is kept.</p>
+      <p>Older boats, high-horsepower center consoles, first-time owners, boats kept in a wet slip through hurricane season and boats non-renewed after a storm are hard to place in Florida. Coast &amp; Marsh, an independent agency in Ponte Vedra Beach, puts them in front of the marine insurers that will look at them and tells you quickly whether there is a fit. Call or text <a href="tel:+19049885026">904-988-5026</a> or email <a href="mailto:marc.kaelin@coastandmarsh.com?subject=Boat%20insurance%20quote">marc.kaelin@coastandmarsh.com</a> with the year, make, length and where the boat is kept.</p>
     </section>
 
     <section className="seo-prose">
