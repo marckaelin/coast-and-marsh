@@ -78,6 +78,7 @@ ${homeCare.map(line).join('\n')}
 
 ## About
 
+- [Our clients: reviews and recent work](${u('/clients')})
 - [About Coast & Marsh](${u('/about')})
 - [All guides by industry](${u('/guides')})
 - [Frequently asked questions](${u('/faq')})
