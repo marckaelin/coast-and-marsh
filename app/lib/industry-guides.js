@@ -534,7 +534,7 @@ export const GUIDES = {
       ['Can you quote to my franchise agreement?', 'Yes. Send the insurance section of your franchise agreement or operations manual, and we check every limit, rating and endorsement against it before we send the quote. Coast & Marsh is an independent agency and is not affiliated with or endorsed by any franchisor.'],
       ['Do you work with home care agencies across Florida?', 'Yes. Coast & Marsh is an independent agency in Ponte Vedra Beach and works with home care and home health agencies statewide, by phone and email.']
     ],
-    related: ['homeCareFlGuidelines', 'homeCareAhca', 'homeCareWc', 'homeCareFranchise', 'homeCareAbuse', 'homeCareAuto'],
+    related: ['homeCareFlGuidelines', 'homeCareTxGuidelines', 'homeCareAhca', 'homeCareWc', 'homeCareFranchise', 'homeCareAbuse', 'homeCareAuto'],
     cta: HOMECARE_CTA,
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home care agency insurance quote',
@@ -1256,11 +1256,82 @@ export const GUIDES = {
       ['Can a companion agency provide personal care?', 'Florida’s definitions in section 400.462 say a companion or homemaker may not provide hands-on personal care. Talk to AHCA about licensure before adding it, and tell your insurer.'],
       ['When does a Florida home care business need workers’ comp?', 'Outside construction, generally once it has four or more employees, including part-time caregivers. Franchise agreements and contracts often require it sooner.']
     ],
-    related: ['homeCare', 'homeCareAhca', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
+    related: ['homeCare', 'homeCareTxGuidelines', 'homeCareAhca', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
     cta: { ...HOMECARE_CTA, title: 'Need a certificate for AHCA, a franchisor or a contract?', text: 'Tell us your license type, services and deadline, and we’ll put your coverage in front of our carriers. Or call or text 904-988-5026.' },
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home care insurance quote (Florida)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Statute references reflect the 2026 Florida Statutes (sections 400.462, 400.471, 400.506, 400.509, 400.512 and Chapter 440) as read in December 2026; AHCA rules may add requirements, so confirm with AHCA. Eligibility, pricing and terms are set by the insurer.'
+  },
+  homeCareTxGuidelines: {
+    kind: 'article',
+    segment: 'homeCare',
+    group: 'homecare',
+    date: '2026-12-18',
+    parent: 'homeCare',
+    path: '/guides/texas-home-care-insurance-requirements',
+    eyebrow: 'HOME CARE AGENCY INSURANCE',
+    title: 'Texas Home Care Insurance Requirements: HCSSA Licensing, Workers’ Comp and What Contracts Ask For',
+    metaTitle: 'Texas Home Care Agency (HCSSA) Insurance Requirements (2026)',
+    description: 'What Texas law requires a home and community support services agency (HCSSA) to carry, what it doesn’t, how workers’ comp works in a state where it is optional, and what payers and referral partners usually ask for. Based on Texas Health and Safety Code Chapter 142 and Labor Code Chapter 406.',
+    lead: 'Texas licenses home care agencies as home and community support services agencies, or HCSSAs, through Texas Health and Human Services (HHSC). Chapter 142 of the Health and Safety Code doesn’t set a dollar amount of liability insurance for the license, and Texas is one of the few states where most private employers can choose not to carry workers’ comp. That makes the insurance decisions yours, and your contracts’. Here is how it fits together.',
+    sections: [
+      { h: 'Do you need an HCSSA license?', p: [
+        'Under section 142.001, Health and Safety Code, an HCSSA is a person who provides home health, hospice, habilitation or personal assistance services for pay in a client’s residence or independent living environment. When you apply through HHSC, you pick one or more service categories, such as personal assistance services (PAS), licensed home health services, licensed and certified home health services, or hospice.'
+      ], grid: [
+        ['Personal assistance services (PAS)', 'Routine, ongoing help with activities of daily living, such as bathing, dressing and personal care. This is the category most non-medical home care agencies apply for.'],
+        ['Home health and hospice', 'Nursing, therapy and other health services in the home, and hospice care. These categories require a supervising nurse and more training before the initial survey.'],
+        ['Companion and chore only', 'Section 142.003(a)(15) exempts sitter-companion services and chore or household services that do not involve personal care. Once you add personal care, the exemption no longer fits. Confirm with HHSC before you start.']
+      ] },
+      { h: 'What the license requires, and what it doesn’t', p: [
+        'We read all of Chapter 142 and found no requirement to carry a set amount of liability or malpractice insurance, or to post a surety bond, to get or keep an HCSSA license. An applicant must show it has sufficient financial resources to provide the services (section 142.004). HHSC’s rules in Title 26, Chapter 558 of the Texas Administrative Code set the operating standards; confirm with HHSC whether anything in those rules or your program contracts adds an insurance requirement for your situation.',
+        'What the rules do require is screening: HHSC’s training for new agencies points to criminal history checks and searches of the nurse aide registry and employee misconduct registry for unlicensed staff, volunteers and contractors with client contact. Underwriters ask about exactly these procedures.'
+      ] },
+      { h: 'Workers’ comp is optional in Texas, with strings attached', p: [
+        'Under Labor Code section 406.002, most private employers may choose whether to carry workers’ compensation. An employer that doesn’t, often called a non-subscriber, has three obligations and one big exposure:'
+      ], list: [
+        'Notify the Texas Department of Insurance, Division of Workers’ Compensation in writing that you don’t carry coverage (section 406.004)',
+        'Tell each new hire whether you carry coverage, post a notice at work, and tell employees within 15 days if that changes (section 406.005)',
+        'If an employee sues over a work injury, you can’t defend by saying the employee was partly at fault, assumed the risk, or was hurt by a co-worker (section 406.033)',
+        'Lifting and transfers make caregiver back injuries common, so going without coverage puts those lawsuits squarely on the agency'
+      ], link: 'homeCareWc' },
+      { h: 'No state minimum doesn’t mean no insurance', p: [
+        'Most Texas agencies still carry a full package, because the people who send them clients set requirements. Before you buy, collect the insurance language from each of these and buy to the highest requirement:'
+      ], list: [
+        'Medicaid managed care organizations and other payer contracts',
+        'Franchise agreements and operations manuals',
+        'Hospitals, senior living communities and referral partners',
+        'Office leases',
+        'Private-pay clients or families who ask for a certificate'
+      ], link: 'homeCareFranchise' },
+      { h: 'Coverage Texas home care agencies usually carry', grid: [
+        ['General and professional liability', 'Injury or damage in a client’s home, and claims about the care itself, such as a fall during a transfer.'],
+        ['Abuse and molestation', 'Often excluded or sublimited on general liability, so it has to be added on purpose.'],
+        ['Hired and non-owned auto', 'Covers the agency’s liability when caregivers drive their own cars for work.'],
+        ['Workers’ comp or a non-subscriber plan', 'Either a workers’ comp policy, or for non-subscribers, coverage built for the lawsuit exposure described above. Franchise agreements and some contracts require workers’ comp regardless.'],
+        ['Client theft (third-party crime) bond', 'Pays when a caregiver steals from a client. Not the same as a license or surety bond.'],
+        ['Cyber', 'Client health and payment records make home care a target, and many contracts ask for it.']
+      ], link: 'homeCareAbuse' },
+      { h: 'Need proof of insurance by a date?', steps: [
+        ['First', 'Send us your entity name, HCSSA service categories, counties, start date and any contract or franchise requirement. New with no history is fine.'],
+        ['Next', 'We put your coverage in front of our carriers and come back with options and what each one needs to bind.'],
+        ['Before your deadline', 'Bind, get the certificate, and send it to the payer, franchisor or referral source that asked for it.']
+      ] },
+      { h: 'How Coast & Marsh helps in Texas', p: [
+        'Coast & Marsh is an independent agency based in Florida and licensed in Texas as a nonresident agent. We work by phone and email, match coverage to your service categories and every contract that sets a requirement, and keep one contact for the whole package.'
+      ], link: 'homeCare' }
+    ],
+    faqs: [
+      ['Does Texas require liability insurance for a home care license?', 'We found no dollar insurance requirement in Chapter 142, Health and Safety Code, for an HCSSA license. Applicants must show sufficient financial resources (section 142.004). Confirm with HHSC whether its rules or your program contracts add a requirement.'],
+      ['Do I need an HCSSA license for companion or sitter services in Texas?', 'Section 142.003(a)(15) exempts sitter-companion services and chore or household services that do not involve personal care. Personal care such as bathing or dressing generally falls under personal assistance services, which requires a license. Confirm with HHSC before you start.'],
+      ['Is workers’ comp required for a Texas home care agency?', 'Most private employers in Texas may choose whether to carry it (Labor Code section 406.002). Employers without it must notify the Division of Workers’ Compensation and their employees, and lose key defenses if an injured employee sues (sections 406.004, 406.005 and 406.033). Franchise agreements and some contracts require it.'],
+      ['What background checks do Texas HCSSAs run?', 'HHSC’s training for new agencies points to criminal history checks and searches of the nurse aide registry and employee misconduct registry for unlicensed staff, volunteers and contractors who have client contact.'],
+      ['Can Coast & Marsh insure a Texas home care agency?', 'Yes. Coast & Marsh holds a Texas nonresident license and works with agencies by phone and email. Send your service categories, caregiver count, revenue and any contract requirements to get started.']
+    ],
+    related: ['homeCare', 'homeCareFlGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
+    cta: { ...HOMECARE_CTA, title: 'Need a certificate for a Texas payer, franchisor or contract?', text: 'Tell us your HCSSA service categories, caregiver count and deadline, and we’ll put your coverage in front of our carriers. Or call or text 904-988-5026.' },
+    emailItems: EMAIL_QUOTE_HOME_CARE,
+    emailSubject: 'Home care insurance quote (Texas)',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Statute references reflect Texas Health and Safety Code Chapter 142 and Labor Code Chapter 406 as read in December 2026; HHSC rules (26 TAC Chapter 558) and contracts may add requirements, so confirm with HHSC and the Texas Department of Insurance. Eligibility, pricing and terms are set by the insurer.'
   },
   contractorPayrollClass: {
     kind: 'article',
