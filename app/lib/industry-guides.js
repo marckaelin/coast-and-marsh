@@ -534,7 +534,7 @@ export const GUIDES = {
       ['Can you quote to my franchise agreement?', 'Yes. Send the insurance section of your franchise agreement or operations manual, and we check every limit, rating and endorsement against it before we send the quote. Coast & Marsh is an independent agency and is not affiliated with or endorsed by any franchisor.'],
       ['Do you work with home care agencies across Florida?', 'Yes. Coast & Marsh is an independent agency in Ponte Vedra Beach and works with home care and home health agencies statewide, by phone and email.']
     ],
-    related: ['homeCareAhca', 'homeCareWc', 'homeCareFranchise', 'homeCareAbuse', 'homeCareAuto'],
+    related: ['homeCareFlGuidelines', 'homeCareAhca', 'homeCareWc', 'homeCareFranchise', 'homeCareAbuse', 'homeCareAuto'],
     cta: HOMECARE_CTA,
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home care agency insurance quote',
@@ -732,7 +732,7 @@ export const GUIDES = {
       ['Does general liability alone satisfy AHCA?', 'No. The statute names both malpractice (professional) liability and general liability, each at $250,000 per claim or more.'],
       ['Can Coast & Marsh help before my AHCA renewal?', 'Yes. Send your renewal month, services, caregiver count and current declarations pages, and we will put your coverage in front of our carriers and have the certificate ready before you file.']
     ],
-    related: ['homeCare', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
+    related: ['homeCare', 'homeCareFlGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
     cta: { ...HOMECARE_CTA, title: 'Renewing your AHCA license soon?', text: 'Tell us your renewal month and services, and we’ll have a certificate ready before you file. Or call or text 904-988-5026.' },
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home health agency insurance for AHCA renewal',
@@ -1190,6 +1190,77 @@ export const GUIDES = {
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Workers’ comp for my home care agency',
     note: 'General information only, not legal or tax advice, a quote or a coverage determination. Rules summarized here reflect sections 440.02 and 400.506, Florida Statutes, as of December 2026; confirm your situation with the Division of Workers’ Compensation or an attorney. Eligibility, pricing and terms are set by the insurer.'
+  },
+  homeCareFlGuidelines: {
+    kind: 'article',
+    segment: 'homeCare',
+    group: 'homecare',
+    date: '2026-12-18',
+    parent: 'homeCare',
+    path: '/guides/florida-home-care-insurance-requirements',
+    eyebrow: 'HOME CARE AGENCY INSURANCE',
+    title: 'Florida Home Care Insurance Requirements: Home Health, Nurse Registry and Companion Care',
+    metaTitle: 'Florida Home Care Insurance Requirements by License Type (2026)',
+    description: 'What Florida law requires a home health agency, a nurse registry and a companion or homemaker provider to carry, what it doesn’t, and what contracts and referral sources usually ask for instead. Based on Chapter 400, Part III, Florida Statutes (2026).',
+    lead: 'Florida regulates home care in three ways: home health agencies are licensed, nurse registries are licensed, and companion and homemaker providers register with AHCA. Only one of the three has an insurance minimum written into its statute. The other two still get asked for proof of insurance, just by clients, contracts and referral sources instead of the state. Here is how it breaks down, and what to have in place before someone asks for a certificate.',
+    sections: [
+      { h: 'Which type of provider are you?', grid: [
+        ['Home health agency (licensed)', 'Provides home health services such as skilled nursing, therapy and home health aide care. Licensed by AHCA under section 400.471, Florida Statutes.'],
+        ['Nurse registry (licensed)', 'Refers nurses, certified nursing assistants, home health aides, companions and homemakers to clients as independent contractors. Licensed by AHCA under section 400.506.'],
+        ['Companion or homemaker provider (registered)', 'Provides companionship, sitting, housekeeping, meal preparation and errands, but not home health services. Registers with AHCA under section 400.509. Under the definitions in section 400.462, a companion or homemaker may not provide hands-on personal care.']
+      ] },
+      { h: 'What the statutes require, side by side', grid: [
+        ['Home health agency', 'Malpractice insurance and liability insurance of at least $250,000 per claim, with proof sent to AHCA with the initial license application and with every renewal (section 400.471(3)).'],
+        ['Nurse registry', 'Section 400.506 sets no dollar insurance minimum that we found. Referred caregivers are treated as independent contractors, not employees of the registry (section 400.506(6)(d)). Confirm with AHCA whether its nurse registry rules add a requirement for your situation.'],
+        ['Companion or homemaker', 'Section 400.509 sets no insurance or bond requirement that we found. Registrants must verify the work history of people who go into clients’ homes. Confirm current requirements with AHCA.'],
+        ['All three', 'Level 2 background screening for employees and contractors (section 400.512). Workers’ comp under Chapter 440 once you have four or more employees, counting part-time staff.']
+      ], link: 'homeCareAhca' },
+      { h: 'Home health: insurance comes before the license', p: [
+        'Because proof of coverage goes in with the initial license application, a new home health agency has to buy professional and general liability before it is licensed and before it has any revenue or claims history. Plan for it: underwriters will ask about the owners’ clinical and management experience, the services you plan to offer, projected visits or revenue, and your hiring and supervision procedures.',
+        'The $250,000 per claim figure is the licensing floor. Most agencies carry more because the contracts they want to sign ask for more.'
+      ], link: 'startupNoHistory' },
+      { h: 'No state minimum doesn’t mean no insurance', p: [
+        'Nurse registries and companion and homemaker providers aren’t held to a statutory dollar limit, but the people who send them work usually set one. Before you buy, collect the insurance language from each of these and buy to the highest requirement:'
+      ], list: [
+        'Franchise agreements and operations manuals',
+        'Medicaid managed care plans, VA community care and other payer contracts',
+        'Hospitals, senior living communities and referral partners',
+        'Office leases',
+        'Private-pay clients or families who ask for a certificate'
+      ] },
+      { h: 'Coverage Florida home care providers usually carry', grid: [
+        ['General and professional liability', 'Injury or damage in a client’s home, and claims about the care itself. A companion or homemaker provider still needs professional liability, since a fall during a visit is often alleged to be a care failure.'],
+        ['Abuse and molestation', 'Often excluded or sublimited on general liability, so it has to be added on purpose.'],
+        ['Hired and non-owned auto', 'Covers the agency’s liability when caregivers drive their own cars for work, including running errands or driving clients.'],
+        ['Workers’ compensation', 'Required under Chapter 440 once you reach four employees outside construction; franchise agreements often require it sooner.'],
+        ['Client theft (third-party crime) bond', 'Pays when a caregiver steals from a client. Not the same thing as a license or surety bond.'],
+        ['Cyber', 'Client health and payment records make home care a target, and many contracts now ask for it.']
+      ], link: 'homeCareAbuse' },
+      { h: 'Nurse registries: the independent contractor question', p: [
+        'Section 400.506 deems a referred caregiver an independent contractor, not an employee of the registry, and requires the registry to tell the client so. Because the statute says that applies “under any chapter,” registries generally don’t carry workers’ comp for referred caregivers; confirm your setup with an attorney or the Division of Workers’ Compensation. It also means the caregiver’s own insurance, and the registry’s own liability coverage for its referral and screening work, both matter. A registry that starts supervising, scheduling like an employer or training its caregivers can blur that line.'
+      ], link: 'homeCareWc' },
+      { h: 'Changing what you offer? Tell your insurer first', p: [
+        'Companions and homemakers may not provide hands-on personal care under Florida’s definitions. If you plan to add bathing, dressing, transfers or other personal care, talk to AHCA about which license fits first, and tell your agent before the first visit. Policies are rated on the services you described, and a claim from a service you didn’t disclose is where coverage disputes start.'
+      ] },
+      { h: 'Need proof of insurance by a date?', steps: [
+        ['Day 1', 'Send us your entity name, services, counties, start date and any contract or license requirement. New with no history is fine.'],
+        ['Next', 'We put your coverage in front of our carriers and come back with options and what each one needs to bind.'],
+        ['Before your deadline', 'Bind, get the certificate, and send it to AHCA, the franchisor or the referral source that asked for it.']
+      ] }
+    ],
+    faqs: [
+      ['Does Florida require insurance for a home care agency?', 'It depends on the license. A licensed home health agency must carry malpractice and liability insurance of at least $250,000 per claim and send proof to AHCA (section 400.471(3), Florida Statutes). Sections 400.506 (nurse registries) and 400.509 (companion and homemaker providers) set no dollar insurance minimum that we found; confirm with AHCA.'],
+      ['Do companion and homemaker services need liability insurance in Florida?', 'Section 400.509 doesn’t set an insurance requirement, but franchise agreements, payer contracts, referral partners and many private clients ask for general and professional liability, and often abuse and molestation and a client theft bond.'],
+      ['Do nurse registries need insurance in Florida?', 'Section 400.506 doesn’t set a dollar insurance minimum that we found. Most registries carry their own general and professional liability because referral sources and contracts require it. Confirm current AHCA rules for your registry.'],
+      ['Do I need insurance before AHCA issues a home health license?', 'Yes. Section 400.471(3) requires proof of coverage with the initial license application, so the policy has to be in place before licensure.'],
+      ['Can a companion agency provide personal care?', 'Florida’s definitions in section 400.462 say a companion or homemaker may not provide hands-on personal care. Talk to AHCA about licensure before adding it, and tell your insurer.'],
+      ['When does a Florida home care business need workers’ comp?', 'Outside construction, generally once it has four or more employees, including part-time caregivers. Franchise agreements and contracts often require it sooner.']
+    ],
+    related: ['homeCare', 'homeCareAhca', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
+    cta: { ...HOMECARE_CTA, title: 'Need a certificate for AHCA, a franchisor or a contract?', text: 'Tell us your license type, services and deadline, and we’ll put your coverage in front of our carriers. Or call or text 904-988-5026.' },
+    emailItems: EMAIL_QUOTE_HOME_CARE,
+    emailSubject: 'Home care insurance quote (Florida)',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Statute references reflect the 2026 Florida Statutes (sections 400.462, 400.471, 400.506, 400.509, 400.512 and Chapter 440) as read in December 2026; AHCA rules may add requirements, so confirm with AHCA. Eligibility, pricing and terms are set by the insurer.'
   },
   contractorPayrollClass: {
     kind: 'article',
