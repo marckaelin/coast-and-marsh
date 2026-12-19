@@ -43,7 +43,7 @@ export default function About() {
       <p>You deal with Marc directly, from the first email to the certificate of insurance. Outside the office he is a father of four daughters who enjoys tennis, follows just about every sport and loves to cook.</p>
 
       <h2>Where we work</h2>
-      <p>All of Florida. The office is in Ponte Vedra Beach in Northeast Florida, and everything from quote to policy can be handled by phone and email.</p>
+      <p>All of Florida, plus Texas and Alabama, where Marc holds nonresident licenses. The office is in Ponte Vedra Beach in Northeast Florida, and everything from quote to policy can be handled by phone and email, wherever your business is.</p>
 
       <h2>Contact</h2>
       <p>Call or text <a href="tel:+19049885026">{SITE.phoneDisplay}</a>, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>, or use the <a href="/contractor-insurance#review">contractor quote form</a>. Common questions are answered on the <a href="/faq">FAQ page</a>.</p>

@@ -15,7 +15,7 @@ export default function GuidePage({ id }) {
   const g = GUIDES[id];
   const url = `${SITE.url}${g.path}`;
   const main = g.kind === 'service'
-    ? { '@type': 'Service', name: g.title, serviceType: g.serviceType, url, provider: { '@id': `${SITE.url}/#agency` }, areaServed: { '@type': 'State', name: 'Florida' }, description: g.description }
+    ? { '@type': 'Service', name: g.title, serviceType: g.serviceType, url, provider: { '@id': `${SITE.url}/#agency` }, areaServed: { '@type': 'State', name: g.state || 'Florida' }, description: g.description }
     : { '@type': 'Article', headline: g.title, description: g.description, datePublished: g.date, dateModified: g.date, author: { '@id': `${SITE.url}/#marc-kaelin` }, publisher: { '@id': `${SITE.url}/#agency` }, mainEntityOfPage: url };
   const schema = {
     '@context': 'https://schema.org',
@@ -67,7 +67,7 @@ export default function GuidePage({ id }) {
         <h2>Related pages</h2>
         <ul>{related.map((r) => <li key={r.path}><a href={r.path}>{r.title}</a></li>)}</ul>
       </>}
-      <p>Coast &amp; Marsh is an independent Florida insurance agency in Ponte Vedra Beach serving {g.group === 'private' ? 'households and businesses' : 'businesses'} statewide. Call or text <a href="tel:+19049885026">{SITE.phoneDisplay}</a> or email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+      <p>Coast &amp; Marsh is an independent Florida insurance agency in Ponte Vedra Beach serving {g.state ? `${g.state} businesses by phone and email` : `${g.group === 'private' ? 'households and businesses' : 'businesses'} statewide`}. Call or text <a href="tel:+19049885026">{SITE.phoneDisplay}</a> or email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
       <p className="coverage-note">{g.note}</p>
     </section>
     <SiteFooter />

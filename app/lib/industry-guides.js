@@ -739,6 +739,87 @@ export const GUIDES = {
     note: 'General information only, not legal advice, a quote or a coverage determination. Statute references reflect the 2026 Florida Statutes (sections 400.471, 400.506, 400.509 and Chapter 440); confirm current requirements with AHCA. Eligibility, pricing and terms are set by the insurer.'
   },
   // ---------- Local and new business ----------
+  texasHub: {
+    kind: 'service',
+    segment: 'newBusiness',
+    group: 'local',
+    state: 'Texas',
+    serviceType: 'Business insurance',
+    path: '/texas-business-insurance',
+    eyebrow: 'TEXAS',
+    title: 'Business Insurance for Texas Contractors, Home Care Agencies and Service Businesses',
+    metaTitle: 'Texas Business Insurance Agent: Contractors, Home Care, Trades',
+    description: 'Independent insurance agent licensed in Texas (nonresident) for contractors and trades, home care agencies, pest control and other service businesses: general liability, workers’ comp or non-subscriber options, commercial auto and umbrella, handled by phone and email.',
+    lead: 'Coast & Marsh is an independent agency based in Florida. Marc Kaelin is licensed in Texas as a nonresident agent, so we place coverage for Texas businesses the same way we do for Florida ones: by phone and email, with standard carriers and, when a risk needs it, specialty surplus lines markets.',
+    sections: [
+      { h: 'Who we work with in Texas', grid: [
+        ['Contractors and trades', 'Plumbers, electricians, A/C contractors, remodelers and specialty trades, from new LLCs to established crews. Texas licenses trades through separate boards, so we match your certificate to what your board and your general contractors ask for.'],
+        ['Home care agencies', 'HCSSA-licensed home care and personal assistance agencies, plus companion and sitter services. See our guide to Texas home care insurance requirements.'],
+        ['Pest control and lawn care', 'Structural pest control and lawn and ornamental businesses that need general liability with pesticide coverage and errors and omissions for inspection work.'],
+        ['Other service businesses', 'Cleaning, auto repair and other small businesses signing a lease or a customer contract with insurance requirements.']
+      ] },
+      { h: 'Workers’ comp works differently in Texas', p: [
+        'Most private employers in Texas can choose whether to carry workers’ compensation (Labor Code section 406.002). Employers who don’t carry it are called non-subscribers. They must notify the Texas Department of Insurance, Division of Workers’ Compensation and their employees, and they lose key defenses if an injured employee sues (sections 406.004, 406.005 and 406.033).',
+        'In practice, many Texas contractors carry it anyway because general contractors, public entities and franchise agreements require it. We’ll quote workers’ comp, and talk through the trade-offs if you are weighing non-subscription.'
+      ] },
+      { h: 'How it works', list: [
+        'Send what you do, where you work, payroll or employee count, vehicles, and any contract or license insurance requirement',
+        'We put your coverage in front of our carriers and specialty markets and compare coverage, not just price',
+        'You sign and pay electronically, and the carrier bills you directly',
+        'We issue certificates and handle additional insured requests for your general contractors, landlords and customers'
+      ] }
+    ],
+    faqs: [
+      ['Can a Florida agency insure my Texas business?', 'Yes. Marc Kaelin holds a Texas nonresident insurance license, which lets him place coverage for Texas businesses. Everything from quote to certificate is handled by phone and email.'],
+      ['Is workers’ comp required in Texas?', 'For most private employers, no. Texas lets employers choose (Labor Code section 406.002), but non-subscribers must give notice and lose important defenses in injury lawsuits. Many contracts require it, so check yours first.'],
+      ['What should I send to get a quote?', 'A short description of your work, your Texas license type if you have one, annual revenue, payroll or employee count, vehicles, your current declarations page if handy, and the insurance section of any contract or lease that sets requirements.'],
+      ['Do you work with new Texas businesses?', 'Yes. Startups and newly licensed contractors are a large part of what we do. Some carriers won’t quote a business with no history, so we go to the ones that will.']
+    ],
+    related: ['homeCareTxGuidelines', 'homeCare', 'contractorHub', 'pestControl', 'startupNoHistory', 'alabamaHub'],
+    cta: { short: 'Call for a quote', label: 'Call or text 904-988-5026', href: 'tel:+19049885026', title: 'Want your Texas business insurance reviewed?', text: 'Call or text 904-988-5026, or email what you do and any contract insurance requirement to marc.kaelin@coastandmarsh.com.' },
+    emailSubject: 'Business insurance quote (Texas)',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Texas workers’ comp references reflect Labor Code Chapter 406 as read in December 2026; licensing boards and contracts may add requirements. Eligibility, pricing and terms are set by the insurer.'
+  },
+  alabamaHub: {
+    kind: 'service',
+    segment: 'newBusiness',
+    group: 'local',
+    state: 'Alabama',
+    serviceType: 'Business insurance',
+    path: '/alabama-business-insurance',
+    eyebrow: 'ALABAMA',
+    title: 'Business Insurance for Alabama Contractors, Home Care Agencies and Pest Control Companies',
+    metaTitle: 'Alabama Business Insurance Agent: Contractors, Home Care, Pest Control',
+    description: 'Independent insurance agent licensed in Alabama (nonresident) for contractors and trades, home care and home health agencies, pest control and other service businesses: general liability, workers’ comp, commercial auto and umbrella, handled by phone and email.',
+    lead: 'Coast & Marsh is an independent agency based in Florida. Marc Kaelin is licensed in Alabama as a nonresident agent, so we place coverage for Alabama businesses by phone and email, with standard carriers and, when a risk needs it, specialty surplus lines markets.',
+    sections: [
+      { h: 'Who we work with in Alabama', grid: [
+        ['Contractors and trades', 'General contractors, subcontractors, home builders and specialty trades, from new LLCs to established crews. We match your certificate to what your licensing board, general contractors and project owners require.'],
+        ['Home care and home health agencies', 'Home health, hospice, personal care and companion agencies. See our guide to Alabama home care insurance requirements.'],
+        ['Pest control companies', 'Pest and termite companies that need liability and errors and omissions coverage at the amounts the state permit requires, with the certificate filed on the state form.'],
+        ['Other service businesses', 'Cleaning, auto repair and other small businesses signing a lease or a customer contract with insurance requirements.']
+      ] },
+      { h: 'Workers’ comp in Alabama', p: [
+        'Alabama generally requires employers with five or more employees, counting part-time workers, to carry workers’ compensation. Construction contracts often require it regardless of headcount, and subcontractors without it can end up on the general contractor’s audit. Confirm your situation with the Alabama Department of Workforce.'
+      ] },
+      { h: 'How it works', list: [
+        'Send what you do, where you work, payroll or employee count, vehicles, and any contract or license insurance requirement',
+        'We put your coverage in front of our carriers and specialty markets and compare coverage, not just price',
+        'You sign and pay electronically, and the carrier bills you directly',
+        'We issue certificates and handle additional insured requests for your general contractors, landlords and customers'
+      ] }
+    ],
+    faqs: [
+      ['Can a Florida agency insure my Alabama business?', 'Yes. Marc Kaelin holds an Alabama nonresident insurance license, which lets him place coverage for Alabama businesses. Everything from quote to certificate is handled by phone and email.'],
+      ['When is workers’ comp required in Alabama?', 'Generally once you have five or more employees, including part-time. Many construction and franchise contracts require it sooner. Confirm with the Alabama Department of Workforce.'],
+      ['What should I send to get a quote?', 'A short description of your work, your Alabama license or permit type, annual revenue, payroll or employee count, vehicles, your current declarations page if handy, and the insurance section of any contract or lease that sets requirements.'],
+      ['Do you work with new Alabama businesses?', 'Yes. Startups and newly licensed contractors are a large part of what we do. Some carriers won’t quote a business with no history, so we go to the ones that will.']
+    ],
+    related: ['homeCareAlGuidelines', 'homeCare', 'contractorHub', 'pestControl', 'startupNoHistory', 'texasHub'],
+    cta: { short: 'Call for a quote', label: 'Call or text 904-988-5026', href: 'tel:+19049885026', title: 'Want your Alabama business insurance reviewed?', text: 'Call or text 904-988-5026, or email what you do and any contract insurance requirement to marc.kaelin@coastandmarsh.com.' },
+    emailSubject: 'Business insurance quote (Alabama)',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Workers’ comp and licensing requirements change and depend on your situation; confirm with the Alabama Department of Workforce and your licensing board. Eligibility, pricing and terms are set by the insurer.'
+  },
   localBusiness: {
     kind: 'service',
     segment: 'newBusiness',
@@ -1327,7 +1408,7 @@ export const GUIDES = {
       ['What background checks do Texas HCSSAs run?', 'HHSC’s training for new agencies points to criminal history checks and searches of the nurse aide registry and employee misconduct registry for unlicensed staff, volunteers and contractors who have client contact.'],
       ['Can Coast & Marsh insure a Texas home care agency?', 'Yes. Coast & Marsh holds a Texas nonresident license and works with agencies by phone and email. Send your service categories, caregiver count, revenue and any contract requirements to get started.']
     ],
-    related: ['homeCare', 'homeCareFlGuidelines', 'homeCareAlGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
+    related: ['homeCare', 'homeCareFlGuidelines', 'homeCareAlGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise', 'texasHub'],
     cta: { ...HOMECARE_CTA, title: 'Need a certificate for a Texas payer, franchisor or contract?', text: 'Tell us your HCSSA service categories, caregiver count and deadline, and we’ll put your coverage in front of our carriers. Or call or text 904-988-5026.' },
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home care insurance quote (Texas)',
@@ -1392,7 +1473,7 @@ export const GUIDES = {
       ['Can I serve Alabama Medicaid waiver clients without a license?', 'Waiver services have their own provider requirements. For example, personal care under the Elderly and Disabled waiver must be provided by staff of a certified home health agency or another agency approved by the Alabama Medicaid Agency, supervised by a licensed nurse. Confirm with the Alabama Medicaid Agency and the waiver’s operating agency.'],
       ['Can Coast & Marsh insure an Alabama home care agency?', 'Yes. Coast & Marsh holds an Alabama nonresident license and works with agencies by phone and email. Send your provider type, caregiver count, revenue and any contract requirements to get started.']
     ],
-    related: ['homeCare', 'homeCareFlGuidelines', 'homeCareTxGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
+    related: ['homeCare', 'homeCareFlGuidelines', 'homeCareTxGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise', 'alabamaHub'],
     cta: { ...HOMECARE_CTA, title: 'Need a certificate for an Alabama payer, franchisor or contract?', text: 'Tell us your provider type, caregiver count and deadline, and we’ll put your coverage in front of our carriers. Or call or text 904-988-5026.' },
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home care insurance quote (Alabama)',
