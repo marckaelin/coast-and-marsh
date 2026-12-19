@@ -534,7 +534,7 @@ export const GUIDES = {
       ['Can you quote to my franchise agreement?', 'Yes. Send the insurance section of your franchise agreement or operations manual, and we check every limit, rating and endorsement against it before we send the quote. Coast & Marsh is an independent agency and is not affiliated with or endorsed by any franchisor.'],
       ['Do you work with home care agencies across Florida?', 'Yes. Coast & Marsh is an independent agency in Ponte Vedra Beach and works with home care and home health agencies statewide, by phone and email.']
     ],
-    related: ['homeCareFlGuidelines', 'homeCareTxGuidelines', 'homeCareAhca', 'homeCareWc', 'homeCareFranchise', 'homeCareAbuse', 'homeCareAuto'],
+    related: ['homeCareFlGuidelines', 'homeCareTxGuidelines', 'homeCareAlGuidelines', 'homeCareAhca', 'homeCareWc', 'homeCareFranchise', 'homeCareAbuse', 'homeCareAuto'],
     cta: HOMECARE_CTA,
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home care agency insurance quote',
@@ -1256,7 +1256,7 @@ export const GUIDES = {
       ['Can a companion agency provide personal care?', 'Florida’s definitions in section 400.462 say a companion or homemaker may not provide hands-on personal care. Talk to AHCA about licensure before adding it, and tell your insurer.'],
       ['When does a Florida home care business need workers’ comp?', 'Outside construction, generally once it has four or more employees, including part-time caregivers. Franchise agreements and contracts often require it sooner.']
     ],
-    related: ['homeCare', 'homeCareTxGuidelines', 'homeCareAhca', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
+    related: ['homeCare', 'homeCareTxGuidelines', 'homeCareAlGuidelines', 'homeCareAhca', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
     cta: { ...HOMECARE_CTA, title: 'Need a certificate for AHCA, a franchisor or a contract?', text: 'Tell us your license type, services and deadline, and we’ll put your coverage in front of our carriers. Or call or text 904-988-5026.' },
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home care insurance quote (Florida)',
@@ -1327,11 +1327,76 @@ export const GUIDES = {
       ['What background checks do Texas HCSSAs run?', 'HHSC’s training for new agencies points to criminal history checks and searches of the nurse aide registry and employee misconduct registry for unlicensed staff, volunteers and contractors who have client contact.'],
       ['Can Coast & Marsh insure a Texas home care agency?', 'Yes. Coast & Marsh holds a Texas nonresident license and works with agencies by phone and email. Send your service categories, caregiver count, revenue and any contract requirements to get started.']
     ],
-    related: ['homeCare', 'homeCareFlGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
+    related: ['homeCare', 'homeCareFlGuidelines', 'homeCareAlGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
     cta: { ...HOMECARE_CTA, title: 'Need a certificate for a Texas payer, franchisor or contract?', text: 'Tell us your HCSSA service categories, caregiver count and deadline, and we’ll put your coverage in front of our carriers. Or call or text 904-988-5026.' },
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home care insurance quote (Texas)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Statute references reflect Texas Health and Safety Code Chapter 142 and Labor Code Chapter 406 as read in December 2026; HHSC rules (26 TAC Chapter 558) and contracts may add requirements, so confirm with HHSC and the Texas Department of Insurance. Eligibility, pricing and terms are set by the insurer.'
+  },
+  homeCareAlGuidelines: {
+    kind: 'article',
+    segment: 'homeCare',
+    group: 'homecare',
+    date: '2026-12-19',
+    parent: 'homeCare',
+    path: '/guides/alabama-home-care-insurance-requirements',
+    eyebrow: 'HOME CARE AGENCY INSURANCE',
+    title: 'Alabama Home Care Insurance Requirements: Home Health, Hospice, Non-Medical Care and Workers’ Comp',
+    metaTitle: 'Alabama Home Care Agency Insurance Requirements (2026)',
+    description: 'What Alabama requires of home health agencies, hospices and non-medical home care providers, where insurance requirements actually come from, and how the five-employee workers’ comp rule applies to caregivers. Based on ADPH, SHPDA and Alabama Department of Workforce sources (2026).',
+    lead: 'Alabama regulates home care differently from Florida and Texas. The State Board of Health doesn’t license home health agencies at all, hospices are licensed, and non-medical companion and sitter services have no state license that we found. None of those paths sets a dollar amount of liability insurance. The requirements come from Medicare and Medicaid participation, payer and franchise contracts, referral partners and the workers’ comp law. Here is how it fits together.',
+    sections: [
+      { h: 'Which type of provider are you?', grid: [
+        ['Home health agency', 'Skilled nursing, therapy and home health aide care. The Alabama Department of Public Health (ADPH) says home health agencies are not required to be licensed by the State Board of Health, but may apply for Medicare and Medicaid certification. A new agency generally goes through the Certificate of Need process at the State Health Planning and Development Agency (SHPDA), which approves new providers county by county based on need. Confirm with SHPDA before you plan a start date.'],
+        ['Hospice', 'Licensed by the State Board of Health under Alabama Administrative Code Chapter 420-5-17. Licenses run by calendar year and expire December 31 unless renewed, with a separate license for each location that has its own staff and patients.'],
+        ['Non-medical home care (companion, sitter, homemaker, personal care)', 'We found no state license for private-pay non-medical home care in Alabama. Agencies that want to serve Medicaid waiver clients must meet the requirements of the waiver and sign a provider agreement with the operating agency. Confirm with ADPH and the Alabama Medicaid Agency for your services.']
+      ] },
+      { h: 'What the state requires, and what it doesn’t', p: [
+        'We found no Alabama statute or rule that sets a minimum amount of general or professional liability insurance, or a surety bond, for a home health agency, a hospice or a non-medical home care business. That is different from Florida, where a home health agency must show at least $250,000 per claim to get its license.',
+        'Medicaid waiver programs set their own provider standards. For example, the Elderly and Disabled waiver rules (Chapter 560-X-36) require personal care workers to be employed by a certified home health agency or another agency approved by the Alabama Medicaid Agency and supervised by a licensed nurse. The waiver document and your provider agreement may add insurance requirements, so read them before you buy.'
+      ], link: 'homeCareFlGuidelines' },
+      { h: 'Workers’ comp: the five-employee rule', p: [
+        'The Alabama Department of Workforce says employers that regularly employ fewer than five employees, full-time or part-time and including corporate officers, are generally not required to carry workers’ compensation. Once you regularly have five or more, coverage is required.',
+        'Part-time caregivers count toward the five, so a small agency can cross the line quickly. Franchise agreements, payer contracts and referral partners often ask for workers’ comp before the state does. Caregiver work involves lifting and transfers, so even below five employees it is worth pricing out.'
+      ], link: 'homeCareWc' },
+      { h: 'Where your insurance requirements really come from', p: [
+        'Because the state doesn’t set a dollar minimum, the people who send you clients do. Collect the insurance language from each of these and buy to the highest requirement:'
+      ], list: [
+        'Medicaid waiver provider agreements and managed care or payer contracts',
+        'Franchise agreements and operations manuals',
+        'Hospitals, senior living communities and other referral partners',
+        'Office leases',
+        'Private-pay clients or families who ask for a certificate'
+      ], link: 'homeCareFranchise' },
+      { h: 'Coverage Alabama home care providers usually carry', grid: [
+        ['General and professional liability', 'Injury or damage in a client’s home, and claims about the care itself, such as a fall during a transfer. Non-medical agencies need professional liability too, since a fall during a visit is often alleged to be a care failure.'],
+        ['Abuse and molestation', 'Often excluded or sublimited on general liability, so it has to be added on purpose.'],
+        ['Hired and non-owned auto', 'Covers the agency’s liability when caregivers drive their own cars for work, including errands and client transportation. Alabama Medicaid’s rules for personal care transportation also expect the attendant to hold a valid Alabama driver’s license and carry their own auto insurance as state law requires.'],
+        ['Workers’ compensation', 'Required at five or more regular employees, counting part-time staff. Contracts often require it sooner.'],
+        ['Client theft (third-party crime) bond', 'Pays when a caregiver steals from a client. Not the same as a license or surety bond.'],
+        ['Cyber', 'Client health and payment records make home care a target, and many contracts ask for it.']
+      ], link: 'homeCareAbuse' },
+      { h: 'Need proof of insurance by a date?', steps: [
+        ['First', 'Send us your entity name, provider type (home health, hospice or non-medical), counties, start date and any waiver, payer or franchise requirement. New with no history is fine.'],
+        ['Next', 'We put your coverage in front of our carriers and come back with options and what each one needs to bind.'],
+        ['Before your deadline', 'Bind, get the certificate, and send it to the payer, franchisor or referral source that asked for it.']
+      ], link: 'startupNoHistory' },
+      { h: 'How Coast & Marsh helps in Alabama', p: [
+        'Coast & Marsh is an independent agency based in Florida and licensed in Alabama as a nonresident agent. We work by phone and email, match coverage to your services and every contract that sets a requirement, and keep one contact for the whole package.'
+      ], link: 'homeCare' }
+    ],
+    faqs: [
+      ['Does Alabama require a license for a home care agency?', 'It depends on the type. ADPH says home health agencies are not required to be licensed by the State Board of Health, though a new agency generally needs a Certificate of Need from SHPDA and may seek Medicare and Medicaid certification. Hospices are licensed by the State Board of Health. We found no state license for private-pay non-medical home care; confirm with ADPH.'],
+      ['Does Alabama require liability insurance for home care?', 'We found no Alabama statute or rule that sets a minimum liability insurance amount for home health, hospice or non-medical home care. Medicaid waiver agreements, payer and franchise contracts, referral partners and leases usually do, so check each one.'],
+      ['When does an Alabama home care agency need workers’ comp?', 'Generally once it regularly employs five or more people, counting part-time employees and corporate officers, according to the Alabama Department of Workforce. Contracts and franchise agreements often require it sooner.'],
+      ['Can I serve Alabama Medicaid waiver clients without a license?', 'Waiver services have their own provider requirements. For example, personal care under the Elderly and Disabled waiver must be provided by staff of a certified home health agency or another agency approved by the Alabama Medicaid Agency, supervised by a licensed nurse. Confirm with the Alabama Medicaid Agency and the waiver’s operating agency.'],
+      ['Can Coast & Marsh insure an Alabama home care agency?', 'Yes. Coast & Marsh holds an Alabama nonresident license and works with agencies by phone and email. Send your provider type, caregiver count, revenue and any contract requirements to get started.']
+    ],
+    related: ['homeCare', 'homeCareFlGuidelines', 'homeCareTxGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
+    cta: { ...HOMECARE_CTA, title: 'Need a certificate for an Alabama payer, franchisor or contract?', text: 'Tell us your provider type, caregiver count and deadline, and we’ll put your coverage in front of our carriers. Or call or text 904-988-5026.' },
+    emailItems: EMAIL_QUOTE_HOME_CARE,
+    emailSubject: 'Home care insurance quote (Alabama)',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Based on ADPH Health Provider Standards descriptions, Alabama Administrative Code Chapters 410-2-4 (SHPDA), 420-5-17 (Hospices) and 560-X-36 (Elderly and Disabled waiver), and Alabama Department of Workforce workers’ compensation guidance, as read in December 2026. Waiver documents, provider agreements and contracts may add requirements, so confirm with ADPH, SHPDA and the Alabama Medicaid Agency. Eligibility, pricing and terms are set by the insurer.'
   },
   contractorPayrollClass: {
     kind: 'article',
