@@ -1089,7 +1089,7 @@ export const GUIDES = {
       ['Can I exempt my employees or helpers?', 'No. Only qualifying officers and LLC members can be exempt. A construction business with one or more employees generally must carry workers’ compensation.'],
       ['What if I get declined for workers’ comp?', 'Declines are common for contractors with no prior coverage. Coast & Marsh works with markets that write new construction accounts and with employee leasing companies, and can put your coverage in front of several of them at once.']
     ],
-    related: ['contractorHub', 'contractorLossRuns', 'newContractors'],
+    related: ['contractorHub', 'contractorLossRuns', 'newContractors', 'contractorFirstJob'],
     cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Need a certificate before the job starts?', text: 'Send your trade, exemption certificate and the GC’s requirement, or call or text 904-988-5026.' },
     emailSubject: 'Contractor workers’ comp quote (exempt owner)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Workers’ compensation rules reflect sections 440.02, 440.05 and 440.10, Florida Statutes, and Division of Workers’ Compensation guidance as of November 2026; confirm current rules with the Division. Eligibility, pricing and terms are set by the insurer.'
@@ -1541,10 +1541,96 @@ export const GUIDES = {
       ['What if my payroll estimate is wrong?', 'The audit corrects it and you are billed or refunded the difference. Updating your estimate mid-term when your crew grows or shrinks avoids a large audit bill.'],
       ['Do uninsured subcontractors affect my premium?', 'Usually. Payments to subs without their own workers’ comp or a valid exemption are typically added to your payroll at audit.']
     ],
-    related: ['contractorHub', 'contractorLossRuns', 'contractorExemptWc'],
+    related: ['contractorHub', 'contractorLossRuns', 'contractorExemptWc', 'contractorFirstJob'],
     cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Want your payroll split checked before renewal?', text: 'Email your payroll by role, a short description of each job and your current declarations pages, or call or text 904-988-5026.' },
     emailSubject: 'Contractor workers’ comp: payroll by class code',
     note: 'General information only, not legal advice, a quote or a coverage determination. Classification rules summarized here reflect the national rating rules used in Florida and section 440.381, Florida Statutes, as of December 2026. The insurer and its auditor make the final classification. Eligibility, pricing and terms are set by the insurer.'
+  },
+  contractorFirstJob: {
+    kind: 'article',
+    segment: 'contractors',
+    group: 'contractor',
+    date: '2026-12-20',
+    parent: 'contractorHub',
+    path: '/guides/florida-contractor-insurance-before-first-job',
+    eyebrow: 'CONTRACTOR INSURANCE',
+    title: 'Opening a Contracting Business in Florida: Insurance to Have Before Your First Job',
+    metaTitle: 'New Florida Contractor: Insurance Before Your First Job',
+    description: 'A dated checklist for new Florida contractors: what insurance to line up before you bid, before you sign, before you pull a permit and before day one on site, including license proof, workers’ comp or an exemption, and starting with no loss history.',
+    lead: 'Most new contractors find out what insurance they need the week a general contractor or customer asks for a certificate. By then the job start date is the deadline. This checklist puts each piece in the order you will actually be asked for it, so the first job starts on time.',
+    sections: [
+      { h: 'The short version', steps: [
+        ['Before you bid', 'Know which license you are applying under, what work you will and won’t do, and whether you will have employees or use subcontractors. Start the quote now, even before the license is issued.'],
+        ['Before you sign', 'Read the insurance section of the contract or subcontract. Limits, additional insured wording and waiver of subrogation are set there, not by the state.'],
+        ['Before you pull a permit', 'Have proof of workers’ comp coverage or a valid exemption certificate. Florida law requires it before a building permit is issued.'],
+        ['Before day one on site', 'Policies bound, certificates sent to the GC or owner, trucks insured and a certificate on file from every sub you hire.']
+      ] },
+      { h: 'Step 1: your license needs proof of liability insurance', p: [
+        'The Construction Industry Licensing Board and the Electrical Contractors’ Licensing Board require proof of general liability insurance before they issue a contractor license, with minimums that depend on the license type. Those minimums are lower than what most contracts ask for.',
+        'If your license isn’t issued yet, you can still get quoted. Many new contractors set the policy to start on the date the license is expected, then adjust the date when it is issued. The certificate must show the business name exactly as it appears on your license application.'
+      ], link: 'contractorLicenseReq' },
+      { h: 'Step 2: decide workers’ comp before you hire anyone', p: [
+        'In construction, Florida requires workers’ compensation once a business has one employee, compared with four for most other industries (section 440.02, Florida Statutes). The rule looks at who works for you, not at what you call them.'
+      ], list: [
+        'Corporate officers and LLC members who own at least 10% can apply for a construction exemption. No more than three officers can be exempt, and the exemption covers only the owners, never employees',
+        'A construction exemption certificate costs $50 and is valid for two years (section 440.05)',
+        'Florida law treats a sole proprietor in construction as an employee, so a sole proprietor generally can’t use the officer exemption. Confirm your situation with the Division of Workers’ Compensation',
+        'Once you hire your first employee, even part-time, you need a policy before that person starts'
+      ], link: 'contractorExemptWc' },
+      { h: 'Step 3: the contract sets the real limits', p: [
+        'General contractors, property managers and commercial owners write their insurance requirements into the contract. Ask for that page before you sign, send it to us, and buy to it. Common requests:'
+      ], list: [
+        'General liability of $1,000,000 per occurrence and $2,000,000 aggregate, with products and completed operations',
+        'Additional insured status for ongoing and completed operations',
+        'Primary and non-contributory wording and a waiver of subrogation',
+        'A workers’ comp policy, even when you are an exempt owner with no employees',
+        'Commercial auto on the vehicles you bring to the job, and sometimes an umbrella'
+      ] },
+      { h: 'Step 4: proof of workers’ comp before the permit', p: [
+        'Section 440.103, Florida Statutes, requires an employer to show the permit office proof of workers’ comp before a building permit is issued: a certificate of coverage from the insurer or a construction exemption certificate. File the exemption or bind the policy early enough that the permit isn’t the thing that holds up your start date.'
+      ] },
+      { h: 'Step 5: subcontractors, trucks and tools', grid: [
+        ['Subcontractors', 'If you sub out work, Florida law makes you responsible for workers’ comp for your subs’ employees unless the sub has its own coverage (section 440.10). Collect a certificate of insurance, or the owner’s exemption certificate, from every sub before they start, and keep it with the job file. Uninsured subs are usually added to your payroll at audit.'],
+        ['Trucks and vans', 'A personal auto policy may not cover a vehicle used mainly for the business or titled to the company. Tell us what you drive, who drives it and whether you tow equipment.'],
+        ['Tools and equipment', 'General liability doesn’t cover your own tools. Tools and equipment (inland marine) coverage protects them on the job site and in the truck.']
+      ] },
+      { h: 'No loss history? Here is what helps', p: [
+        'A new contracting company has no claims history, so underwriters look at the owners instead. Years in the trade, a clear description of the work you will and won’t do, realistic first-year revenue and payroll, and the license you hold or have applied for all matter more than the company’s age.'
+      ], list: [
+        'Describe your actual work. Listing every trade you might do someday pulls in higher-risk classes',
+        'Say whether you will work residential, commercial or both, and how high you work',
+        'If you will sub out most of the work, say so and how you will collect subs’ certificates',
+        'Mention any work on condos, roofs, new construction or waterfront jobs up front'
+      ], link: 'startupNoHistory' },
+      { h: 'After the first job', p: [
+        'Your first policy year becomes your loss history. Track payroll by type of work, keep every sub’s certificate, and report incidents right away. At audit, records that match your estimate keep the bill predictable.'
+      ], link: 'contractorPayrollClass' },
+      { h: 'How Coast & Marsh helps', p: [
+        'We are an independent Florida agency, and new contractors are a big part of what we do. We read your license type and your first contract, line up general liability, workers’ comp or an exemption, auto and tools, and put your coverage in front of our carriers so the certificates are ready by your start date. One contact for the whole package.'
+      ], link: 'newContractors' }
+    ],
+    faqs: [
+      ['Can I get contractor insurance before my license is issued?', 'Yes. You can be quoted while your application is pending, and many new contractors set the policy to start when the license is expected. The board needs proof of liability insurance to issue the license.'],
+      ['Do I need workers’ comp if I work alone?', 'If you are an LLC member or corporate officer owning at least 10%, you can apply for a construction exemption instead. A sole proprietor in construction is treated as an employee under Florida law, so confirm with the Division of Workers’ Compensation. Many GCs still ask for a workers’ comp policy from exempt owners.'],
+      ['Do I need proof of workers’ comp to pull a permit?', 'Yes. Section 440.103, Florida Statutes, requires an employer to show a certificate of workers’ comp coverage or a construction exemption certificate before a building permit is issued.'],
+      ['Is the license minimum enough for my first job?', 'Usually not. It gets you the license, but most contracts ask for $1,000,000 per occurrence and $2,000,000 aggregate with additional insured and waiver of subrogation wording.'],
+      ['What if I sub out all of the work?', 'You still need general liability, and you are responsible for workers’ comp for your subs’ employees if a sub doesn’t have its own coverage. Collect a certificate from every sub before they start.'],
+      ['How fast can a new contractor get a certificate?', 'It depends on the trade and the information you send. Send your license type, the work you do, estimates and the contract’s insurance page at the same time and we can usually move quickly.']
+    ],
+    related: ['contractorHub', 'newContractors', 'contractorExemptWc', 'startupNoHistory', 'contractorPayrollClass'],
+    cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Starting your first job soon?', text: 'Email your license type, the work you do, your start date and the contract’s insurance page, or call or text 904-988-5026.' },
+    emailItems: [
+      'Business name and entity type (LLC, corporation or sole proprietor), and the counties you work in',
+      'License type and number, or the date you expect it to be issued',
+      'The work you do and don’t do, residential or commercial, and how high you work',
+      'Estimated first-year revenue and payroll, and how much work you will sub out',
+      'Number of employees, and whether the owners are exempt from workers’ comp',
+      'Vehicles and tools you use on the job',
+      'When coverage needs to start, and the insurance page of your first contract',
+      'Any prior claims, or “new business, no history”'
+    ],
+    emailSubject: 'New contractor insurance quote (first job)',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Workers’ comp rules summarized here reflect sections 440.02, 440.05, 440.10 and 440.103, Florida Statutes, as of December 2026; confirm your situation with the Division of Workers’ Compensation and license requirements with the DBPR. Eligibility, pricing and terms are set by the insurer.'
   },
   productLaunch: {
     kind: 'article',
@@ -1669,6 +1755,7 @@ export const GUIDES = {
   privateClient: { path: '/private-client', title: 'Private client insurance for coastal Florida homes' },
   contractorHub: { path: '/contractor-insurance', title: 'Florida contractor insurance' },
   newContractors: { path: '/contractor-insurance/new-contractors', title: 'Insurance for new Florida contractors and startups' },
+  contractorLicenseReq: { path: '/guides/florida-contractor-license-insurance-requirements', title: 'Florida contractor license insurance requirements' },
 };
 
 export const GUIDE_PAGES = Object.values(GUIDES).filter((g) => g.kind);
