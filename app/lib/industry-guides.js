@@ -858,7 +858,7 @@ export const GUIDES = {
       ['What areas do you serve?', 'Ponte Vedra Beach, Nocatee, St. Johns, St. Augustine, the Jacksonville Beaches and the rest of St. Johns and Duval counties, plus businesses anywhere in Florida.'],
       ['What should I send to get a quote?', 'Your current declarations page if you have one, what your business does, your annual sales, number of employees, vehicles, and the insurance section of your lease or any contract that sets requirements.']
     ],
-    related: ['newBusiness', 'startupNoHistory', 'productLaunch', 'contractorHub', 'autoRepair', 'pestControl', 'hempStore'],
+    related: ['newBusiness', 'startupNoHistory', 'cleaningBusiness', 'productLaunch', 'contractorHub', 'autoRepair', 'pestControl', 'hempStore'],
     cta: LOCAL_CTA,
     note: LOCAL_NOTE
   },
@@ -896,7 +896,7 @@ export const GUIDES = {
       ['When should I buy insurance for a new business?', 'Before you sign a lease, start a job, hire or open to customers. Landlords and customers usually want a certificate of insurance before you start.'],
       ['Do you help new businesses in St. Johns County?', 'Yes. Coast & Marsh is based in Ponte Vedra Beach and works with new businesses in St. Johns County and across Florida.']
     ],
-    related: ['localBusiness', 'startupNoHistory', 'productLaunch', 'newContractors', 'contractorHub'],
+    related: ['localBusiness', 'startupNoHistory', 'cleaningBusiness', 'productLaunch', 'newContractors', 'contractorHub'],
     cta: { ...LOCAL_CTA, title: 'Starting a business?', text: 'Call or text 904-988-5026 with what you do, your lease and your start date.' },
     note: LOCAL_NOTE
   },
@@ -1747,10 +1747,89 @@ export const GUIDES = {
       ['Why was my startup declined?', 'Often because the description was too broad, the projections didn’t match the work, or the carrier has a minimum years-in-business rule. A clearer submission to a different market frequently gets a quote.'],
       ['When should a startup buy insurance?', 'Before signing a lease or contract, hiring or opening to customers. Landlords and customers usually want a certificate before you start.']
     ],
-    related: ['newBusiness', 'newContractors', 'contractorLossRuns', 'productLaunch'],
+    related: ['newBusiness', 'newContractors', 'contractorLossRuns', 'productLaunch', 'cleaningBusiness'],
     cta: { ...LOCAL_CTA, title: 'Starting a business with no track record?', text: 'Email what you do, the owners’ experience and your first-year estimates, or call or text 904-988-5026.' },
     emailSubject: 'Startup insurance quote (new business)',
     note: 'General information only, not a quote or a coverage determination. Underwriting guidelines differ by insurer and type of business. Eligibility, pricing and terms are set by the insurer.'
+  },
+  cleaningBusiness: {
+    kind: 'article',
+    segment: 'newBusiness',
+    group: 'local',
+    date: '2026-12-21',
+    parent: 'localBusiness',
+    path: '/guides/cleaning-business-insurance-florida',
+    eyebrow: 'CLEANING BUSINESS INSURANCE',
+    title: 'Starting a Cleaning or Janitorial Business in Florida: What Insurance You Need',
+    metaTitle: 'Cleaning and Janitorial Business Insurance in Florida',
+    description: 'A plain guide for new Florida cleaning and janitorial businesses: general liability, workers’ comp once you hire, 1099 cleaners, janitorial bonds, and the certificate, additional insured and waiver wording commercial clients and property managers ask for.',
+    lead: 'Most new cleaning businesses find out what insurance they need the day a property manager or office client asks for a certificate. This guide walks through what to have before that first contract: liability for the client’s property and people, workers’ comp once you hire, a bond if clients want one, and the paperwork commercial clients expect.',
+    sections: [
+      { h: 'Start with general liability', p: [
+        'General liability covers injuries to other people and damage to their property caused by your work: a client slips on a floor you just mopped, a cleaning product stains a carpet, or a cleaner knocks over a TV. It is the policy almost every commercial client, property manager and homeowners’ association asks to see first.'
+      ], list: [
+        'Ask how the policy treats damage to the property you are actively working on. Many liability policies exclude damage to the specific part of a property you are working on, so read that wording with us before you rely on it',
+        'Ask whether lost keys and lockouts are covered. If you hold clients’ keys or alarm codes, a lost key can mean rekeying a whole building',
+        'Many commercial contracts ask for $1,000,000 per occurrence and $2,000,000 aggregate. Read your contract’s insurance page before you pick limits'
+      ] },
+      { h: 'Workers’ comp once you hire', p: [
+        'Florida requires a business outside construction to carry workers’ compensation once it has four or more employees (section 440.02, Florida Statutes). The Division of Workers’ Compensation says business owners who are corporate officers or LLC members count toward that number unless they have elected an exemption. Sole proprietors and partners outside construction are not counted unless they choose to be covered.',
+        'Even below four employees, many commercial clients and property managers require a workers’ comp policy or proof of exemption before your crew can work in their building. Cleaning work means ladders, wet floors, lifting and chemicals, so injuries are common.'
+      ] },
+      { h: 'What about 1099 cleaners?', p: [
+        'Calling a cleaner an independent contractor doesn’t settle the question. Under section 440.02(18)(d), Florida Statutes, a worker outside construction is an independent contractor only if they meet at least four of six tests, or the facts otherwise show they run their own business: their own business and equipment, a federal employer identification number, payment to a business rather than to the person, a business bank account, work for other clients, and payment by the job rather than by the hour. The law puts the burden of proving independent status on the person claiming it.',
+        'If your cleaners work your schedule, use your supplies and are paid by the hour, a carrier may treat them as employees at audit and add their pay to your payroll. Collect a certificate of insurance from any cleaner who has their own policy, and tell us how your team is paid so the quote matches reality.'
+      ], link: 'homeCareWc' },
+      { h: 'Janitorial bonds', p: [
+        'A janitorial or business service bond responds when an employee steals from a client. Florida does not require one to open a cleaning business, but many commercial clients, offices and residential customers ask for it, and having one can help win the first contract.'
+      ], list: [
+        'Ask whether the bond covers only W-2 employees or also contractors you send to a client',
+        'Ask what proof the bond needs before it pays a theft claim',
+        'Some businesses carry crime coverage instead of, or alongside, a bond. We can explain the difference for your clients’ requirements'
+      ] },
+      { h: 'Other coverage to consider', grid: [
+        ['Hired and non-owned auto', 'If you or your cleaners drive personal cars between jobs, a personal auto policy may not respond to a business accident. Hired and non-owned auto fills that gap. Vehicles titled to the business need commercial auto.'],
+        ['Equipment', 'General liability does not cover your own floor machines, carpet extractors and pressure washers. Tools and equipment coverage protects them on the job and in the vehicle.'],
+        ['Specialty cleaning', 'Post-construction cleanup, mold or biohazard work, window cleaning above ground level and pressure washing are rated differently from routine cleaning. Tell us up front if you do them.']
+      ] },
+      { h: 'What commercial clients and property managers ask for', list: [
+        'A certificate of insurance before your first day in the building, often with the client or property manager named as certificate holder',
+        'Additional insured status, which extends your liability coverage to the client for claims arising from your work',
+        'Waiver of subrogation, so your insurer can’t pursue the client after paying a claim',
+        'Primary and non-contributory wording, so your policy pays before the client’s',
+        'Workers’ comp or proof of exemption, and sometimes a janitorial bond',
+        'Thirty days’ notice of cancellation, which not every policy can provide. Ask before you sign'
+      ], link: 'newBusiness' },
+      { h: 'Need coverage by a start date with no loss history?', p: [
+        'A new cleaning business has no claims history, so underwriters look at the owner’s experience, the type of buildings you clean, your client mix and how you hire. If a contract starts on a set date, send the contract’s insurance page and your start date at the same time as your application, so the policy and certificate can line up with the first day.',
+        'If a prior policy was canceled or non-renewed, or there was a claim, say so up front. Specialty markets can often still quote, and a disclosed claim is far easier to place than one that turns up later.'
+      ], link: 'startupNoHistory' },
+      { h: 'How Coast & Marsh helps', p: [
+        'We are an independent Florida agency, and new service businesses are a big part of what we do. We read your client contracts, line up liability, workers’ comp or an exemption, a bond and auto, and put your coverage in front of our carriers so the certificates are ready for your first building. One contact for the whole package.'
+      ] }
+    ],
+    faqs: [
+      ['What insurance does a new cleaning business need in Florida?', 'Most start with general liability. Workers’ compensation is required once a non-construction business has four or more employees, counting owners who are corporate officers or LLC members unless they elected an exemption. Many clients also ask for a janitorial bond, and you need auto coverage if you drive for work.'],
+      ['Do I need workers’ comp if all my cleaners are 1099?', 'Maybe. Florida law treats a worker outside construction as an independent contractor only if they meet the tests in section 440.02(18)(d), Florida Statutes, and the person claiming independent status has to prove it. Cleaners who work your schedule with your supplies may be counted as employees.'],
+      ['Is a janitorial bond required in Florida?', 'Florida does not require one to open a cleaning business, but many commercial and residential clients ask for one. It responds when an employee steals from a client.'],
+      ['What is additional insured on a cleaning contract?', 'It extends your general liability coverage to the client or property manager for claims that arise from your work. Most commercial cleaning contracts ask for it, along with a certificate of insurance before you start.'],
+      ['Can I get insured if my last policy was canceled after a claim?', 'Often yes, through specialty markets. Tell us about the claim and the cancellation up front, with loss runs if you have them.'],
+      ['How fast can a new cleaning business get a certificate?', 'It depends on the work and the information you send. Send what you clean, your team, your start date and the contract’s insurance page together and we can usually move quickly.']
+    ],
+    related: ['newBusiness', 'startupNoHistory', 'localBusiness', 'homeCareAuto'],
+    cta: { ...LOCAL_CTA, title: 'Starting a cleaning business?', text: 'Email what you clean, how many cleaners you have, your start date and your client’s insurance page, or call or text 904-988-5026.' },
+    emailItems: [
+      'Business name and entity type (LLC, corporation or sole proprietor), and the counties you work in',
+      'What you clean (homes, offices, medical, post-construction, windows) and any specialty work',
+      'Estimated first-year revenue and payroll',
+      'Number of cleaners, and whether they are W-2 employees or 1099 contractors',
+      'Vehicles and equipment you use',
+      'When coverage needs to start, and the insurance page of any client contract or property manager requirement',
+      'Whether you need a janitorial bond',
+      'Any prior claims, cancellations or non-renewals, or “new business, no history”'
+    ],
+    emailSubject: 'Cleaning business insurance quote',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Workers’ comp rules summarized here reflect section 440.02, Florida Statutes, and Division of Workers’ Compensation guidance as of December 2026; confirm your situation with the Division of Workers’ Compensation. Policy and bond wording differs by insurer. Eligibility, pricing and terms are set by the insurer.'
   },
   privateClient: { path: '/private-client', title: 'Private client insurance for coastal Florida homes' },
   contractorHub: { path: '/contractor-insurance', title: 'Florida contractor insurance' },
