@@ -815,7 +815,7 @@ export const GUIDES = {
       ['What should I send to get a quote?', 'A short description of your work, your Alabama license or permit type, annual revenue, payroll or employee count, vehicles, your current declarations page if handy, and the insurance section of any contract or lease that sets requirements.'],
       ['Do you work with new Alabama businesses?', 'Yes. Startups and newly licensed contractors are a large part of what we do. Some carriers won’t quote a business with no history, so we go to the ones that will.']
     ],
-    related: ['homeCareAlGuidelines', 'homeCare', 'contractorHub', 'pestControl', 'startupNoHistory', 'texasHub'],
+    related: ['homeCarePackageAl', 'homeCareAlGuidelines', 'homeCare', 'contractorHub', 'pestControl', 'startupNoHistory', 'texasHub'],
     cta: { short: 'Call for a quote', label: 'Call or text 904-988-5026', href: 'tel:+19049885026', title: 'Want your Alabama business insurance reviewed?', text: 'Call or text 904-988-5026, or email what you do and any contract insurance requirement to marc.kaelin@coastandmarsh.com.' },
     emailSubject: 'Business insurance quote (Alabama)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Workers’ comp and licensing requirements change and depend on your situation; confirm with the Alabama Department of Workforce and your licensing board. Eligibility, pricing and terms are set by the insurer.'
@@ -1473,11 +1473,89 @@ export const GUIDES = {
       ['Can I serve Alabama Medicaid waiver clients without a license?', 'Waiver services have their own provider requirements. For example, personal care under the Elderly and Disabled waiver must be provided by staff of a certified home health agency or another agency approved by the Alabama Medicaid Agency, supervised by a licensed nurse. Confirm with the Alabama Medicaid Agency and the waiver’s operating agency.'],
       ['Can Coast & Marsh insure an Alabama home care agency?', 'Yes. Coast & Marsh holds an Alabama nonresident license and works with agencies by phone and email. Send your provider type, caregiver count, revenue and any contract requirements to get started.']
     ],
-    related: ['homeCare', 'homeCareFlGuidelines', 'homeCareTxGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise', 'alabamaHub'],
+    related: ['homeCarePackageAl', 'homeCare', 'homeCareFlGuidelines', 'homeCareTxGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise', 'alabamaHub'],
     cta: { ...HOMECARE_CTA, title: 'Need a certificate for an Alabama payer, franchisor or contract?', text: 'Tell us your provider type, caregiver count and deadline, and we’ll put your coverage in front of our carriers. Or call or text 904-988-5026.' },
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home care insurance quote (Alabama)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Based on ADPH Health Provider Standards descriptions, Alabama Administrative Code Chapters 410-2-4 (SHPDA), 420-5-17 (Hospices) and 560-X-36 (Elderly and Disabled waiver), and Alabama Department of Workforce workers’ compensation guidance, as read in December 2026. Waiver documents, provider agreements and contracts may add requirements, so confirm with ADPH, SHPDA and the Alabama Medicaid Agency. Eligibility, pricing and terms are set by the insurer.'
+  },
+  homeCarePackageAl: {
+    kind: 'article',
+    segment: 'homeCare',
+    group: 'homecare',
+    date: '2026-12-22',
+    parent: 'homeCare',
+    path: '/guides/alabama-home-aide-business-insurance-package',
+    eyebrow: 'HOME CARE AGENCY INSURANCE',
+    title: 'Starting a Home Aide Business in Alabama: The Insurance Package (Liability, Abuse Coverage, Bond and Workers’ Comp)',
+    metaTitle: 'Insurance Package for a New Alabama Home Aide Business (2026)',
+    description: 'The three pieces a new Alabama home aide, sitter or companion business usually buys together: one liability policy with general, professional and abuse and molestation coverage, a client theft bond, and workers’ comp under the five-employee rule. What each covers, what Alabama does and doesn’t require, and what underwriters ask a startup.',
+    lead: 'Alabama has no state license for private-pay non-medical home care that we found, and no state insurance minimum for it. That makes it easy to open, and it means the people who send you clients decide what you carry: Medicaid waiver programs, referral partners, franchisors and families. Most of them ask for the same package: a liability policy that includes abuse and molestation coverage, a bond that protects clients from theft, and workers’ comp once you reach five employees. Here is how it fits together in Alabama.',
+    sections: [
+      { h: 'The package at a glance', grid: [
+        ['1. Liability: general, professional and abuse', 'One policy written for home care that combines general liability (injury or damage in a client’s home), professional liability (claims about the care itself, such as a fall during a transfer) and abuse and molestation coverage. Hired and non-owned auto can often be added for caregivers who drive their own cars for work.'],
+        ['2. Client theft bond', 'Pays a client when a caregiver steals from them. Families, referral partners and franchisors ask for it. We found no Alabama bond requirement for home health, hospice or non-medical home care.'],
+        ['3. Workers’ compensation', 'Required once you regularly employ five or more people, counting part-time employees and corporate officers, according to the Alabama Department of Workforce. Contracts often require it sooner.']
+      ] },
+      { h: 'What Alabama does and doesn’t require', list: [
+        'Private-pay non-medical home care (companion, sitter, homemaker, personal care): no state license that we found, and no insurance or bond minimum',
+        'Medicaid waiver services: the waiver and your provider agreement set the standards. Under the Elderly and Disabled waiver rules (Chapter 560-X-36), personal care workers must be employed by a certified home health agency or another agency approved by the Alabama Medicaid Agency, supervised by a licensed nurse',
+        'Home health agencies: not licensed by the State Board of Health, but a new agency generally goes through Certificate of Need at SHPDA',
+        'Workers’ comp: required at five or more regular employees, full-time or part-time'
+      ], link: 'homeCareAlGuidelines' },
+      { h: 'Where your limits come from', p: [
+        'Because the state doesn’t set a number, collect the insurance language from everyone you plan to work with and buy to the highest requirement: Medicaid waiver provider agreements, payer contracts, hospitals and senior living communities that refer clients, franchise agreements, your office lease, and families who ask for a certificate. Having the package in place before you start those conversations makes it easier to say yes on the spot.'
+      ], link: 'homeCareFranchise' },
+      { h: 'Why the liability policy needs all three parts', p: [
+        'A standard general liability policy is built for slips and property damage. Home care claims usually allege something about the care: a client fell while a caregiver was helping them, a task was missed, or a caregiver is accused of mistreating a client. Those claims fall to professional liability and abuse and molestation coverage, which general liability alone often excludes or caps at a small sublimit.',
+        'Ask to see in writing that abuse and molestation is included and at what limit, and that professional liability is rated for the services you actually offer. Tell your agent before you add services, such as moving from sitter and companion work into hands-on personal care.'
+      ], link: 'homeCareAbuse' },
+      { h: 'The bond: what it is and what it isn’t', p: [
+        'A client theft bond, sometimes called a home care or fidelity bond, pays a client for money or property a caregiver steals. It is written by a surety company, separately from the liability policy, and amounts such as $10,000 or $25,000 are common; a franchise agreement or contract may set the amount. Bond terms differ on what proof of theft is needed before a claim is paid, so read that part.',
+        'It doesn’t pay for injuries, and it isn’t a license bond. In Alabama home care the bond is about client trust and contracts.'
+      ] },
+      { h: 'Workers’ comp: the five-employee rule', p: [
+        'The Alabama Department of Workforce says employers that regularly employ fewer than five employees, full-time or part-time and including corporate officers, are generally not required to carry workers’ comp. At five or more, coverage is required. Part-time caregivers count, so a new agency can cross the line within months.',
+        'Below five it is still worth pricing, because franchise agreements, payers and referral partners often require it, and caregiver lifting and transfer injuries are common. Paying caregivers on a 1099 doesn’t settle the question; how the work is supervised and paid does.'
+      ], link: 'homeCareWc' },
+      { h: 'What underwriters ask a new Alabama home care business', list: [
+        'Your services (sitter, companion, homemaker, personal care, skilled) and the services you won’t offer',
+        'Whether you will serve Medicaid waiver clients, and under which waiver',
+        'Counties served and expected start date',
+        'Number of caregivers, W-2 or 1099, and estimated first-year payroll',
+        'Projected first-year revenue or visits',
+        'The owners’ background in care or management',
+        'How you screen, train and supervise caregivers',
+        'Whether caregivers drive clients or run errands in their own cars',
+        'Any franchise, payer or referral contract, with its insurance section'
+      ], link: 'startupNoHistory' },
+      { h: 'Add later, when things change', grid: [
+        ['Hired and non-owned auto', 'When caregivers start driving clients or running errands, if it isn’t on the liability policy from day one.'],
+        ['Higher limits or an umbrella', 'When a payer, franchisor or referral partner asks for more than the base limits.'],
+        ['Cyber', 'When you keep client health or payment records electronically, or a contract asks for it.'],
+        ['Employment practices liability', 'As the team grows and you hire, discipline and let go of more caregivers.']
+      ], link: 'homeCareAuto' },
+      { h: 'How to get the package in place', steps: [
+        ['First', 'Send us your entity name, services, counties, start date, caregiver count and any waiver, payer or franchise requirement. New with no history is fine.'],
+        ['Next', 'We put the liability, bond and workers’ comp in front of our carriers together and come back with one package, and what each piece needs to bind.'],
+        ['Before your first client', 'Bind, get the certificates, and send them to the payer, franchisor or referral source that asked.']
+      ] },
+      { h: 'How Coast & Marsh helps in Alabama', p: [
+        'Coast & Marsh is an independent agency based in Florida and licensed in Alabama as a nonresident agent. We build the C&M Caregiver Package around your services and contracts, keep one contact for all three pieces, and work by phone and email.'
+      ], link: 'alabamaHub' }
+    ],
+    faqs: [
+      ['What insurance does a new home aide business need in Alabama?', 'Most start with one liability policy that combines general liability, professional liability and abuse and molestation coverage, plus a client theft bond, and add workers’ comp at five employees or sooner if a contract asks. Waiver agreements, payers and referral partners usually set the limits.'],
+      ['Does Alabama require a license, insurance or a bond for non-medical home care?', 'We found no state license for private-pay non-medical home care in Alabama, and no state insurance or bond minimum. Medicaid waiver services have their own provider requirements. Confirm with ADPH and the Alabama Medicaid Agency.'],
+      ['When does an Alabama home care business need workers’ comp?', 'Generally once it regularly employs five or more people, counting part-time employees and corporate officers, according to the Alabama Department of Workforce. Contracts often require it sooner.'],
+      ['Does general liability cover abuse and molestation claims?', 'Often not, or only at a small sublimit. In home care it should be added on purpose and shown in writing with its limit.'],
+      ['Can Coast & Marsh insure a new Alabama home care business?', 'Yes. Coast & Marsh holds an Alabama nonresident license and works with new agencies by phone and email. New with no loss history is fine.']
+    ],
+    related: ['homeCareAlGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise', 'startupNoHistory', 'alabamaHub', 'homeCare'],
+    cta: { ...HOMECARE_CTA, title: 'Starting a home aide business in Alabama?', text: 'Tell us your services, caregiver count, start date and any waiver or contract requirement, and we’ll put the liability, bond and workers’ comp in front of our carriers as one package. Or call or text 904-988-5026.' },
+    emailItems: EMAIL_QUOTE_HOME_CARE,
+    emailSubject: 'New home care business insurance package (Alabama)',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Based on ADPH Health Provider Standards descriptions, Alabama Administrative Code Chapters 410-2-4 (SHPDA) and 560-X-36 (Elderly and Disabled waiver), and Alabama Department of Workforce workers’ compensation guidance, as read in December 2026. Waiver documents, provider agreements and contracts may add requirements, so confirm with ADPH and the Alabama Medicaid Agency. Bond terms and amounts vary. Eligibility, pricing and terms are set by the insurer or surety.'
   },
   contractorPayrollClass: {
     kind: 'article',
