@@ -775,7 +775,7 @@ export const GUIDES = {
       ['What should I send to get a quote?', 'A short description of your work, your Texas license type if you have one, annual revenue, payroll or employee count, vehicles, your current declarations page if handy, and the insurance section of any contract or lease that sets requirements.'],
       ['Do you work with new Texas businesses?', 'Yes. Startups and newly licensed contractors are a large part of what we do. Some carriers won’t quote a business with no history, so we go to the ones that will.']
     ],
-    related: ['homeCareTxGuidelines', 'homeCare', 'contractorHub', 'pestControl', 'startupNoHistory', 'alabamaHub'],
+    related: ['homeCarePackageTx', 'homeCareTxGuidelines', 'homeCare', 'contractorHub', 'pestControl', 'startupNoHistory', 'alabamaHub'],
     cta: { short: 'Call for a quote', label: 'Call or text 904-988-5026', href: 'tel:+19049885026', title: 'Want your Texas business insurance reviewed?', text: 'Call or text 904-988-5026, or email what you do and any contract insurance requirement to marc.kaelin@coastandmarsh.com.' },
     emailSubject: 'Business insurance quote (Texas)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Texas workers’ comp references reflect Labor Code Chapter 406 as read in December 2026; licensing boards and contracts may add requirements. Eligibility, pricing and terms are set by the insurer.'
@@ -1408,11 +1408,91 @@ export const GUIDES = {
       ['What background checks do Texas HCSSAs run?', 'HHSC’s training for new agencies points to criminal history checks and searches of the nurse aide registry and employee misconduct registry for unlicensed staff, volunteers and contractors who have client contact.'],
       ['Can Coast & Marsh insure a Texas home care agency?', 'Yes. Coast & Marsh holds a Texas nonresident license and works with agencies by phone and email. Send your service categories, caregiver count, revenue and any contract requirements to get started.']
     ],
-    related: ['homeCare', 'homeCareFlGuidelines', 'homeCareAlGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise', 'texasHub'],
+    related: ['homeCarePackageTx', 'homeCare', 'homeCareFlGuidelines', 'homeCareAlGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise', 'texasHub'],
     cta: { ...HOMECARE_CTA, title: 'Need a certificate for a Texas payer, franchisor or contract?', text: 'Tell us your HCSSA service categories, caregiver count and deadline, and we’ll put your coverage in front of our carriers. Or call or text 904-988-5026.' },
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home care insurance quote (Texas)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Statute references reflect Texas Health and Safety Code Chapter 142 and Labor Code Chapter 406 as read in December 2026; HHSC rules (26 TAC Chapter 558) and contracts may add requirements, so confirm with HHSC and the Texas Department of Insurance. Eligibility, pricing and terms are set by the insurer.'
+  },
+  homeCarePackageTx: {
+    kind: 'article',
+    segment: 'homeCare',
+    group: 'homecare',
+    date: '2026-12-22',
+    parent: 'homeCare',
+    path: '/guides/texas-home-aide-business-insurance-package',
+    eyebrow: 'HOME CARE AGENCY INSURANCE',
+    title: 'Starting a Home Aide Business in Texas: The Insurance Package (Liability, Abuse Coverage, Bond and Workers’ Comp)',
+    metaTitle: 'Insurance Package for a New Texas Home Aide Business (2026)',
+    description: 'The three pieces a new Texas home aide or personal assistance services (PAS) agency usually buys together: one liability policy with general, professional and abuse and molestation coverage, a client theft bond, and workers’ comp or a non-subscriber decision. What each covers, what the HCSSA license does and doesn’t require, and what underwriters ask a startup.',
+    lead: 'A new Texas home aide business has two decisions Florida owners don’t: whether the work needs an HCSSA license, and whether to carry workers’ comp at all, since Texas lets most private employers opt out. The rest of the package looks the same as anywhere: a liability policy that includes abuse and molestation coverage and a bond that protects clients from theft. Here is how the package fits together in Texas, and what to have ready.',
+    sections: [
+      { h: 'The package at a glance', grid: [
+        ['1. Liability: general, professional and abuse', 'One policy written for home care that combines general liability (injury or damage in a client’s home), professional liability (claims about the care itself, such as a fall during a transfer) and abuse and molestation coverage. Hired and non-owned auto can often be added for caregivers who drive their own cars for work.'],
+        ['2. Client theft bond', 'Pays a client when a caregiver steals from them. Families, payers and franchisors ask for it. It isn’t a license bond: we found no surety bond requirement for an HCSSA license in Chapter 142, Health and Safety Code.'],
+        ['3. Workers’ comp, or a deliberate decision not to', 'Texas makes workers’ comp optional for most private employers (Labor Code section 406.002). Going without it comes with notice duties and a lawsuit exposure, covered below, so decide on purpose.']
+      ] },
+      { h: 'Start with the license question', p: [
+        'Texas licenses home care agencies as home and community support services agencies (HCSSAs) through Texas Health and Human Services (HHSC). Most new home aide businesses that help with bathing, dressing and other personal care apply for the personal assistance services (PAS) category. Sitter-companion and chore services that involve no personal care are exempt under section 142.003(a)(15), but adding personal care ends the exemption.',
+        'The license matters for insurance too: policies are rated on the services you describe, and underwriters will ask for your HCSSA service categories. Our Texas guide covers the license rules in full.'
+      ], link: 'homeCareTxGuidelines' },
+      { h: 'What the HCSSA license does and doesn’t require', list: [
+        'No dollar amount of liability or malpractice insurance that we found in Chapter 142',
+        'No surety bond that we found in Chapter 142',
+        'Proof of sufficient financial resources to provide the services (section 142.004)',
+        'Screening of unlicensed staff, volunteers and contractors with client contact, including registry checks, per HHSC’s training for new agencies',
+        'HHSC’s rules in 26 TAC Chapter 558 and your payer contracts may add requirements, so confirm with HHSC'
+      ] },
+      { h: 'Why the liability policy needs all three parts', p: [
+        'A standard general liability policy is built for slips and property damage. Home care claims usually allege something about the care: a client fell while a caregiver was helping them, a task in the care plan was missed, or a caregiver is accused of mistreating a client. Those claims fall to professional liability and abuse and molestation coverage, which general liability alone often excludes or caps at a small sublimit.',
+        'Ask to see in writing that abuse and molestation is included and at what limit, and that professional liability is rated for your HCSSA service categories.'
+      ], link: 'homeCareAbuse' },
+      { h: 'The bond: what it is and what it isn’t', p: [
+        'A client theft bond, sometimes called a home care or fidelity bond, pays a client for money or property a caregiver steals. It is written by a surety company, separately from the liability policy, and amounts such as $10,000 or $25,000 are common; a franchise agreement or contract may set the amount. Bond terms differ on what proof of theft is needed before a claim is paid, so read that part.',
+        'It doesn’t pay for injuries, and it isn’t part of the HCSSA license. In Texas home care the bond is about client trust and contracts.'
+      ] },
+      { h: 'Workers’ comp: subscriber or non-subscriber', p: [
+        'Most Texas private employers may choose not to carry workers’ comp. An employer that opts out, a non-subscriber, has to notify the Texas Department of Insurance, Division of Workers’ Compensation in writing (section 406.004) and tell new hires and employees whether it carries coverage (section 406.005). If an injured employee sues, a non-subscriber can’t argue that the employee was partly at fault, assumed the risk or was hurt by a co-worker (section 406.033).',
+        'Caregiver work means lifting and transfers, so back injuries are common. For a new agency the choice is usually between a workers’ comp policy and a non-subscriber plan built for that lawsuit exposure. Franchise agreements, managed care contracts and referral partners often require workers’ comp, which settles it.'
+      ], link: 'homeCareWc' },
+      { h: 'What underwriters ask a new Texas home care business', list: [
+        'Your HCSSA license status and service categories, and the services you won’t offer',
+        'Counties served and expected start date',
+        'Number of caregivers, W-2 or 1099, and estimated first-year payroll',
+        'Projected first-year revenue or visits',
+        'The owners’ background in care or management',
+        'How you screen, train and supervise caregivers',
+        'Whether caregivers drive clients or run errands in their own cars',
+        'Whether you will carry workers’ comp or be a non-subscriber',
+        'Any franchise, payer or referral contract, with its insurance section'
+      ], link: 'startupNoHistory' },
+      { h: 'Add later, when things change', grid: [
+        ['Hired and non-owned auto', 'When caregivers start driving clients or running errands, if it isn’t on the liability policy from day one.'],
+        ['Higher limits or an umbrella', 'When a payer, franchisor or referral partner asks for more than the base limits.'],
+        ['Cyber', 'When you keep client health or payment records electronically, or a contract asks for it.'],
+        ['Employment practices liability', 'As the team grows and you hire, discipline and let go of more caregivers.']
+      ], link: 'homeCareAuto' },
+      { h: 'How to get the package in place', steps: [
+        ['First', 'Send us your entity name, HCSSA service categories, counties, start date, caregiver count, your workers’ comp plan and any contract that sets an insurance requirement. New with no history is fine.'],
+        ['Next', 'We put the liability, bond and workers’ comp in front of our carriers together and come back with one package, and what each piece needs to bind.'],
+        ['Before your first client', 'Bind, get the certificates, and send them to the payer, franchisor or referral source that asked.']
+      ] },
+      { h: 'How Coast & Marsh helps in Texas', p: [
+        'Coast & Marsh is an independent agency based in Florida and licensed in Texas as a nonresident agent. We build the C&M Caregiver Package around your service categories and contracts, keep one contact for all three pieces, and work by phone and email.'
+      ], link: 'texasHub' }
+    ],
+    faqs: [
+      ['What insurance does a new home aide business need in Texas?', 'Most start with one liability policy that combines general liability, professional liability and abuse and molestation coverage, plus a client theft bond, and decide whether to carry workers’ comp or be a non-subscriber. Contracts and franchise agreements usually set the limits.'],
+      ['Does an HCSSA license require insurance or a bond?', 'We found no dollar insurance requirement and no surety bond requirement in Chapter 142, Health and Safety Code. Applicants must show sufficient financial resources (section 142.004). Confirm with HHSC whether its rules or your contracts add one.'],
+      ['Do I have to carry workers’ comp for caregivers in Texas?', 'Most private employers may choose (Labor Code section 406.002). Non-subscribers must notify the Division of Workers’ Compensation and their employees, and lose key defenses if an injured employee sues (sections 406.004, 406.005 and 406.033). Contracts often require coverage.'],
+      ['Does general liability cover abuse and molestation claims?', 'Often not, or only at a small sublimit. In home care it should be added on purpose and shown in writing with its limit.'],
+      ['Can Coast & Marsh insure a new Texas home care agency?', 'Yes. Coast & Marsh holds a Texas nonresident license and works with new agencies by phone and email. New with no loss history is fine.']
+    ],
+    related: ['homeCareTxGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise', 'startupNoHistory', 'texasHub', 'homeCare'],
+    cta: { ...HOMECARE_CTA, title: 'Starting a home aide business in Texas?', text: 'Tell us your HCSSA service categories, caregiver count, start date and workers’ comp plan, and we’ll put the liability, bond and workers’ comp in front of our carriers as one package. Or call or text 904-988-5026.' },
+    emailItems: EMAIL_QUOTE_HOME_CARE,
+    emailSubject: 'New home care business insurance package (Texas)',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Statute references reflect Texas Health and Safety Code Chapter 142 and Labor Code Chapter 406 as read in December 2026; HHSC rules (26 TAC Chapter 558) and contracts may add requirements, so confirm with HHSC and the Texas Department of Insurance. Bond terms and amounts vary. Eligibility, pricing and terms are set by the insurer or surety.'
   },
   homeCareAlGuidelines: {
     kind: 'article',
