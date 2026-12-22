@@ -945,7 +945,7 @@ export const GUIDES = {
       ['Should I just go to Citizens?', 'Citizens can be an option, but it has eligibility rules, coverage limits and flood requirements, and you may be required to take a private offer if one is available within a set range of the Citizens premium. A higher-value home often needs a different market.'],
       ['Is a surplus lines policy safe?', 'Surplus lines insurers are regulated differently and are not backed by the Florida Insurance Guaranty Association. They can be the right fit for homes the standard market will not write. We explain the differences before you decide.']
     ],
-    related: ['privateFlood', 'privateValuables', 'privateClient'],
+    related: ['privateFlood', 'privateValuables', 'privateRebuildCost', 'privateClient'],
     cta: PRIVATE_CTA,
     emailItems: EMAIL_QUOTE_PRIVATE_CLIENT,
     emailSubject: 'Home insurance non-renewal',
@@ -986,7 +986,7 @@ export const GUIDES = {
       ['Is there a waiting period on flood insurance?', 'Most new NFIP policies have a 30-day waiting period, with some exceptions. Private flood waiting periods vary, and insurers usually stop binding new coverage when a storm is approaching.'],
       ['Does flood insurance cover my pool, seawall or dock?', 'NFIP policies generally exclude them. Some private flood policies include limited coverage. Check the policy wording, and ask us to compare.']
     ],
-    related: ['privateNonRenewal', 'privateValuables', 'privateClient'],
+    related: ['privateNonRenewal', 'privateValuables', 'privateRebuildCost', 'privateClient'],
     cta: PRIVATE_CTA,
     emailItems: EMAIL_QUOTE_PRIVATE_CLIENT,
     emailSubject: 'Flood insurance review',
@@ -1031,6 +1031,53 @@ export const GUIDES = {
     cta: PRIVATE_CTA,
     emailItems: EMAIL_QUOTE_PRIVATE_CLIENT,
     emailSubject: 'Jewelry, watch and art coverage',
+    note: PRIVATE_NOTE
+  },
+  privateRebuildCost: {
+    kind: 'article',
+    segment: 'personal',
+    group: 'private',
+    date: '2026-12-22',
+    parent: 'privateClient',
+    path: '/guides/rebuild-cost-replacement-cost-coastal-florida-home',
+    eyebrow: 'PRIVATE CLIENT',
+    title: 'Rebuild Cost vs Market Value: Insuring a Higher-Value Coastal Florida Home',
+    metaTitle: 'Rebuild Cost vs Market Value for Coastal Florida Homes',
+    description: 'Why a coastal Florida home’s dwelling limit should follow rebuild cost, not market value: replacement cost estimates, extended and guaranteed replacement cost, ordinance or law coverage under Florida law, and how claims are paid.',
+    lead: 'The dwelling limit on a home policy should be what it would cost to rebuild the house, not what the house would sell for. On a $1M-plus coastal home those two numbers can be far apart in either direction. Coast & Marsh, an independent agency in Ponte Vedra Beach, helps Florida homeowners set a dwelling limit based on the house itself.',
+    sections: [
+      { h: 'Market value is not rebuild cost', p: ['Market value includes the land, the view and the neighborhood. None of that burns down or blows away. Rebuild cost is labor, materials, permits, demolition and debris removal for the structure you have, built to today’s code. On an oceanfront lot the land can be most of the price, so the rebuild number may be lower than the sale price. On a custom home with high-end finishes, or after a storm when contractors are scarce, it can be higher.'] },
+      { h: 'What drives rebuild cost on the coast', list: [
+        'Square footage, number of stories and the foundation, including pilings or an elevated slab',
+        'Construction type and quality of finishes: custom millwork, stone, imported tile, high-end windows',
+        'Roof type, impact windows and doors, and other wind features required by current code',
+        'Access for crews and equipment on a barrier island or a narrow lot',
+        'Demand after a storm, when many homes need the same trades at once',
+        'Pools, docks, seawalls and outbuildings, which may need their own limits or a separate policy'
+      ] },
+      { h: 'Getting a real estimate', p: ['Insurers usually run a replacement cost estimate from a software tool using the details they have on file. That is a starting point, not a guarantee. For a higher-value or custom home, an appraisal by a replacement cost appraiser who walks the house gives a number based on what is actually there. Update it after a renovation or addition, and keep plans, permits and photos of finishes stored somewhere other than the home.'] },
+      { h: 'Replacement cost, extended and guaranteed', grid: [
+        ['Replacement cost', 'Pays to repair or rebuild with materials of like kind and quality, up to the dwelling limit. Under Florida law, an insurer must offer replacement cost coverage on the dwelling before issuing a homeowners policy.'],
+        ['Extended replacement cost', 'Adds a cushion above the dwelling limit, set as a percentage by the insurer, for when rebuilding costs more than expected. The percentage and the conditions differ by policy.'],
+        ['Guaranteed replacement cost', 'Pays to rebuild even above the dwelling limit, usually only if the home was insured to the insurer’s estimate. Florida law allows it, but few insurers offer it and availability depends on the home.'],
+        ['Actual cash value', 'Replacement cost minus depreciation. This is often how the first payment on a dwelling claim is made, with the rest paid as repairs are done.']
+      ] },
+      { h: 'Ordinance or law: paying to rebuild to today’s code', p: ['Older homes often have to be rebuilt to the current Florida Building Code, which can mean a new roof deck, impact openings or other upgrades. Basic replacement cost does not pay for code upgrades. Florida law requires insurers to offer ordinance or law coverage of 25% or 50% of the dwelling limit, and a homeowners policy includes the 25% level unless you reject it in writing on an approved form. On an older coastal home, ask whether 50% makes sense. If the home is in a flood zone and is badly damaged, the local floodplain rules may also require elevation or other changes; confirm with your county or city floodplain office.'] },
+      { h: 'How a dwelling claim gets paid in Florida', p: ['Under Florida law, on a partial dwelling loss the insurer must first pay at least the actual cash value, less the deductible, and then pay the rest as repairs are made and costs are incurred. On a total loss of the dwelling, the insurer must pay replacement cost without holding back depreciation. Either way, payment is capped by the policy’s limits, which is why a dwelling limit that matches real rebuild cost matters.'] },
+      { h: 'Coverage needed by a closing date', p: ['If you are buying a coastal home, the lender will want proof of coverage before closing. Start the insurance as soon as you have a contract: ask the seller for the wind mitigation report, roof permit and any elevation certificate, and order inspections the insurer may need. A first-time buyer or a buyer moving from out of state with no Florida policy history can still be insured; it just takes more lead time.'] },
+      { h: 'How Coast & Marsh helps', p: ['We compare your dwelling limit to a rebuild estimate, arrange a replacement cost appraisal for higher-value homes, and put your coverage in front of our carriers, asking about extended replacement and higher ordinance or law limits where they are offered. We look at flood, the boat and the umbrella at the same time, so the limits line up. We cannot promise availability for any home.'], link: 'privateClient' }
+    ],
+    faqs: [
+      ['Should my dwelling limit equal my home’s market value?', 'No. The dwelling limit should match what it would cost to rebuild the house. Market value includes the land, which does not need to be rebuilt, and it can be higher or lower than rebuild cost.'],
+      ['How do I find out what my home would cost to rebuild?', 'Start with the insurer’s replacement cost estimate, then check it. For a higher-value or custom home, a replacement cost appraisal by someone who walks the house is more reliable. Update it after renovations.'],
+      ['What is ordinance or law coverage?', 'It pays the extra cost of rebuilding to current building codes. Florida insurers must offer it at 25% or 50% of the dwelling limit, and a homeowners policy includes 25% unless you reject it in writing.'],
+      ['Is guaranteed replacement cost available in Florida?', 'Florida law allows it, but few insurers offer it on coastal homes and it usually requires insuring the home to the insurer’s estimate. Extended replacement cost, which adds a set percentage above the limit, is more common.'],
+      ['Will the insurer pay the full rebuild cost right away?', 'On a partial loss, Florida law lets the insurer pay actual cash value first and the rest as repairs are made. On a total loss of the dwelling, replacement cost is paid without holding back depreciation, up to the policy limit.']
+    ],
+    related: ['privateNonRenewal', 'privateFlood', 'privateClient'],
+    cta: PRIVATE_CTA,
+    emailItems: EMAIL_QUOTE_PRIVATE_CLIENT,
+    emailSubject: 'Rebuild cost and dwelling limit review',
     note: PRIVATE_NOTE
   },
   // ---------- Contractors ----------

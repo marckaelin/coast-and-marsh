@@ -12,7 +12,7 @@ export const metadata = {
 };
 
 const pieces = [
-  ['The home', 'Dwelling limits that keep up with rebuild costs on the coast, extended or guaranteed replacement cost where available, and a clear view of the hurricane deductible before a storm, not after.'],
+  ['The home', 'Dwelling limits that keep up with rebuild costs on the coast, extended or guaranteed replacement cost where available, and a clear view of the hurricane deductible before a storm, not after.', '/guides/rebuild-cost-replacement-cost-coastal-florida-home'],
   ['Wind and flood', 'Government flood policies cap the building at $250,000. Waterfront and higher-value homes often need private or excess flood above that, and most new flood policies have a waiting period.', '/guides/private-flood-insurance-florida'],
   ['Boats and yachts', 'Agreed value, navigational limits and a written hurricane plan, coordinated with your home and umbrella so liability limits line up.', '/boat-insurance'],
   ['Jewelry, watches and art', 'Standard home policies cap theft of jewelry and watches at a low amount. Scheduling pieces covers them for appraised value, often including loss, and fine art can be insured at agreed value, in transit too.', '/guides/insure-jewelry-watches-art-florida'],
@@ -117,6 +117,7 @@ export default function PrivateClient() {
         <li><a href="/guides/florida-home-insurance-non-renewed">Florida home insurance non-renewed? What to do next</a></li>
         <li><a href="/guides/private-flood-insurance-florida">Private and excess flood insurance in Florida</a></li>
         <li><a href="/guides/insure-jewelry-watches-art-florida">How to insure jewelry, watches and art in Florida</a></li>
+        <li><a href="/guides/rebuild-cost-replacement-cost-coastal-florida-home">Rebuild cost vs market value for coastal Florida homes</a></li>
         <li><a href="/boat-insurance">Florida boat and yacht insurance</a></li>
       </ul>
 
