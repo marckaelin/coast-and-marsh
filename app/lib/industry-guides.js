@@ -1337,11 +1337,87 @@ export const GUIDES = {
       ['Can a companion agency provide personal care?', 'Florida’s definitions in section 400.462 say a companion or homemaker may not provide hands-on personal care. Talk to AHCA about licensure before adding it, and tell your insurer.'],
       ['When does a Florida home care business need workers’ comp?', 'Outside construction, generally once it has four or more employees, including part-time caregivers. Franchise agreements and contracts often require it sooner.']
     ],
-    related: ['homeCare', 'homeCareTxGuidelines', 'homeCareAlGuidelines', 'homeCareAhca', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
+    related: ['homeCarePackageFl', 'homeCare', 'homeCareTxGuidelines', 'homeCareAlGuidelines', 'homeCareAhca', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
     cta: { ...HOMECARE_CTA, title: 'Need a certificate for AHCA, a franchisor or a contract?', text: 'Tell us your license type, services and deadline, and we’ll put your coverage in front of our carriers. Or call or text 904-988-5026.' },
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home care insurance quote (Florida)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Statute references reflect the 2026 Florida Statutes (sections 400.462, 400.471, 400.506, 400.509, 400.512 and Chapter 440) as read in December 2026; AHCA rules may add requirements, so confirm with AHCA. Eligibility, pricing and terms are set by the insurer.'
+  },
+  homeCarePackageFl: {
+    kind: 'article',
+    segment: 'homeCare',
+    group: 'homecare',
+    date: '2026-12-22',
+    parent: 'homeCare',
+    path: '/guides/florida-home-aide-business-insurance-package',
+    eyebrow: 'HOME CARE AGENCY INSURANCE',
+    title: 'Starting a Home Aide Business in Florida: The Insurance Package (Liability, Abuse Coverage, Bond and Workers’ Comp)',
+    metaTitle: 'Insurance Package for a New Florida Home Aide Business (2026)',
+    description: 'The three pieces a new Florida home aide, companion or home care business usually buys together: one liability policy with general, professional and abuse and molestation coverage, a client theft bond, and workers’ comp. What each covers, what Florida requires by license type, and what underwriters ask a startup.',
+    lead: 'Most new home aide businesses in Florida end up needing the same three things before the first client: a liability policy that includes abuse and molestation coverage, a bond that protects clients from theft, and workers’ comp once the team grows. Buying them as one package from one agent means one set of answers, matching certificates and one contact when a client or referral source asks for proof. Here is what goes in the package, what Florida actually requires, and what to have ready.',
+    sections: [
+      { h: 'The package at a glance', grid: [
+        ['1. Liability: general, professional and abuse', 'One policy written for home care that combines general liability (injury or damage in a client’s home), professional liability (claims about the care itself, such as a fall during a transfer) and abuse and molestation coverage. Hired and non-owned auto can often be added for caregivers who drive their own cars for work.'],
+        ['2. Client theft bond', 'Pays a client when a caregiver steals from them. Families and referral sources ask for it, and franchise agreements often name an amount. It isn’t a license bond: we found no Florida bond requirement for companion, homemaker, nurse registry or home health agency licensing.'],
+        ['3. Workers’ compensation', 'Covers caregivers hurt on the job, which in home care usually means lifting and transfers. Florida requires it once you have four employees outside construction, counting part-time caregivers.']
+      ] },
+      { h: 'What Florida requires, by license type', p: [
+        'What the state requires depends on how you are licensed or registered with AHCA. Our Florida guide by license type covers it in full. The short version for a new business:'
+      ], list: [
+        'Companion or homemaker provider registered under section 400.509: no state insurance or bond minimum that we found',
+        'Nurse registry licensed under section 400.506: no dollar insurance minimum that we found',
+        'Home health agency licensed under section 400.471: malpractice and liability insurance of at least $250,000 per claim, with proof sent to AHCA with the initial application and every renewal',
+        'All three: Level 2 background screening (section 400.512) and workers’ comp under Chapter 440 at four or more employees'
+      ], link: 'homeCareFlGuidelines' },
+      { h: 'Why the liability policy needs all three parts', p: [
+        'A standard general liability policy is built for slips and property damage. Home care claims usually allege something about the care: a client fell while a caregiver was helping them, a reminder was missed, or a caregiver is accused of mistreating a client. Those claims fall to professional liability and abuse and molestation coverage, which general liability alone often excludes or caps at a small sublimit.',
+        'Ask to see in writing that abuse and molestation is included and at what limit, and that professional liability is rated for the services you actually offer. Companions and homemakers may not provide hands-on personal care under section 400.462, so talk to AHCA and your agent before you add it.'
+      ], link: 'homeCareAbuse' },
+      { h: 'The bond: what it is and what it isn’t', p: [
+        'A client theft bond, sometimes called a home care or fidelity bond, pays a client for money or property a caregiver steals. It is written by a surety company, separately from the liability policy, and amounts such as $10,000 or $25,000 are common; a franchise agreement or contract may set the amount. Bond terms differ on what proof of theft is needed before a claim is paid, so read that part.',
+        'It doesn’t pay for injuries, and it doesn’t guarantee that the business follows state rules. In home care the bond is about client trust and contracts, not the license.'
+      ] },
+      { h: 'Workers’ comp for a new Florida home care business', p: [
+        'Under section 440.02, Florida Statutes, a business outside construction generally must carry workers’ comp once it has four or more employees. Part-time caregivers count the same as full-time ones, so a small agency can get there quickly. Owners who are corporate officers of a non-construction business can elect an exemption for themselves through the Division of Workers’ Compensation; caregivers can’t be exempted.',
+        'Below four employees it is still worth pricing, because franchise agreements, referral partners and payers often require it, and a caregiver’s back injury can turn into a claim against the agency. Paying caregivers on a 1099 doesn’t settle the question; how the work is supervised and paid does.'
+      ], link: 'homeCareWc' },
+      { h: 'What underwriters ask a new home care business', list: [
+        'Your license or registration type, and the services you will and won’t offer',
+        'Counties served and expected start date',
+        'Number of caregivers, W-2 or 1099, and estimated first-year payroll',
+        'Projected first-year revenue or visits',
+        'The owners’ background in care or management',
+        'How you screen, train and supervise caregivers',
+        'Whether caregivers drive clients or run errands in their own cars',
+        'Any franchise, payer or referral contract, with its insurance section'
+      ], link: 'startupNoHistory' },
+      { h: 'Add later, when things change', grid: [
+        ['Hired and non-owned auto', 'When caregivers start driving clients or running errands, if it isn’t on the liability policy from day one.'],
+        ['Higher limits or an umbrella', 'When a payer, franchisor or referral partner asks for more than the base limits.'],
+        ['Cyber', 'When you keep client health or payment records electronically, or a contract asks for it.'],
+        ['Employment practices liability', 'As the team grows and you hire, discipline and let go of more caregivers.']
+      ], link: 'homeCareAuto' },
+      { h: 'How to get the package in place', steps: [
+        ['First', 'Send us your entity name, license or registration type, services, counties, start date, caregiver count and any contract that sets an insurance requirement. New with no history is fine.'],
+        ['Next', 'We put the liability, bond and workers’ comp in front of our carriers together and come back with one package, and what each piece needs to bind.'],
+        ['Before your first client', 'Bind, get the certificates, and send them to AHCA, the franchisor or the referral source that asked.']
+      ] },
+      { h: 'How Coast & Marsh helps', p: [
+        'Coast & Marsh is an independent agency in Ponte Vedra Beach. We build the C&M Caregiver Package around your services and contracts, keep one contact for all three pieces, and work with new agencies across Florida by phone and email.'
+      ], link: 'homeCare' }
+    ],
+    faqs: [
+      ['What insurance does a new home aide business need in Florida?', 'Most start with one liability policy that combines general liability, professional liability and abuse and molestation coverage, plus a client theft bond, and add workers’ comp at four employees or sooner if a contract asks. A licensed home health agency must also show AHCA at least $250,000 per claim (section 400.471(3), Florida Statutes).'],
+      ['Does Florida require a bond for a home care business?', 'We found no bond requirement in sections 400.471, 400.506 or 400.509, Florida Statutes. The client theft bond most agencies carry is asked for by clients, franchisors and referral partners, not the state. Confirm with AHCA.'],
+      ['Does general liability cover abuse and molestation claims?', 'Often not, or only at a small sublimit. In home care it should be added on purpose and shown in writing with its limit.'],
+      ['When does a Florida home care startup need workers’ comp?', 'Generally at four or more employees outside construction, counting part-time caregivers (section 440.02). Owners who are corporate officers can elect an exemption for themselves. Contracts often require coverage sooner.'],
+      ['Can I buy the package before I have clients or a license?', 'Yes. New home care businesses with no loss history can be written, and a home health agency has to, since proof of coverage goes in with the license application.']
+    ],
+    related: ['homeCareFlGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise', 'startupNoHistory', 'homeCare'],
+    cta: { ...HOMECARE_CTA, title: 'Starting a home aide business in Florida?', text: 'Tell us your license type, services, caregiver count and start date, and we’ll put the liability, bond and workers’ comp in front of our carriers as one package. Or call or text 904-988-5026.' },
+    emailItems: EMAIL_QUOTE_HOME_CARE,
+    emailSubject: 'New home care business insurance package (Florida)',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Statute references reflect the 2026 Florida Statutes (sections 400.462, 400.471, 400.506, 400.509, 400.512 and 440.02) as read in December 2026; AHCA rules and your contracts may add requirements, so confirm with AHCA and the Division of Workers’ Compensation. Bond terms and amounts vary. Eligibility, pricing and terms are set by the insurer or surety.'
   },
   homeCareTxGuidelines: {
     kind: 'article',
