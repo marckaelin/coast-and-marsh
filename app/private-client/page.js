@@ -16,7 +16,7 @@ const pieces = [
   ['Wind and flood', 'Government flood policies cap the building at $250,000. Waterfront and higher-value homes often need private or excess flood above that, and most new flood policies have a waiting period.', '/guides/private-flood-insurance-florida'],
   ['Boats and yachts', 'Agreed value, navigational limits and a written hurricane plan, coordinated with your home and umbrella so liability limits line up.', '/boat-insurance'],
   ['Jewelry, watches and art', 'Standard home policies cap theft of jewelry and watches at a low amount. Scheduling pieces covers them for appraised value, often including loss, and fine art can be insured at agreed value, in transit too.', '/guides/insure-jewelry-watches-art-florida'],
-  ['Golf carts', 'Many homeowners policies cover a golf cart only on your property. On community roads and trails, a golf cart policy with liability closes the gap; street-legal carts need auto coverage.'],
+  ['Golf carts', 'Many homeowners policies cover a golf cart only on your property. On community roads and trails, a golf cart policy with liability closes the gap; street-legal carts need auto coverage.', '/guides/insure-boats-golf-carts-collections-with-florida-home'],
   ['Parties and events at home', 'Weddings, fundraisers and big gatherings bring guests, vendors and alcohol. An event policy, host liquor liability and a check of vendors’ insurance keep one evening from becoming a lawsuit.'],
   ['Umbrella liability', 'More to protect means more to lose in a lawsuit. A personal umbrella sits over the home, autos, boat and golf cart, but only if each underlying policy carries the limits it requires.']
 ];
@@ -118,6 +118,7 @@ export default function PrivateClient() {
         <li><a href="/guides/private-flood-insurance-florida">Private and excess flood insurance in Florida</a></li>
         <li><a href="/guides/insure-jewelry-watches-art-florida">How to insure jewelry, watches and art in Florida</a></li>
         <li><a href="/guides/rebuild-cost-replacement-cost-coastal-florida-home">Rebuild cost vs market value for coastal Florida homes</a></li>
+        <li><a href="/guides/insure-boats-golf-carts-collections-with-florida-home">Insuring boats, golf carts and collections with the Florida home</a></li>
         <li><a href="/boat-insurance">Florida boat and yacht insurance</a></li>
       </ul>
 

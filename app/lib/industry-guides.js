@@ -1027,7 +1027,7 @@ export const GUIDES = {
       ['Are luxury watches covered when I travel?', 'Scheduled items are often covered worldwide, but terms vary by insurer. Check the policy before a trip, and ask about limits for items in a hotel safe.'],
       ['How is fine art insured?', 'Usually on an agreed value basis set by appraisal, with options for breakage, transit and pieces on loan. Larger collections may need a separate fine art policy.']
     ],
-    related: ['privateNonRenewal', 'privateFlood', 'privateClient'],
+    related: ['privateNonRenewal', 'privateFlood', 'privateBoatsCartsCollections', 'privateClient'],
     cta: PRIVATE_CTA,
     emailItems: EMAIL_QUOTE_PRIVATE_CLIENT,
     emailSubject: 'Jewelry, watch and art coverage',
@@ -1074,10 +1074,57 @@ export const GUIDES = {
       ['Is guaranteed replacement cost available in Florida?', 'Florida law allows it, but few insurers offer it on coastal homes and it usually requires insuring the home to the insurer’s estimate. Extended replacement cost, which adds a set percentage above the limit, is more common.'],
       ['Will the insurer pay the full rebuild cost right away?', 'On a partial loss, Florida law lets the insurer pay actual cash value first and the rest as repairs are made. On a total loss of the dwelling, replacement cost is paid without holding back depreciation, up to the policy limit.']
     ],
-    related: ['privateNonRenewal', 'privateFlood', 'privateClient'],
+    related: ['privateNonRenewal', 'privateFlood', 'privateBoatsCartsCollections', 'privateClient'],
     cta: PRIVATE_CTA,
     emailItems: EMAIL_QUOTE_PRIVATE_CLIENT,
     emailSubject: 'Rebuild cost and dwelling limit review',
+    note: PRIVATE_NOTE
+  },
+  privateBoatsCartsCollections: {
+    kind: 'article',
+    segment: 'personal',
+    group: 'private',
+    date: '2026-12-23',
+    parent: 'privateClient',
+    path: '/guides/insure-boats-golf-carts-collections-with-florida-home',
+    eyebrow: 'PRIVATE CLIENT',
+    title: 'Boats, Golf Carts and Collections: Insuring What Sits Beside the Florida Home',
+    metaTitle: 'Insuring Boats, Golf Carts and Collections in Florida',
+    description: 'Why boats, golf carts, low-speed vehicles and collections usually need their own coverage in Florida, what state law says about carts on public roads, and how to keep each policy lined up with your umbrella.',
+    lead: 'A homeowners policy is built for the house and what is normally inside it. The boat at the dock, the golf cart on the community roads and a wine or memorabilia collection often fall outside it, or are covered only up to a small limit. Coast & Marsh, an independent agency in Ponte Vedra Beach, reviews these alongside the home so the gaps between policies are closed.',
+    sections: [
+      { h: 'Why the home policy is not enough', p: ['Home policies usually limit or exclude watercraft and motorized vehicles away from the residence, and they cap categories like collectibles at amounts set in the policy. Each of these items tends to need its own policy or a scheduled endorsement. Read the property and liability exclusions on your homeowners policy, or ask us to, before assuming a boat or cart is covered.'] },
+      { h: 'Boats and yachts', list: [
+        'Agreed value: the hull is insured for a value set at the start, rather than depreciated value at the time of loss',
+        'Navigational limits: where and when the boat may be used, which matters if you cruise to the Bahamas or move the boat seasonally',
+        'Liability, including injury to guests, damage to other boats or docks, wreck removal and fuel spill cleanup',
+        'Who may operate the boat, and their experience',
+        'Marina, dock or storage contracts, which often require a stated liability limit and ask to be named on your policy',
+        'Named storm terms, including any written plan the policy asks for, which are part of the policy all year'
+      ], link: 'boatHub' },
+      { h: 'Florida boater education rule', p: ['Under Florida law, a person born on or after January 1, 1988 may not operate a boat with a motor of 10 horsepower or more unless they carry a boating safety education identification card, or another document the law accepts, along with photo ID. There are exemptions, such as a U.S. Coast Guard licensed master. If family members or guests will drive your boat, tell your agent, because who operates the boat is part of how it is insured.'] },
+      { h: 'Golf carts and low-speed vehicles', grid: [
+        ['Golf cart', 'Under Florida law, a vehicle built for use on a golf course and not able to go faster than 20 mph. It may use county roads and city streets only where the local government has designated them for golf carts, generally between sunrise and sunset. A driver under 18 must have a learner’s license or driver license.'],
+        ['Low-speed vehicle (LSV)', 'A four-wheeled vehicle with a top speed above 20 and up to 25 mph, including neighborhood electric vehicles. It may run on streets posted at 35 mph or less, must be titled, registered and insured under Florida’s vehicle registration law, and the driver must have a valid driver license.'],
+        ['What the home policy may do', 'Some homeowners policies cover a golf cart only on your own property. On community roads, trails or at the club, a separate golf cart policy with liability is the usual fix.'],
+        ['What an LSV needs', 'Because an LSV is registered like a car, it needs auto-style coverage. Ask what the registration law requires and what liability limit your umbrella asks for.']
+      ] },
+      { h: 'Collections', p: ['Wine, cars, sports memorabilia, coins, firearms and similar collections can outgrow the limits on a homeowners policy. A collection can often be scheduled on a valuables policy at agreed value, or insured on a policy built for that type of collection. Keep appraisals current, photograph each piece, and store the records off the property. Jewelry, watches and art are covered in our separate guide.'], link: 'privateValuables' },
+      { h: 'Line everything up with the umbrella', p: ['A personal umbrella sits over the home, autos, boat and golf cart, but only if each underlying policy carries the liability limit the umbrella requires. A boat or cart added later, or a new driver in the family, can open a gap no one notices until a claim. When anything on this list changes, the umbrella should be checked too.'] },
+      { h: 'Coverage needed by a date', p: ['Buying a boat with a loan, signing a marina slip contract or taking delivery of a new cart or LSV all come with someone asking for proof of insurance by a date. Start as soon as you have the purchase details: year, make, model, value, where it will be kept, and who will operate it. A first-time boat owner with no boating history can still be insured; boating courses and prior experience help, and it takes a little more lead time.'] },
+      { h: 'How Coast & Marsh helps', p: ['We read your homeowners policy for what it leaves out, then put the boat, cart and collections in front of our carriers along with the home, and check every limit against your umbrella. You get one contact for all of it. We cannot promise availability or a lower price for any boat, vehicle or collection.'], link: 'privateClient' }
+    ],
+    faqs: [
+      ['Does my homeowners policy cover my boat?', 'Usually only in a limited way, for small boats and low limits, if at all. Most boats need their own boat or yacht policy. Check the watercraft wording on your homeowners policy.'],
+      ['Do I need insurance for a golf cart in Florida?', 'Florida law does not set an insurance requirement for golf carts in the golf cart statute, but a cart can still cause injury or damage. Many homeowners policies cover a cart only on your property, so a golf cart policy with liability is common for community roads.'],
+      ['What is the difference between a golf cart and a low-speed vehicle?', 'A golf cart cannot exceed 20 mph. A low-speed vehicle goes above 20 and up to 25 mph, must be titled, registered and insured, and may run on roads posted at 35 mph or less.'],
+      ['Can my teenager drive our golf cart?', 'On public roads designated for golf carts, Florida law requires a driver under 18 to have a learner’s license or driver license. Tell your agent who drives the cart.'],
+      ['How do I insure a wine or memorabilia collection?', 'Schedule it at agreed value on a valuables policy or use a policy built for that kind of collection. Keep appraisals and photos current and stored off the property.']
+    ],
+    related: ['privateValuables', 'privateRebuildCost', 'privateFlood', 'privateClient'],
+    cta: PRIVATE_CTA,
+    emailItems: EMAIL_QUOTE_PRIVATE_CLIENT,
+    emailSubject: 'Boat, golf cart and collections review',
     note: PRIVATE_NOTE
   },
   // ---------- Contractors ----------
@@ -2113,6 +2160,7 @@ export const GUIDES = {
     note: 'General information only, not legal advice, a quote or a coverage determination. Workers’ comp rules summarized here reflect section 440.02, Florida Statutes, and Division of Workers’ Compensation guidance as of December 2026; confirm your situation with the Division of Workers’ Compensation. Policy and bond wording differs by insurer. Eligibility, pricing and terms are set by the insurer.'
   },
   privateClient: { path: '/private-client', title: 'Private client insurance for coastal Florida homes' },
+  boatHub: { path: '/boat-insurance', title: 'Florida boat and yacht insurance' },
   contractorHub: { path: '/contractor-insurance', title: 'Florida contractor insurance' },
   newContractors: { path: '/contractor-insurance/new-contractors', title: 'Insurance for new Florida contractors and startups' },
   contractorLicenseReq: { path: '/guides/florida-contractor-license-insurance-requirements', title: 'Florida contractor license insurance requirements' },
