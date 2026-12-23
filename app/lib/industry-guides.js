@@ -986,7 +986,7 @@ export const GUIDES = {
       ['Is there a waiting period on flood insurance?', 'Most new NFIP policies have a 30-day waiting period, with some exceptions. Private flood waiting periods vary, and insurers usually stop binding new coverage when a storm is approaching.'],
       ['Does flood insurance cover my pool, seawall or dock?', 'NFIP policies generally exclude them. Some private flood policies include limited coverage. Check the policy wording, and ask us to compare.']
     ],
-    related: ['privateNonRenewal', 'privateValuables', 'privateRebuildCost', 'privateClient'],
+    related: ['privateNonRenewal', 'privateValuables', 'privateRebuildCost', 'privateHurricaneChecklist', 'privateClient'],
     cta: PRIVATE_CTA,
     emailItems: EMAIL_QUOTE_PRIVATE_CLIENT,
     emailSubject: 'Flood insurance review',
@@ -1074,10 +1074,60 @@ export const GUIDES = {
       ['Is guaranteed replacement cost available in Florida?', 'Florida law allows it, but few insurers offer it on coastal homes and it usually requires insuring the home to the insurer’s estimate. Extended replacement cost, which adds a set percentage above the limit, is more common.'],
       ['Will the insurer pay the full rebuild cost right away?', 'On a partial loss, Florida law lets the insurer pay actual cash value first and the rest as repairs are made. On a total loss of the dwelling, replacement cost is paid without holding back depreciation, up to the policy limit.']
     ],
-    related: ['privateNonRenewal', 'privateFlood', 'privateClient'],
+    related: ['privateNonRenewal', 'privateFlood', 'privateHurricaneChecklist', 'privateClient'],
     cta: PRIVATE_CTA,
     emailItems: EMAIL_QUOTE_PRIVATE_CLIENT,
     emailSubject: 'Rebuild cost and dwelling limit review',
+    note: PRIVATE_NOTE
+  },
+  privateHurricaneChecklist: {
+    kind: 'article',
+    segment: 'personal',
+    group: 'private',
+    date: '2026-12-23',
+    parent: 'privateClient',
+    path: '/guides/hurricane-season-insurance-checklist-coastal-florida-home',
+    eyebrow: 'PRIVATE CLIENT',
+    title: 'Hurricane-Season Insurance Checklist for Coastal Florida Homes',
+    metaTitle: 'Hurricane Insurance Checklist for Coastal Florida Homes',
+    description: 'A pre-season insurance checklist for coastal Florida homeowners: your hurricane deductible in dollars, the wind mitigation report, roof age rules, flood waiting periods, a home inventory, and Florida claim deadlines.',
+    lead: 'The time to fix a hurricane coverage gap is before a storm has a name. Once one is on the map, many insurers stop accepting new policies and changes until it passes. Coast & Marsh, an independent agency in Ponte Vedra Beach, walks coastal Florida homeowners through this list each year, well ahead of June 1.',
+    sections: [
+      { h: 'Why do this before the season starts', p: ['When a named storm threatens Florida, insurers commonly suspend binding new coverage and increases in coverage for the affected area until the storm passes. New flood policies usually have a waiting period too. A change you meant to make in August may not be possible in August. Do the review in the spring, or now, while every option is still open.'] },
+      { h: '1. Know your hurricane deductible in dollars', p: ['Most Florida home policies have a separate hurricane deductible, usually a percentage of the dwelling limit. On a higher-value home a small percentage can be a large number. Florida law requires the insurer to show the actual dollar amount of the hurricane deductible on your declarations page, so look there first.', 'Insurers must offer hurricane deductible options of $500, 2%, 5% and 10% of the dwelling limit, with some exceptions: a home insured for $250,000 or more does not have to be offered the $500 option, and a home insured from $1 million to under $3 million may be offered 3% in place of 2%. The hurricane deductible applies once per calendar year to all hurricane losses in that year, not once per storm. Make sure the dollar figure is money you could actually cover.'] },
+      { h: '2. Get or update your wind mitigation report', p: ['A wind mitigation inspection documents features that reduce hurricane damage: roof covering, roof deck attachment, roof-to-wall connection, roof shape, secondary water barrier and opening protection such as impact windows or shutters. It is done on the state’s Uniform Mitigation Verification Inspection Form (OIR-B1-1802), which was updated effective April 1, 2026.', 'Florida law requires insurers’ rate filings to include discounts or credits for these features, and insurers must also offer a reduced hurricane deductible or a discount when mitigation is in place. If you added impact windows, a new roof or shutters since your last report, a new inspection may change what you pay. If you ask for the inspection, you may be the one paying for it.'] },
+      { h: '3. Check your roof against the roof age rules', p: ['Under Florida law, for policies issued or renewed since July 1, 2022, an insurer cannot refuse to issue or renew a homeowners policy solely because the roof is less than 15 years old. If the roof is 15 years or older, you can have it inspected at your expense before the insurer requires replacement, and the insurer cannot refuse to write or renew solely because of age if the inspection shows at least 5 years of useful life left. Keep the roof permit and the date the full roof was last replaced; that is how roof age is counted.'] },
+      { h: '4. Close the flood gap', p: ['A home policy does not cover flood from storm surge or rising water. If the house is near the water, check that flood coverage is in place, that the building and contents limits fit the home, and whether you need excess flood above the government program’s limits. Most new government flood policies take effect 30 days after purchase, so this cannot wait until a storm is forecast.'], link: 'privateFlood' },
+      { h: '5. Make a home inventory', list: [
+        'Walk every room with a phone video, opening closets, cabinets and drawers',
+        'Photograph the outside of the house, the roof, docks, seawalls, fences and outbuildings',
+        'Keep receipts, appraisals and serial numbers for big purchases, art, jewelry and electronics',
+        'Store the inventory in the cloud or somewhere off the property, not only on a computer in the house',
+        'Redo it after a renovation or a major purchase'
+      ] },
+      { h: '6. Keep your documents where a storm can’t reach them', list: [
+        'Home, flood, auto, boat and umbrella declarations pages, with policy numbers',
+        'Your agent’s and each insurer’s claim phone numbers',
+        'The wind mitigation report, roof permit and any elevation certificate',
+        'Mortgage company contact details, since claim checks often name the lender too'
+      ] },
+      { h: '7. Don’t forget what isn’t the house', p: ['Boats, golf carts, cars and valuables each have their own storm questions. A boat policy may require a written hurricane plan and may limit where the boat can be during the season. Scheduled jewelry and art are usually covered separately from the home. Check that each underlying policy still meets what your umbrella requires.'], link: 'privateValuables' },
+      { h: 'After a storm: Florida claim deadlines', p: ['Under Florida law, notice of a new or reopened property claim must be given within 1 year after the date of loss, and a supplemental claim within 18 months. For a hurricane, the date of loss is the date the hurricane made landfall. Report damage as soon as you safely can, take photos and video before cleanup, make reasonable temporary repairs to prevent more damage, and keep every receipt. Do not throw out damaged items until the adjuster says you can.'] },
+      { h: 'Buying a home or moving coverage during the season', p: ['If you close on a coastal home between June and November, the lender will want proof of coverage before closing, and a named storm can freeze new policies for days. Start the insurance as soon as you have a contract: ask the seller for the wind mitigation report, roof permit and any elevation certificate. A buyer with no Florida policy history can still be insured; it just takes more lead time.'], link: 'privateRebuildCost' },
+      { h: 'How Coast & Marsh helps', p: ['We read your declarations pages with you, show the hurricane deductible in dollars, help arrange wind mitigation and roof inspections, and check flood, the boat and the umbrella at the same time. If something needs to change, we put your coverage in front of our carriers before storm season, when changes are still possible. We cannot promise availability or a lower price for any home.'], link: 'privateClient' }
+    ],
+    faqs: [
+      ['How do I find my hurricane deductible?', 'Look at your declarations page. Florida law requires insurers to show the actual dollar amount of the hurricane deductible there, not just the percentage.'],
+      ['Does the hurricane deductible apply to every storm?', 'No. In Florida the hurricane deductible applies once per calendar year to all covered hurricane losses in that year. A second hurricane in the same year uses whatever is left of it, or your regular deductible if that is higher.'],
+      ['Is a wind mitigation inspection worth it?', 'Often, yes, especially after a new roof, impact windows or shutters. Florida insurers’ rates must include credits for qualifying wind features, and the inspection is how they are documented. Ask your agent before you book one.'],
+      ['Can my insurer drop me because my roof is old?', 'Not solely for age if the roof is under 15 years old. If it is 15 or older, you can get an inspection, and if it shows 5 or more years of useful life left, the insurer cannot refuse to write or renew solely because of roof age.'],
+      ['Can I buy coverage when a hurricane is coming?', 'Usually not. Insurers commonly stop binding new policies and coverage increases when a named storm threatens, and new flood policies typically have a 30-day wait. Make changes before the season.'],
+      ['How long do I have to report hurricane damage in Florida?', 'Under Florida law, 1 year from the date of loss for a new or reopened claim and 18 months for a supplemental claim. For a hurricane, the date of loss is the landfall date. Report as soon as you safely can.']
+    ],
+    related: ['privateFlood', 'privateRebuildCost', 'privateValuables', 'privateClient'],
+    cta: PRIVATE_CTA,
+    emailItems: EMAIL_QUOTE_PRIVATE_CLIENT,
+    emailSubject: 'Hurricane season coverage review',
     note: PRIVATE_NOTE
   },
   // ---------- Contractors ----------

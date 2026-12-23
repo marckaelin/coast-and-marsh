@@ -118,6 +118,7 @@ export default function PrivateClient() {
         <li><a href="/guides/private-flood-insurance-florida">Private and excess flood insurance in Florida</a></li>
         <li><a href="/guides/insure-jewelry-watches-art-florida">How to insure jewelry, watches and art in Florida</a></li>
         <li><a href="/guides/rebuild-cost-replacement-cost-coastal-florida-home">Rebuild cost vs market value for coastal Florida homes</a></li>
+        <li><a href="/guides/hurricane-season-insurance-checklist-coastal-florida-home">Hurricane-season insurance checklist for coastal Florida homes</a></li>
         <li><a href="/boat-insurance">Florida boat and yacht insurance</a></li>
       </ul>
 
