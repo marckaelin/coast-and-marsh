@@ -775,7 +775,7 @@ export const GUIDES = {
       ['What should I send to get a quote?', 'A short description of your work, your Texas license type if you have one, annual revenue, payroll or employee count, vehicles, your current declarations page if handy, and the insurance section of any contract or lease that sets requirements.'],
       ['Do you work with new Texas businesses?', 'Yes. Startups and newly licensed contractors are a large part of what we do. Some carriers won’t quote a business with no history, so we go to the ones that will.']
     ],
-    related: ['homeCarePackageTx', 'homeCareTxGuidelines', 'homeCare', 'contractorHub', 'pestControl', 'startupNoHistory', 'alabamaHub'],
+    related: ['homeCarePackageTx', 'homeCareTxGuidelines', 'contractorTx', 'homeCare', 'contractorHub', 'pestControl', 'startupNoHistory', 'alabamaHub'],
     cta: { short: 'Call for a quote', label: 'Call or text 904-988-5026', href: 'tel:+19049885026', title: 'Want your Texas business insurance reviewed?', text: 'Call or text 904-988-5026, or email what you do and any contract insurance requirement to marc.kaelin@coastandmarsh.com.' },
     emailSubject: 'Business insurance quote (Texas)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Texas workers’ comp references reflect Labor Code Chapter 406 as read in December 2026; licensing boards and contracts may add requirements. Eligibility, pricing and terms are set by the insurer.'
@@ -1945,7 +1945,7 @@ export const GUIDES = {
       ['What if I sub out all of the work?', 'You still need general liability, and you are responsible for workers’ comp for your subs’ employees if a sub doesn’t have its own coverage. Collect a certificate from every sub before they start.'],
       ['How fast can a new contractor get a certificate?', 'It depends on the trade and the information you send. Send your license type, the work you do, estimates and the contract’s insurance page at the same time and we can usually move quickly.']
     ],
-    related: ['contractorHub', 'newContractors', 'contractorExemptWc', 'startupNoHistory', 'contractorPayrollClass'],
+    related: ['contractorHub', 'newContractors', 'contractorExemptWc', 'startupNoHistory', 'contractorPayrollClass', 'contractorTx'],
     cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Starting your first job soon?', text: 'Email your license type, the work you do, your start date and the contract’s insurance page, or call or text 904-988-5026.' },
     emailItems: [
       'Business name and entity type (LLC, corporation or sole proprietor), and the counties you work in',
@@ -1959,6 +1959,97 @@ export const GUIDES = {
     ],
     emailSubject: 'New contractor insurance quote (first job)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Workers’ comp rules summarized here reflect sections 440.02, 440.05, 440.10 and 440.103, Florida Statutes, as of December 2026; confirm your situation with the Division of Workers’ Compensation and license requirements with the DBPR. Eligibility, pricing and terms are set by the insurer.'
+  },
+  contractorTx: {
+    kind: 'article',
+    segment: 'contractors',
+    group: 'contractor',
+    state: 'Texas',
+    date: '2026-12-24',
+    parent: 'texasHub',
+    path: '/guides/texas-contractor-insurance-requirements',
+    eyebrow: 'TEXAS CONTRACTORS',
+    title: 'Texas Contractor Insurance Requirements: What GCs and Trades Need Before a First Job',
+    metaTitle: 'Texas Contractor Insurance Requirements Before a First Job',
+    description: 'What Texas actually requires of contractors: TDLR liability minimums for electrical and A/C contractors, the plumbing board’s certificate of insurance, optional workers’ comp and the public project exception, GC and sub agreements, and what contracts ask for on top.',
+    lead: 'Texas does not handle contractor insurance the way Florida does. Some trades must file proof of liability insurance with a state board, workers’ comp is optional for most private employers, and on many jobs the contract, not the state, sets the real limits. Here is what to line up, in order, before your first Texas job.',
+    sections: [
+      { h: 'The short version', steps: [
+        ['Find your licensing body', 'Electrical and A/C contractors are licensed by the Texas Department of Licensing and Regulation (TDLR). Plumbers are licensed by the Texas State Board of Plumbing Examiners. For general contracting and remodeling, check with each city where you will pull permits.'],
+        ['Meet the license minimum', 'Licensed trades file a certificate of insurance with the state. The minimums below are the floor, not what a general contractor will ask for.'],
+        ['Decide on workers’ comp', 'Carry it, or become a non-subscriber and file the notices. Public projects and most GC contracts require it.'],
+        ['Read the contract', 'Limits, additional insured wording, waiver of subrogation and workers’ comp requirements are set in the contract. Buy to the highest requirement before you sign.']
+      ] },
+      { h: 'Licensed trades: the state minimums', p: [
+        'These are the general liability minimums the state publishes for each license. They apply to the business that holds the contractor license, at all times while the license is active.'
+      ], grid: [
+        ['Electrical contractors (TDLR)', 'At least $300,000 per occurrence for bodily injury and property damage combined, $600,000 aggregate, and $300,000 aggregate for products and completed operations (16 TAC section 73.40). The same rule covers electrical sign and residential appliance installation contractors. You file a certificate of insurance with your application and at renewal.'],
+        ['A/C and refrigeration contractors (TDLR)', 'Class A: $300,000 per occurrence, $600,000 aggregate and $300,000 products and completed operations aggregate. Class B: $100,000 per occurrence, $200,000 aggregate and $100,000 products and completed operations aggregate. Commercial general liability must stay in force while the license is active.'],
+        ['Plumbing (Responsible Master Plumber)', 'A master plumber who acts as a Responsible Master Plumber must give the Texas State Board of Plumbing Examiners a certificate of commercial general liability insurance of at least $300,000 for all claims in a one-year period (Occupations Code sections 1301.3576 and 1301.552).'],
+        ['General contractors and remodelers', 'We did not find a statewide general contractor license with an insurance minimum. Many Texas cities register contractors before they issue permits and set their own insurance rules for registration, so confirm with each city where you work.']
+      ] },
+      { h: 'TDLR checks what it accepts', list: [
+        'Coverage must come from an admitted insurer, an eligible surplus lines insurer, or an insurer rated B+ or better by A.M. Best (16 TAC section 73.40 for electrical contractors)',
+        'TDLR asks for a certificate that shows the license holder name and business name; for electrical licenses it accepts an industry-standard certificate with a 30-day cancellation notice',
+        'An electrical contractor must give any customer who asks the insurer’s name, the policy number and the agent’s contact details',
+        'The rules require coverage at all times while the license is active, so renew well before the expiration date'
+      ] },
+      { h: 'Workers’ comp: optional, with conditions', p: [
+        'Most private Texas employers may choose whether to carry workers’ compensation (Labor Code section 406.002). A contractor that doesn’t carry it is a non-subscriber and must:'
+      ], list: [
+        'Notify the Texas Department of Insurance, Division of Workers’ Compensation in writing (section 406.004). TDLR tells electrical contractor applicants to file this notice online with TDI',
+        'Tell each new employee whether the business has coverage (section 406.005)',
+        'Accept that if an employee sues over an on-the-job injury, the business can’t argue the employee was negligent, assumed the risk, or was hurt by a co-worker’s negligence (section 406.033)',
+        'For TDLR electrical licenses, give proof of coverage, a certificate of authority to self-insure, or a statement that you elected not to carry it (Occupations Code section 1305.159)'
+      ] },
+      { h: 'Public projects require coverage', p: [
+        'When a city, county, school district or other governmental entity signs a building or construction contract, it must require the contractor to certify in writing that it covers each employee on the project. Each subcontractor gives the general contractor a certificate for its own employees, and the GC passes those to the governmental entity (Labor Code section 406.096). If you plan to bid public work, a workers’ comp policy is not optional.'
+      ] },
+      { h: 'GCs and subs: who covers whom', p: [
+        'Texas law lets general contractors and subcontractors decide in writing who provides workers’ comp. These agreements change who is treated as the employer, so read them before you sign.'
+      ], grid: [
+        ['GC provides the coverage', 'A GC and sub may agree in writing that the GC’s policy covers the sub and the sub’s employees. The GC is then the employer for workers’ comp purposes only, and must file a copy with its insurer within 10 days (section 406.123).'],
+        ['Owner-only subs', 'If a GC with coverage hires a sub who has no employees, the GC is treated as that sub’s employer for workers’ comp (section 406.123(b)). Expect your auditor to ask about subs without certificates.'],
+        ['Independent contractor agreements', 'A hiring contractor and an independent sub can sign a joint agreement declaring the sub an independent contractor and file it with the Division (section 406.145). Ask us before you rely on one.'],
+        ['Collect certificates anyway', 'Whatever the paperwork says, keep a current certificate of insurance from every sub on every job. Uninsured subs often end up rated on your general liability or workers’ comp at audit.']
+      ] },
+      { h: 'What contracts usually ask for', list: [
+        'General liability of $1,000,000 per occurrence and $2,000,000 aggregate, with products and completed operations',
+        'Additional insured status for ongoing and completed operations, primary and non-contributory wording, and a waiver of subrogation',
+        'A workers’ comp policy, even from an owner with no employees, or a signed non-subscriber acknowledgment if the GC allows it',
+        'Commercial auto on the trucks you bring to the job. The Texas minimum for any vehicle is $30,000 per person, $60,000 per accident for injuries and $25,000 for property damage (Transportation Code section 601.072), and contracts usually ask for far more',
+        'Sometimes an umbrella, tools and equipment coverage, or a bond for public work'
+      ] },
+      { h: 'New Texas contractor with no loss history?', p: [
+        'A new company has no claims record, so underwriters look at the people. Years in the trade, the license you hold or have applied for, a clear list of work you will and won’t do, and realistic first-year revenue and payroll matter more than the company’s age.',
+        'If a GC needs a certificate by a start date, tell us the date on the first call. You can be quoted while a license application is pending, with the policy set to start when you need it.'
+      ], link: 'startupNoHistory' },
+      { h: 'How Coast & Marsh helps in Texas', p: [
+        'Coast & Marsh is an independent agency based in Florida, and Marc Kaelin is licensed in Texas as a nonresident agent. We read your license type and your first contract, line up general liability, workers’ comp or a non-subscriber plan, auto and tools, and put your coverage in front of our carriers so certificates are ready for TDLR, the plumbing board or your GC. One contact for the whole package, by phone and email.'
+      ], link: 'texasHub' }
+    ],
+    faqs: [
+      ['Does Texas require general liability insurance for contractors?', 'For some trades, yes. TDLR requires electrical contractors and A/C and refrigeration contractors to keep general liability at set minimums, and a Responsible Master Plumber must file a certificate of at least $300,000 with the plumbing board. For general contracting, requirements come from cities and contracts, so confirm with each city where you work.'],
+      ['What are the insurance minimums for a Texas electrical contractor?', '$300,000 per occurrence, $600,000 aggregate and $300,000 aggregate for products and completed operations (16 TAC section 73.40). Most GC contracts ask for more.'],
+      ['Is workers’ comp required for Texas contractors?', 'For most private work, no. Texas lets employers choose (Labor Code section 406.002), but non-subscribers must notify the Division of Workers’ Compensation and their employees and lose key defenses in injury lawsuits. Public building and construction contracts require coverage (section 406.096), and most GCs require it in their subcontracts.'],
+      ['Can a general contractor cover my workers’ comp?', 'Yes, if you both sign a written agreement under Labor Code section 406.123. The GC becomes your employer for workers’ comp purposes only and must file the agreement with its insurer.'],
+      ['Can a Florida contractor work in Texas on its Florida policy?', 'Not automatically. Check the policy’s coverage territory and workers’ comp state listings before you start, and check whether your Texas trade needs its own license. Send us the job location and contract and we’ll review it.'],
+      ['Can Coast & Marsh insure a Texas contractor?', 'Yes. Coast & Marsh holds a Texas nonresident license and works with Texas contractors by phone and email. Send your license type, work, payroll and start date to begin.']
+    ],
+    related: ['texasHub', 'contractorFirstJob', 'startupNoHistory', 'contractorLossRuns', 'contractorPayrollClass'],
+    cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Starting a Texas job soon?', text: 'Email your Texas license type, the work you do, your start date and the contract’s insurance page, or call or text 904-988-5026.' },
+    emailItems: [
+      'Business name and entity type (LLC, corporation or sole proprietor), and the Texas cities or counties you work in',
+      'Texas license type and number (TDLR or plumbing board), or the date you expect it',
+      'The work you do and don’t do, residential or commercial, and how high you work',
+      'Estimated first-year revenue and payroll, and how much work you will sub out',
+      'Number of employees, and whether you carry workers’ comp or plan to be a non-subscriber',
+      'Vehicles and tools you use on the job',
+      'When coverage needs to start, and the insurance page of your first contract',
+      'Any prior claims, or “new business, no history”'
+    ],
+    emailSubject: 'Texas contractor insurance quote',
+    note: 'General information only, not legal advice, a quote or a coverage determination. License minimums reflect 16 TAC section 73.40, TDLR’s A/C and refrigeration contractor application page, and Occupations Code sections 1301.552 and 1305.159; workers’ comp references reflect Labor Code Chapter 406, as read in December 2026. Confirm current requirements with TDLR, the Texas State Board of Plumbing Examiners, your city and the Texas Department of Insurance. Eligibility, pricing and terms are set by the insurer.'
   },
   productLaunch: {
     kind: 'article',
