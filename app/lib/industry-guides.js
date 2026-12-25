@@ -815,7 +815,7 @@ export const GUIDES = {
       ['What should I send to get a quote?', 'A short description of your work, your Alabama license or permit type, annual revenue, payroll or employee count, vehicles, your current declarations page if handy, and the insurance section of any contract or lease that sets requirements.'],
       ['Do you work with new Alabama businesses?', 'Yes. Startups and newly licensed contractors are a large part of what we do. Some carriers won’t quote a business with no history, so we go to the ones that will.']
     ],
-    related: ['homeCarePackageAl', 'homeCareAlGuidelines', 'homeCare', 'contractorHub', 'pestControl', 'startupNoHistory', 'texasHub'],
+    related: ['homeCarePackageAl', 'homeCareAlGuidelines', 'contractorAl', 'homeCare', 'contractorHub', 'pestControl', 'startupNoHistory', 'texasHub'],
     cta: { short: 'Call for a quote', label: 'Call or text 904-988-5026', href: 'tel:+19049885026', title: 'Want your Alabama business insurance reviewed?', text: 'Call or text 904-988-5026, or email what you do and any contract insurance requirement to marc.kaelin@coastandmarsh.com.' },
     emailSubject: 'Business insurance quote (Alabama)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Workers’ comp and licensing requirements change and depend on your situation; confirm with the Alabama Department of Workforce and your licensing board. Eligibility, pricing and terms are set by the insurer.'
@@ -1945,7 +1945,7 @@ export const GUIDES = {
       ['What if I sub out all of the work?', 'You still need general liability, and you are responsible for workers’ comp for your subs’ employees if a sub doesn’t have its own coverage. Collect a certificate from every sub before they start.'],
       ['How fast can a new contractor get a certificate?', 'It depends on the trade and the information you send. Send your license type, the work you do, estimates and the contract’s insurance page at the same time and we can usually move quickly.']
     ],
-    related: ['contractorHub', 'newContractors', 'contractorExemptWc', 'startupNoHistory', 'contractorPayrollClass', 'contractorTx'],
+    related: ['contractorHub', 'newContractors', 'contractorExemptWc', 'startupNoHistory', 'contractorPayrollClass', 'contractorTx', 'contractorAl'],
     cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Starting your first job soon?', text: 'Email your license type, the work you do, your start date and the contract’s insurance page, or call or text 904-988-5026.' },
     emailItems: [
       'Business name and entity type (LLC, corporation or sole proprietor), and the counties you work in',
@@ -2036,7 +2036,7 @@ export const GUIDES = {
       ['Can a Florida contractor work in Texas on its Florida policy?', 'Not automatically. Check the policy’s coverage territory and workers’ comp state listings before you start, and check whether your Texas trade needs its own license. Send us the job location and contract and we’ll review it.'],
       ['Can Coast & Marsh insure a Texas contractor?', 'Yes. Coast & Marsh holds a Texas nonresident license and works with Texas contractors by phone and email. Send your license type, work, payroll and start date to begin.']
     ],
-    related: ['texasHub', 'contractorFirstJob', 'startupNoHistory', 'contractorLossRuns', 'contractorPayrollClass'],
+    related: ['texasHub', 'contractorFirstJob', 'contractorAl', 'startupNoHistory', 'contractorLossRuns', 'contractorPayrollClass'],
     cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Starting a Texas job soon?', text: 'Email your Texas license type, the work you do, your start date and the contract’s insurance page, or call or text 904-988-5026.' },
     emailItems: [
       'Business name and entity type (LLC, corporation or sole proprietor), and the Texas cities or counties you work in',
@@ -2050,6 +2050,88 @@ export const GUIDES = {
     ],
     emailSubject: 'Texas contractor insurance quote',
     note: 'General information only, not legal advice, a quote or a coverage determination. License minimums reflect 16 TAC section 73.40, TDLR’s A/C and refrigeration contractor application page, and Occupations Code sections 1301.552 and 1305.159; workers’ comp references reflect Labor Code Chapter 406, as read in December 2026. Confirm current requirements with TDLR, the Texas State Board of Plumbing Examiners, your city and the Texas Department of Insurance. Eligibility, pricing and terms are set by the insurer.'
+  },
+  contractorAl: {
+    kind: 'article',
+    segment: 'contractors',
+    group: 'contractor',
+    state: 'Alabama',
+    date: '2026-12-25',
+    parent: 'alabamaHub',
+    path: '/guides/alabama-contractor-insurance-requirements',
+    eyebrow: 'ALABAMA CONTRACTORS',
+    title: 'Alabama Contractor Insurance Requirements: What GCs, Home Builders and Trades Need Before a First Job',
+    metaTitle: 'Alabama Contractor Insurance Requirements Before a First Job',
+    description: 'What Alabama actually requires of contractors: the $100,000 general contractor license threshold, the $10,000 home builder threshold, the roofer and HVAC bonds, the five-employee workers’ comp rule and its new home construction exception, and what contracts ask for on top.',
+    lead: 'Alabama licenses contractors through several boards, and most of them do not set a liability insurance minimum. The general contractor board looks at your finances, the home builder and HVAC boards look at bonds, and workers’ comp turns on headcount and the kind of work you do. The real insurance limits usually come from the contract. Here is what to line up, in order, before your first Alabama job.',
+    sections: [
+      { h: 'The short version', steps: [
+        ['Find your board', 'Commercial and large projects go through the Alabama Licensing Board for General Contractors. Residential building and remodeling go through the Home Builders Licensure Board. Electrical, HVAC and plumbing each have their own board.'],
+        ['Meet the license conditions', 'Some licenses need a financial statement or a surety bond. None of the boards below set a general liability minimum that we found, so the license is not your insurance checklist.'],
+        ['Check workers’ comp', 'Required at five or more employees, counting part-time workers and corporate officers. New single-family home construction is the exception: it needs coverage at any size.'],
+        ['Read the contract', 'Limits, additional insured wording, waiver of subrogation and workers’ comp requirements are set in the contract. Buy to the highest requirement before you sign.']
+      ] },
+      { h: 'Which Alabama license you need', grid: [
+        ['General contractor', 'Required when the cost of the undertaking, labor and materials included, is $100,000 or more. Act 2024-277 raised the threshold from $50,000, effective October 1, 2024. Swimming pool construction has a $5,000 threshold. Subcontractors on $100,000 or more of work under a prime contractor need their own license before they begin work.'],
+        ['Residential home builder or remodeler', 'The Home Builders Licensure Board licenses anyone who builds, remodels, repairs or improves a residential structure where labor and materials exceed $10,000. There is no separate remodeler license; remodeling is part of the home builder definition.'],
+        ['Residential roofer', 'A limited home builder license holder needs a separate roofers license for residential roofing. An unlimited home builder license holder can roof without one.'],
+        ['Electrical, HVAC and plumbing', 'Licensed by the Alabama Electrical Contractors Board, the Alabama Board of Heating, Air Conditioning and Refrigeration Contractors, and the Plumbers and Gas Fitters Examining Board. Check local permit offices too, since many cities and counties have their own contractor licenses.']
+      ] },
+      { h: 'Bonds and financials instead of insurance minimums', p: [
+        'This is where Alabama differs most from Florida and Texas. The boards mostly ask for proof that you can pay, not a set amount of liability coverage.'
+      ], grid: [
+        ['General contractor: financial statement', 'Every applicant must show net worth and working capital of at least $10,000 on a CPA-prepared financial statement. Your bid limit is up to ten times the lower of the two (Ala. Admin. Code r. 230-X-1-.02), and renewals need current financial information.'],
+        ['Roofers: $10,000 bond', 'A residential roofers license requires a $10,000 license or permit bond naming the Home Builders Licensure Board as obligee (Ala. Admin. Code r. 465-X-3-.04).'],
+        ['HVAC: $20,000 bond', 'New heating, air conditioning and refrigeration contractor applicants must provide a $20,000 performance bond to the board, and proof may be required at renewal (Ala. Admin. Code r. 440-X-3-.04(5)).'],
+        ['Home builders, electricians and plumbers', 'The Home Builders Licensure Board says its law does not address insurance. We found no liability insurance minimum in the electrical contractor statute (Code of Alabama 34-36) or the plumbing board’s rules. Confirm with your board before you apply, because rules change.']
+      ] },
+      { h: 'Workers’ comp: the five-employee rule', p: [
+        'The Alabama Department of Workforce says employers that regularly employ fewer than five people, full-time or part-time and including corporate officers, are generally not required to carry workers’ compensation. Once you regularly have five or more, coverage is required.',
+        'Construction has one big exception. A business that builds new single-family detached homes, or helps on site with that work, must carry workers’ comp no matter how few employees it has. Confirm your situation with the Department of Workforce, Workers’ Compensation Division, at 1-800-528-5166.'
+      ] },
+      { h: 'GCs and subs: certificates still matter', list: [
+        'Most GC contracts require a workers’ comp policy from every sub, even an owner with no employees, whatever the state threshold says',
+        'Uninsured subs often end up rated on your general liability or workers’ comp at the annual audit, so collect a current certificate from every sub before they start',
+        'A sub doing $100,000 or more of work needs its own general contractor license before starting, and the prime contractor’s license can’t be used for it',
+        'On government projects, each contractor and subcontractor applies for its own sales tax certificate of exemption with the Alabama Department of Revenue'
+      ] },
+      { h: 'What contracts usually ask for', list: [
+        'General liability of $1,000,000 per occurrence and $2,000,000 aggregate, with products and completed operations',
+        'Additional insured status for ongoing and completed operations, primary and non-contributory wording, and a waiver of subrogation',
+        'A workers’ comp policy, even below five employees',
+        'Commercial auto on the trucks you bring to the job. The Alabama minimum for any vehicle is $25,000 per person, $50,000 per accident for injuries and $25,000 for property damage (Code of Alabama 32-7-6), and contracts usually ask for far more',
+        'Sometimes an umbrella, tools and equipment coverage, or a performance and payment bond for public work'
+      ] },
+      { h: 'New Alabama contractor with no loss history?', p: [
+        'A new company has no claims record, so underwriters look at the people. Years in the trade, the license you hold or have applied for, a clear list of work you will and won’t do, and realistic first-year revenue and payroll matter more than the company’s age.',
+        'If a GC or homeowner needs a certificate by a start date, tell us the date on the first call. You can be quoted while a license application is pending, with the policy set to start when you need it.'
+      ], link: 'startupNoHistory' },
+      { h: 'How Coast & Marsh helps in Alabama', p: [
+        'Coast & Marsh is an independent agency based in Florida, and Marc Kaelin is licensed in Alabama as a nonresident agent. We read your license type and your first contract, line up general liability, workers’ comp, auto and tools, and put your coverage in front of our carriers so certificates are ready for your board, your GC or the homeowner. One contact for the whole package, by phone and email.'
+      ], link: 'alabamaHub' }
+    ],
+    faqs: [
+      ['Does Alabama require general liability insurance for contractors?', 'Not through most licensing boards. The general contractor board looks at net worth and working capital, the Home Builders Licensure Board says its law does not address insurance, and roofers and HVAC contractors post bonds. Contracts, permits and lenders are where liability limits usually come from.'],
+      ['When do I need an Alabama general contractor license?', 'When the cost of the undertaking, labor and materials included, is $100,000 or more ($5,000 for swimming pools), according to the Alabama Licensing Board for General Contractors. The threshold was $50,000 before October 1, 2024. Residential work over $10,000 goes through the Home Builders Licensure Board instead.'],
+      ['Is workers’ comp required for Alabama contractors?', 'Once you regularly employ five or more people, counting part-time workers and corporate officers. Businesses that build new single-family detached homes need it at any size. Most GC contracts require it from subs regardless.'],
+      ['What bond does an Alabama roofer or HVAC contractor need?', 'A residential roofers license needs a $10,000 license or permit bond naming the Home Builders Licensure Board. New HVAC and refrigeration contractors post a $20,000 performance bond with their board.'],
+      ['Can a Florida contractor work in Alabama on its Florida policy?', 'Not automatically. Check the policy’s coverage territory and the states listed on your workers’ comp policy before you start, and check whether the job needs an Alabama license. Send us the job location and contract and we’ll review it.'],
+      ['Can Coast & Marsh insure an Alabama contractor?', 'Yes. Coast & Marsh holds an Alabama nonresident license and works with Alabama contractors by phone and email. Send your license type, work, payroll and start date to begin.']
+    ],
+    related: ['alabamaHub', 'contractorFirstJob', 'contractorTx', 'startupNoHistory', 'contractorLossRuns', 'contractorPayrollClass'],
+    cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Starting an Alabama job soon?', text: 'Email your Alabama license type, the work you do, your start date and the contract’s insurance page, or call or text 904-988-5026.' },
+    emailItems: [
+      'Business name and entity type (LLC, corporation or sole proprietor), and the Alabama cities or counties you work in',
+      'Alabama license type and number (general contractor, home builder, roofer or trade board), or the date you expect it',
+      'The work you do and don’t do, residential or commercial, new homes or remodeling, and how high you work',
+      'Estimated first-year revenue and payroll, and how much work you will sub out',
+      'Number of employees, including part-time workers and officers, and whether you carry workers’ comp now',
+      'Vehicles and tools you use on the job',
+      'When coverage needs to start, and the insurance page of your first contract',
+      'Any prior claims, or “new business, no history”'
+    ],
+    emailSubject: 'Alabama contractor insurance quote',
+    note: 'General information only, not legal advice, a quote or a coverage determination. License thresholds reflect the Alabama Licensing Board for General Contractors (Act 2024-277) and the Home Builders Licensure Board; bond and financial requirements reflect Ala. Admin. Code r. 230-X-1-.02, 465-X-3-.04 and 440-X-3-.04; workers’ comp references reflect the Alabama Department of Workforce, as read in December 2026. Confirm current requirements with your licensing board, your city or county and the Department of Workforce. Eligibility, pricing and terms are set by the insurer.'
   },
   productLaunch: {
     kind: 'article',
