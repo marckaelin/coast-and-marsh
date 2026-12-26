@@ -244,7 +244,7 @@ export const GUIDES = {
       ['Does my general liability cover customer cars?', 'Usually not. General liability normally excludes property in your care, custody or control, which includes cars left for repair. That gap is what garagekeepers fills.'],
       ['How do I get a quote?', 'Text QUOTE to 904-988-5026 and answer six quick questions, or email your current policy’s declarations page to marc.kaelin@coastandmarsh.com.']
     ],
-    related: ['autoNewShop', 'autoLease', 'garagekeepers', 'autoWc'],
+    related: ['autoNewShop', 'autoSecondLocation', 'autoLease', 'garagekeepers', 'autoWc'],
     cta: AUTO_CTA,
     note: AUTO_NOTE
   },
@@ -362,7 +362,7 @@ export const GUIDES = {
       ['Why did my landlord reject my insurance?', 'Common reasons are a missing additional insured endorsement, the wrong landlord name, limits below the lease, no property or glass coverage, or a wind exclusion.'],
       ['Does my lease require garagekeepers coverage?', 'Some do, especially when customer cars are stored on the landlord’s property. Even when the lease doesn’t, garagekeepers protects the customer cars in your care, which general liability usually excludes.']
     ],
-    related: ['autoRepair', 'autoNewShop', 'garagekeepers', 'autoWc'],
+    related: ['autoRepair', 'autoNewShop', 'garagekeepers', 'autoWc', 'autoSecondLocation'],
     cta: { ...AUTO_CTA, title: 'Signing a lease or renewing one?', text: 'Text QUOTE to 904-988-5026, or email the lease insurance section to marc.kaelin@coastandmarsh.com.' },
     emailSubject: 'Auto repair shop insurance for my lease',
     note: AUTO_NOTE
@@ -1296,10 +1296,73 @@ export const GUIDES = {
       ['Do I need garagekeepers if I only do mobile repairs?', 'If you never take custody of a customer’s car, you may not. If you tow vehicles back or keep them overnight, you likely do. Tell your agent exactly how the work is done.'],
       ['Does my equipment lender need to be on my policy?', 'Usually. Lenders and lessors for lifts and diagnostic equipment commonly require being listed as loss payee on the coverage for that equipment.']
     ],
-    related: ['autoRepair', 'autoLease', 'garagekeepers', 'autoWc'],
+    related: ['autoRepair', 'autoLease', 'garagekeepers', 'autoWc', 'autoSecondLocation'],
     cta: { ...AUTO_CTA, title: 'Opening a new shop?', text: 'Text QUOTE to 904-988-5026, or email your opening date and lease insurance section to marc.kaelin@coastandmarsh.com.' },
     emailSubject: 'Insurance for a new auto repair shop',
     note: 'General information only, not legal advice, a quote or a coverage determination. Registration rules reflect section 559.904, Florida Statutes, as of December 2026; confirm current requirements with FDACS. Eligibility, pricing and terms are set by the insurer.'
+  },
+  autoSecondLocation: {
+    kind: 'article',
+    segment: 'autoRepair',
+    date: '2026-12-26',
+    parent: 'autoRepair',
+    path: '/guides/auto-repair-shop-second-location-florida-insurance',
+    eyebrow: 'AUTO REPAIR SHOP INSURANCE',
+    title: 'Opening a Second Auto Repair Shop Location in Florida: Insurance and Registration',
+    metaTitle: 'Second Auto Repair Shop Location in Florida: Insurance Guide',
+    description: 'What changes when a Florida auto repair, tire or body shop adds a second location: FDACS registration for each place of business under section 559.904, listing every location on your policies, garagekeepers limits per location, workers’ comp counts, and the new lease.',
+    lead: 'A second shop is a good problem to have, but it is easy to open the doors with the new location missing from half your policies. Most coverage is written location by location, so the new address has to be added on purpose, before the landlord, the lender or the first customer car arrives.',
+    sections: [
+      { h: 'Register the new location with the state', p: [
+        'Section 559.904, Florida Statutes, requires motor vehicle repair shops to register with the Florida Department of Agriculture and Consumer Services, and the department issues a registration certificate for each place of business. A business with more than one location can file one application, but each location is listed and counted. Your city or county will usually ask to see the certificate for the new address when you apply for its local business tax receipt.',
+        'Check the current fees, forms and exemptions with FDACS before you apply.'
+      ] },
+      { h: 'Policies that need the new address', grid: [
+        ['Garage or general liability', 'Your liability policy lists the locations it covers. Add the new address so injuries and work done there are covered, and so the new landlord can be named as additional insured.'],
+        ['Garagekeepers', 'Garagekeepers limits are usually set per location. Size the limit at the new shop to the most customer cars it will hold at once, including overnight, rather than assuming the first shop’s limit carries over.'],
+        ['Property, tools and equipment', 'Buildings, improvements, lifts and diagnostic equipment are scheduled by location. Add the new address and its equipment values, and name any equipment lender as loss payee before delivery.'],
+        ['Business income', 'If one shop closes after a covered loss, business income coverage at that location helps keep payroll and rent paid. Ask how the limit is split between locations.'],
+        ['Commercial auto', 'Shop vehicles, loaners, a tow truck or parts runner should be listed with where they are garaged. A vehicle moved to the new shop may change the rating.'],
+        ['Umbrella', 'An umbrella sits over the policies underneath it. Once the new location is on those policies, confirm the umbrella still lists all of them.']
+      ] },
+      { h: 'Workers’ comp counts the whole business', p: [
+        'In Florida, workers’ compensation is generally required for a non-construction business once four or more employees are employed by the same employer (section 440.02, Florida Statutes). A company that runs two shops under the same entity counts employees at both locations together, so a second shop can push you past the threshold even if neither location has four people on its own.',
+        'If the new shop is set up as a separate LLC, tell us. It changes who the named insured is on each policy and how the count works, and it is easier to sort out before you bind than at audit.'
+      ], link: 'autoWc' },
+      { h: 'The new lease is a new set of requirements', p: [
+        'Do not assume the second landlord wants what the first one did. Limits, how the landlord must be named, plate glass, umbrella and business income requirements differ from lease to lease. Send the new lease’s insurance section before you sign it, and ask for a certificate and endorsement made out to the new landlord, not a copy of the one for your first shop.'
+      ], link: 'autoLease' },
+      { h: 'One policy or two?', p: [
+        'Many owners keep both shops on one set of policies with each location listed, which means one renewal date and one place to check limits. Others keep them separate because the locations are owned by different entities, do different work or have different landlords. Either way, every location and every entity that owns one should show up somewhere. A quick review before opening day is the easiest way to find a gap.'
+      ] },
+      { h: 'Opening by a date', p: [
+        'Landlords, lenders and the city often need proof of insurance before the build-out starts, not when you open. Start 30 to 45 days ahead and send your opening date with the quote request. If your current insurer won’t add the new location, or the new shop does different work such as body and paint or towing, we can put the whole account in front of our carriers.'
+      ] },
+      { h: 'How Coast & Marsh helps', p: [
+        'Coast & Marsh is an independent Florida agency and one contact for every location. We read the new lease, line up certificates for the landlord, city and lenders, and make sure the new shop is on every policy before you need it.'
+      ], link: 'autoNewShop' }
+    ],
+    faqs: [
+      ['Does each auto repair shop location need its own FDACS registration?', 'Yes. Section 559.904, Florida Statutes, says the department issues a registration certificate for each place of business. A business with several locations can file one application covering them. Confirm current fees and forms with FDACS.'],
+      ['Will my current policy automatically cover a second shop?', 'Usually not in full. Many liability, property and garagekeepers coverages are written for scheduled locations. Some policies give limited automatic coverage for newly acquired locations for a short time, but you should add the new address before you open.'],
+      ['Do I need a separate garagekeepers limit for each location?', 'Usually yes. Garagekeepers limits are commonly set per location, so size each one to the most customer cars that shop holds at one time.'],
+      ['Does a second location change my workers’ comp requirement?', 'It can. Florida counts employees employed by the same employer, so employees at both shops count together toward the four-employee threshold for non-construction businesses.'],
+      ['Should both shops be on one policy?', 'Often that is simplest, with each location listed. If the shops are owned by different entities, they may need separate named insureds or separate policies. We can lay out both ways.']
+    ],
+    related: ['autoRepair', 'autoNewShop', 'autoLease', 'garagekeepers'],
+    cta: { ...AUTO_CTA, title: 'Adding a second shop?', text: 'Email your current declarations pages, the new address, your opening date and the new lease’s insurance section to marc.kaelin@coastandmarsh.com, or call or text 904-988-5026.' },
+    emailItems: [
+      'Business name and entity type for each location (same company or a separate LLC)',
+      'The address of each shop, and the opening date for the new one',
+      'Services at each location: general repair, tires, transmission, body and paint, glass, inspections or towing',
+      'Estimated revenue, employees and payroll at each shop',
+      'Most customer cars held at each location at once, and whether they stay inside overnight',
+      'Value of tools, lifts and equipment at the new shop, and any lender or lessor',
+      'The new lease’s insurance section, and your current declarations pages and renewal dates',
+      'Any claims in the last three years, or “new location, no history”'
+    ],
+    emailSubject: 'Insurance for a second auto repair shop location',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Registration and workers’ comp rules summarized here reflect sections 559.904 and 440.02, Florida Statutes, as of December 2026; confirm current requirements with FDACS and the Division of Workers’ Compensation. Policy wording differs by insurer. Eligibility, pricing and terms are set by the insurer.'
   },
   homeCareWc: {
     kind: 'article',
