@@ -5,6 +5,16 @@ import { SiteHeader, SiteFooter } from './SiteChrome';
 import { SITE } from '../lib/site';
 import { GUIDES } from '../lib/industry-guides';
 
+// Make the phone number and email in CTA text tappable (tel: / mailto:).
+const CONTACT_RE = /(904-988-5026|marc\.kaelin@coastandmarsh\.com)/;
+function linkContacts(text) {
+  return text.split(CONTACT_RE).map((part, i) => {
+    if (part === '904-988-5026') return <a key={i} href="tel:+19049885026">{part}</a>;
+    if (part === 'marc.kaelin@coastandmarsh.com') return <a key={i} href="mailto:marc.kaelin@coastandmarsh.com">{part}</a>;
+    return part;
+  });
+}
+
 // Renders an industry landing page or guide from app/lib/industry-guides.js.
 export function guideMetadata(key) {
   const g = GUIDES[key];
@@ -54,7 +64,7 @@ export default function GuidePage({ id }) {
       </div>)}
 
       <div className="seo-cta">
-        <div><strong>{g.cta.title}</strong><span>{g.cta.text}</span></div>
+        <div><strong>{g.cta.title}</strong><span>{linkContacts(g.cta.text)}</span></div>
         <a className="button olive" href={g.cta.href}>{g.cta.label} <span>→</span></a>
       </div>
 

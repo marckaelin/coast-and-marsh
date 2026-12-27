@@ -37,7 +37,7 @@ export function SiteHeader({ cta = 'Get in Touch', ctaHref = 'mailto:marc.kaelin
   return <header className="smoke-header">
     {LOGO}
     <MainNav />
-    <div className="contractor-header-actions"><a className="header-phone" href="tel:+19049885026">904-988-5026</a><a className="button olive" href={ctaHref}>{cta}</a><MobileNav /></div>
+    <div className="contractor-header-actions"><a className="header-phone" href="tel:+19049885026" aria-label="Call or text 904-988-5026"><span className="hp-full">904-988-5026</span><span className="hp-short">Call</span></a><a className="button olive" href={ctaHref}>{cta}</a><MobileNav /></div>
   </header>;
 }
 export function SiteFooter() {
