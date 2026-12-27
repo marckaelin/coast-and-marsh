@@ -858,7 +858,7 @@ export const GUIDES = {
       ['What areas do you serve?', 'Ponte Vedra Beach, Nocatee, St. Johns, St. Augustine, the Jacksonville Beaches and the rest of St. Johns and Duval counties, plus businesses anywhere in Florida.'],
       ['What should I send to get a quote?', 'Your current declarations page if you have one, what your business does, your annual sales, number of employees, vehicles, and the insurance section of your lease or any contract that sets requirements.']
     ],
-    related: ['newBusiness', 'startupNoHistory', 'cleaningBusiness', 'productLaunch', 'contractorHub', 'autoRepair', 'pestControl', 'hempStore'],
+    related: ['newBusiness', 'startupNoHistory', 'cleaningBusiness', 'coiCertificateHolder', 'productLaunch', 'contractorHub', 'autoRepair', 'pestControl', 'hempStore'],
     cta: LOCAL_CTA,
     note: LOCAL_NOTE
   },
@@ -896,7 +896,7 @@ export const GUIDES = {
       ['When should I buy insurance for a new business?', 'Before you sign a lease, start a job, hire or open to customers. Landlords and customers usually want a certificate of insurance before you start.'],
       ['Do you help new businesses in St. Johns County?', 'Yes. Coast & Marsh is based in Ponte Vedra Beach and works with new businesses in St. Johns County and across Florida.']
     ],
-    related: ['localBusiness', 'startupNoHistory', 'cleaningBusiness', 'productLaunch', 'newContractors', 'contractorHub'],
+    related: ['localBusiness', 'startupNoHistory', 'cleaningBusiness', 'coiCertificateHolder', 'productLaunch', 'newContractors', 'contractorHub'],
     cta: { ...LOCAL_CTA, title: 'Starting a business?', text: 'Call or text 904-988-5026 with what you do, your lease and your start date.' },
     note: LOCAL_NOTE
   },
@@ -2298,7 +2298,7 @@ export const GUIDES = {
       ['Can I get insured if my last policy was canceled after a claim?', 'Often yes, through specialty markets. Tell us about the claim and the cancellation up front, with loss runs if you have them.'],
       ['How fast can a new cleaning business get a certificate?', 'It depends on the work and the information you send. Send what you clean, your team, your start date and the contract’s insurance page together and we can usually move quickly.']
     ],
-    related: ['newBusiness', 'startupNoHistory', 'localBusiness', 'homeCareAuto'],
+    related: ['newBusiness', 'startupNoHistory', 'localBusiness', 'homeCareAuto', 'coiCertificateHolder'],
     cta: { ...LOCAL_CTA, title: 'Starting a cleaning business?', text: 'Email what you clean, how many cleaners you have, your start date and your client’s insurance page, or call or text 904-988-5026.' },
     emailItems: [
       'Business name and entity type (LLC, corporation or sole proprietor), and the counties you work in',
@@ -2312,6 +2312,82 @@ export const GUIDES = {
     ],
     emailSubject: 'Cleaning business insurance quote',
     note: 'General information only, not legal advice, a quote or a coverage determination. Workers’ comp rules summarized here reflect section 440.02, Florida Statutes, and Division of Workers’ Compensation guidance as of December 2026; confirm your situation with the Division of Workers’ Compensation. Policy and bond wording differs by insurer. Eligibility, pricing and terms are set by the insurer.'
+  },
+  coiCertificateHolder: {
+    kind: 'article',
+    segment: 'newBusiness',
+    group: 'local',
+    date: '2026-12-27',
+    parent: 'localBusiness',
+    path: '/guides/certificate-of-insurance-certificate-holder-vs-additional-insured',
+    eyebrow: 'CERTIFICATES OF INSURANCE',
+    title: 'Need a Certificate of Insurance by Friday? Certificate Holder vs Additional Insured',
+    metaTitle: 'Certificate Holder vs Additional Insured: COI Guide for Florida',
+    description: 'What a client, landlord or general contractor means when they ask for a certificate of insurance, the difference between certificate holder and additional insured, waiver of subrogation and primary and non-contributory wording, and how to get a certificate out on a deadline.',
+    lead: 'A new client, landlord or general contractor says, “Send us your certificate of insurance by Friday, with us as additional insured.” Those words mean different things, and getting them wrong is the most common reason a certificate is rejected and a start date slips. This guide explains what each request means and how to get a certificate out on time, even if you don’t have a policy yet.',
+    sections: [
+      { h: 'What a certificate of insurance is, and isn’t', p: [
+        'A certificate of insurance is a one-page summary of the policies you carry: who the insurers are, the policy numbers and dates, the limits, and who the certificate was issued to. It is proof that coverage exists on the day it is issued.',
+        'It is not the policy. Most certificates say at the top that they are issued as information only and confer no rights on the certificate holder. Typing a client’s name onto a certificate doesn’t change your coverage. Only an endorsement on the policy does that.'
+      ] },
+      { h: 'Certificate holder vs additional insured', grid: [
+        ['Certificate holder', 'The person or company the certificate is addressed to. They get proof that you are insured, and many policies can send them notice if coverage is canceled. They get no coverage under your policy.'],
+        ['Additional insured', 'A person or company added to your liability policy by endorsement. If they are sued because of your work, your policy can defend and pay for them, within the endorsement’s terms. The certificate should show the box checked and describe the endorsement.'],
+        ['Additional interest or loss payee', 'Used for property, equipment and vehicles. A lender or lessor with a financial interest in the property is shown so it is notified or paid on a covered loss. This is not the same as additional insured on liability.']
+      ] },
+      { h: 'The other words that show up in the request', list: [
+        'Waiver of subrogation: your insurer gives up its right to recover a claim payment from the client. It is usually added by endorsement, sometimes for a set fee per contract, and can apply to general liability, auto and workers’ comp',
+        'Primary and non-contributory: your policy pays first and won’t ask the client’s own insurance to share the loss',
+        'Ongoing and completed operations: for contractors, additional insured status that covers the client both while you work and after the job is finished',
+        'Notice of cancellation: many contracts ask for 30 days’ notice to the certificate holder. Not every policy can promise that, so ask before you sign',
+        'Per project aggregate: a contract may ask that your aggregate limit apply separately to each job'
+      ] },
+      { h: 'Why certificates get rejected', list: [
+        'The additional insured box is checked, but the policy has no matching endorsement',
+        'The client’s name doesn’t match the contract exactly, or the property owner and manager are both required and only one is listed',
+        'A limit is below the contract, often the aggregate, auto or umbrella limit',
+        'Workers’ comp is missing, or an exemption was sent where the contract asks for a policy',
+        'The policy is set to expire before the job ends and no renewal certificate is on file',
+        'The certificate was edited by hand. Only your agent or insurer should issue or change a certificate'
+      ] },
+      { h: 'Florida workers’ comp and certificates', p: [
+        'Florida contractors are responsible for workers’ comp for a subcontractor’s employees when the subcontractor doesn’t carry it (section 440.10, Florida Statutes). That is why general contractors ask every sub for a workers’ comp certificate or a copy of a certificate of election to be exempt before work starts. The Division of Workers’ Compensation lets anyone look up a business’s policy or exemption on its website.',
+        'An exemption covers only the officer or member named on it. If the general contractor’s contract asks for a policy, an exemption won’t meet it.'
+      ], link: 'contractorExemptWc' },
+      { h: 'Need the certificate by a date with no policy yet?', steps: [
+        ['Day 1', 'Send us the contract’s or lease’s insurance page, the exact names to list, and the date the certificate is due. That page sets the limits and wording, so it comes first.'],
+        ['Day 1-2', 'We match coverage to the requirements and put your coverage in front of our carriers. A new business with no loss history is quoted on experience, the work you do and your estimates, so send those with the request.'],
+        ['When you accept a quote', 'The policy is bound once the application is signed and the down payment is made. Endorsements for additional insured, waiver of subrogation and primary and non-contributory wording are added at binding if the policy allows them.'],
+        ['Same day as binding', 'We issue the certificate to the client, with the endorsement wording or copies they asked for. Each new client after that is usually a quick certificate request, not a new policy.']
+      ], link: 'startupNoHistory' },
+      { h: 'Keep certificates from your own subs and vendors', p: [
+        'The same rules run the other way. If you hire subcontractors or vendors, collect their certificates before they start, check the dates, and ask to be named as additional insured where your contract requires it. At audit, an insurer may charge for an uninsured sub as if it were your own payroll.'
+      ], link: 'contractorPayrollClass' },
+      { h: 'How Coast & Marsh helps', p: [
+        'We are an independent Florida agency. We read the insurance page of your contract or lease before you sign, set up the endorsements the client actually needs, and issue certificates for each new client as the work comes in. One contact for the policy and every certificate.'
+      ], link: 'newBusiness' }
+    ],
+    faqs: [
+      ['What is the difference between a certificate holder and an additional insured?', 'A certificate holder only receives proof that you are insured. An additional insured is added to your liability policy by endorsement and can be defended and covered for claims arising from your work, within the endorsement’s terms.'],
+      ['Does being listed on a certificate give my client coverage?', 'No. Most certificates say they are issued as information only and confer no rights on the holder. Coverage for the client comes from an additional insured endorsement on the policy.'],
+      ['What is a waiver of subrogation?', 'An agreement, added to the policy by endorsement, that your insurer won’t try to recover what it paid on a claim from the client. Many commercial contracts and leases ask for it on general liability, auto and workers’ comp.'],
+      ['How fast can I get a certificate of insurance?', 'If you already have a policy, a certificate is usually quick. If you need a new policy, it depends on the type of work and how complete your information is. Send the contract’s insurance page, your start date and your business details together.'],
+      ['Can I get a certificate if my business is brand new?', 'Yes. A new business with no loss history can be quoted on the owners’ experience, the work you will do and your first-year estimates. The certificate is issued once the policy is bound.'],
+      ['Is a workers’ comp exemption the same as a workers’ comp certificate?', 'No. A Florida exemption covers only the officer or member named on it. If a contract asks for a workers’ comp policy, an exemption won’t satisfy it.']
+    ],
+    related: ['newBusiness', 'startupNoHistory', 'cleaningBusiness', 'autoLease', 'contractorExemptWc'],
+    cta: { ...LOCAL_CTA, title: 'Need a certificate by a date?', text: 'Email the insurance page of your contract or lease, the names to list and the due date, or call or text 904-988-5026.' },
+    emailItems: [
+      'Business name and entity type (LLC, corporation or sole proprietor), and your business address',
+      'What you do, in a sentence or two',
+      'The insurance page of the contract, lease or vendor agreement, and the exact names to list on the certificate',
+      'The date the certificate is due and when work starts',
+      'Your current policy and expiration date, or “no policy yet”',
+      'Estimated revenue and payroll, number of employees, and any subcontractors',
+      'Any prior claims, cancellations or non-renewals, or “new business, no history”'
+    ],
+    emailSubject: 'Certificate of insurance request',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Endorsement wording, availability and any fees differ by insurer and policy. Contract insurance requirements are set by your contract, not this page. Workers’ comp points reflect section 440.10, Florida Statutes, and Division of Workers’ Compensation guidance as of December 2026.'
   },
   privateClient: { path: '/private-client', title: 'Private client insurance for coastal Florida homes' },
   boatHub: { path: '/boat-insurance', title: 'Florida boat and yacht insurance' },
