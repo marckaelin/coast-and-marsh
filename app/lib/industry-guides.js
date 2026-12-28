@@ -2196,6 +2196,87 @@ export const GUIDES = {
     emailSubject: 'Alabama contractor insurance quote',
     note: 'General information only, not legal advice, a quote or a coverage determination. License thresholds reflect the Alabama Licensing Board for General Contractors (Act 2024-277) and the Home Builders Licensure Board; bond and financial requirements reflect Ala. Admin. Code r. 230-X-1-.02, 465-X-3-.04 and 440-X-3-.04; workers’ comp references reflect the Alabama Department of Workforce, as read in December 2026. Confirm current requirements with your licensing board, your city or county and the Department of Workforce. Eligibility, pricing and terms are set by the insurer.'
   },
+  electricalTx: {
+    kind: 'article',
+    segment: 'contractors',
+    group: 'contractor',
+    state: 'Texas',
+    date: '2026-12-28',
+    parent: 'texasHub',
+    path: '/guides/texas-electrical-contractor-insurance-requirements',
+    eyebrow: 'TEXAS CONTRACTORS',
+    title: 'Texas Electrical Contractor Insurance Requirements: TDLR License, Certificate and Workers’ Comp',
+    metaTitle: 'Texas Electrical Contractor Insurance Requirements (TDLR)',
+    description: 'What TDLR requires of a Texas electrical contractor, electrical sign contractor or residential appliance installation contractor: a master electrician of record, $300,000 / $600,000 / $300,000 general liability, a certificate that matches the business name with 30-day cancellation notice, an insurer TDLR accepts, and proof of workers’ comp or a non-subscriber election.',
+    lead: 'In Texas, the electrician holds a license and so does the business. An electrical contractor license from the Texas Department of Licensing and Regulation (TDLR) needs a master electrician of record, general liability at set minimums and a workers’ comp decision, all on file before the license issues and kept current after. Here is what TDLR checks, and where certificates get rejected.',
+    sections: [
+      { h: 'Who needs an electrical contractor license', p: [
+        'No one may perform or offer electrical work in Texas without the right license, unless an exemption in Occupations Code section 1305.003 applies (section 1305.151). A business that contracts for electrical work needs an electrical contractor license, and it must either hold a master electrician license itself or employ a master electrician (section 1305.159).'
+      ], list: [
+        'A master electrician can be assigned to only one electrical contractor, unless they own more than 50% of the business',
+        'If the master electrician of record leaves, TDLR’s application page says to notify TDLR and name a new one within 30 business days',
+        'Electrical sign contractors need a master sign electrician (section 1305.160), and residential appliance installation contractors have their own license (section 1305.1618), with the same insurance and workers’ comp conditions'
+      ] },
+      { h: 'The liability minimums', grid: [
+        ['Per occurrence', '$300,000 for bodily injury and property damage combined.'],
+        ['Aggregate', '$600,000 for bodily injury and property damage combined.'],
+        ['Products and completed operations', '$300,000 aggregate.'],
+        ['At all times', 'The coverage must stay in force while the license is active, and proof goes in with the application and at renewal (16 TAC section 73.40).']
+      ] },
+      { h: 'What TDLR accepts on the certificate', list: [
+        'An industry-standard certificate of insurance that states a 30-day cancellation notice',
+        'An insurer that is admitted in Texas, an eligible surplus lines insurer, or another insurer rated B+ or better by A.M. Best',
+        'The business name, or assumed name, on the certificate must match the business name on the application',
+        'If the business uses an assumed name, list it on the certificate of liability insurance; TDLR’s business name field is limited to 40 characters',
+        'An electrical contractor must give any customer who asks the insurer’s name, the policy number and the agent’s contact details'
+      ], p: [
+        'A mismatch between the certificate’s named insured and the license application is a common reason a certificate gets sent back. Send us the exact legal and assumed names on the application before the certificate is issued.'
+      ] },
+      { h: 'Workers’ comp: three ways to answer', p: [
+        'The application asks the contractor to show one of three things (section 1305.159(a)(3)):'
+      ], grid: [
+        ['A workers’ comp policy', 'Proof is a certificate with the same industry-standard form, 30-day cancellation notice and insurer rules as the liability certificate.'],
+        ['Self-insurance', 'A certificate of authority from the Division of Workers’ Compensation. TDLR notes this is generally limited to large employers.'],
+        ['No coverage', 'A statement that you elected not to carry coverage under Labor Code Chapter 406, with the notice of no coverage filed through TDI’s Employer E-File system.']
+      ], link: 'texasHub' },
+      { h: 'What GCs and customers ask for on top', list: [
+        'General liability of $1,000,000 per occurrence and $2,000,000 aggregate, far above the TDLR minimum',
+        'Additional insured for ongoing and completed operations, primary and non-contributory wording, and a waiver of subrogation',
+        'A workers’ comp policy, even where the license would accept a non-subscriber statement; public projects require it (Labor Code section 406.096)',
+        'Commercial auto on service trucks, and coverage for tools, wire and equipment in transit or on the jobsite'
+      ], link: 'contractorTx' },
+      { h: 'Underwriting questions to have ready', list: [
+        'Residential vs commercial vs industrial work, and new construction vs service and remodel',
+        'High-voltage, solar, battery storage, low-voltage or sign work, and how high you work',
+        'The master electrician’s years of experience and any prior claims',
+        'Payroll, number of journeymen and apprentices, and subcontracted work'
+      ] },
+      { h: 'How Coast & Marsh helps', p: [
+        'Coast & Marsh is an independent agency based in Florida, and Marc Kaelin is licensed in Texas as a nonresident agent. We place general liability that meets TDLR’s minimums and your contracts, issue certificates with the names TDLR expects, and quote workers’ comp or talk through a non-subscriber decision. By phone and email.'
+      ], link: 'texasHub' }
+    ],
+    faqs: [
+      ['What insurance does a Texas electrical contractor need?', 'General liability of at least $300,000 per occurrence, $600,000 aggregate and $300,000 aggregate for products and completed operations (16 TAC section 73.40), plus proof of workers’ comp, self-insurance or a non-subscriber election (Occupations Code section 1305.159).'],
+      ['Does TDLR accept surplus lines insurance?', 'Yes. TDLR accepts an admitted insurer, an eligible surplus lines insurer, or another insurer rated B+ or better by A.M. Best.'],
+      ['Why did TDLR reject my certificate?', 'Common reasons are a named insured that doesn’t match the business or assumed name on the application, a missing 30-day cancellation notice, or limits below the minimums. Check those before you send it.'],
+      ['Do I need workers’ comp for a Texas electrical license?', 'No, but you must answer the question. Show a workers’ comp policy, a certificate to self-insure, or a statement that you elected not to carry coverage, with the notice of no coverage filed with TDI.'],
+      ['Do electrical sign contractors have the same requirements?', 'Electrical sign contractors need a master sign electrician and must meet the same financial responsibility and workers’ comp conditions (Occupations Code section 1305.160). Confirm current insurance amounts with TDLR.'],
+      ['Can Coast & Marsh insure my Texas electrical company?', 'Yes. Marc Kaelin holds a Texas nonresident license and works with Texas electrical contractors by phone and email. Send your license type, work mix and payroll to start.']
+    ],
+    related: ['contractorTx', 'texasHub', 'contractorFirstJob', 'startupNoHistory', 'contractorLossRuns', 'contractorPayrollClass'],
+    cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Applying for or renewing a TDLR license?', text: 'Email the exact business and assumed names on your TDLR application, your work mix and your payroll, or call or text 904-988-5026.' },
+    emailItems: [
+      'Business legal name and any assumed names exactly as on your TDLR application, and entity type',
+      'TDLR license type and number (electrical contractor, sign contractor or residential appliance installation), or application date',
+      'Master electrician of record and years of experience',
+      'Work mix: residential, commercial, industrial, solar or battery, low-voltage, signs; new construction vs service',
+      'Estimated annual revenue and payroll, number of electricians and apprentices, and any subcontractors',
+      'Whether you carry workers’ comp or are a non-subscriber, and any GC contract insurance page',
+      'When coverage needs to start, and any prior claims or “new company, no history”'
+    ],
+    emailSubject: 'Texas electrical contractor insurance quote',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Requirements reflect Texas Occupations Code Chapter 1305, 16 TAC section 73.40, and TDLR’s electrical contractor application and instructions as read in December 2026; confirm current requirements with TDLR. Eligibility, pricing and terms are set by the insurer.'
+  },
   productLaunch: {
     kind: 'article',
     segment: 'newBusiness',
