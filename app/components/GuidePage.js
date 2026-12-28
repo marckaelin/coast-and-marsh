@@ -68,7 +68,7 @@ export default function GuidePage({ id }) {
         <a className="button olive" href={g.cta.href}>{g.cta.label} <span>→</span></a>
       </div>
 
-      <EmailQuote subject={g.emailSubject || 'Insurance quote request'} {...(g.emailItems ? { items: g.emailItems } : {})} />
+      {!g.noEmailQuote && <EmailQuote subject={g.emailSubject || 'Insurance quote request'} {...(g.emailItems ? { items: g.emailItems } : {})} />}
 
       <h2>Frequently asked questions</h2>
       <div className="seo-faq">{g.faqs.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div>
