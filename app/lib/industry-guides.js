@@ -901,7 +901,7 @@ export const GUIDES = {
       ['What should I send to get a quote?', 'A short description of your work, your Texas license type if you have one, annual revenue, payroll or employee count, vehicles, your current declarations page if handy, and the insurance section of any contract or lease that sets requirements.'],
       ['Do you work with new Texas businesses?', 'Yes. Startups and newly licensed contractors are a large part of what we do. Some carriers won’t quote a business with no history, so we go to the ones that will.']
     ],
-    related: ['homeCarePackageTx', 'homeCareTxGuidelines', 'contractorTx', 'homeCare', 'contractorHub', 'pestControl', 'startupNoHistory', 'alabamaHub'],
+    related: ['homeCarePackageTx', 'homeCareTxGuidelines', 'homeCareContractedTx', 'contractorTx', 'plumbingTx', 'electricalTx', 'acrTx', 'pestControlTx', 'workersCompNonSubscriberTx', 'homeCare', 'contractorHub', 'pestControl', 'startupNoHistory', 'alabamaHub'],
     cta: { short: 'Call for a quote', label: 'Call or text 904-988-5026', href: 'tel:+19049885026', title: 'Want your Texas business insurance reviewed?', text: 'Call or text 904-988-5026, or email what you do and any contract insurance requirement to marc.kaelin@coastandmarsh.com.' },
     emailSubject: 'Business insurance quote (Texas)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Texas workers’ comp references reflect Labor Code Chapter 406 as read in December 2026; licensing boards and contracts may add requirements. Eligibility, pricing and terms are set by the insurer.'
@@ -1015,7 +1015,7 @@ export const GUIDES = {
       ['What should I send to get a quote?', 'A short description of your work, your Alabama license or permit type, annual revenue, payroll or employee count, vehicles, your current declarations page if handy, and the insurance section of any contract or lease that sets requirements.'],
       ['Do you work with new Alabama businesses?', 'Yes. Startups and newly licensed contractors are a large part of what we do. Some carriers won’t quote a business with no history, so we go to the ones that will.']
     ],
-    related: ['homeCarePackageAl', 'homeCareAlGuidelines', 'contractorAl', 'homeCare', 'contractorHub', 'pestControl', 'startupNoHistory', 'texasHub'],
+    related: ['homeCarePackageAl', 'homeCareAlGuidelines', 'contractorAl', 'pestControlAl', 'workersCompAl', 'homeCare', 'contractorHub', 'pestControl', 'startupNoHistory', 'texasHub'],
     cta: { short: 'Call for a quote', label: 'Call or text 904-988-5026', href: 'tel:+19049885026', title: 'Want your Alabama business insurance reviewed?', text: 'Call or text 904-988-5026, or email what you do and any contract insurance requirement to marc.kaelin@coastandmarsh.com.' },
     emailSubject: 'Business insurance quote (Alabama)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Workers’ comp and licensing requirements change and depend on your situation; confirm with the Alabama Department of Workforce and your licensing board. Eligibility, pricing and terms are set by the insurer.'
