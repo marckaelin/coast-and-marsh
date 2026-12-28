@@ -438,6 +438,67 @@ export const GUIDES = {
     cta: PEST_CTA,
     note: PEST_NOTE
   },
+  pestControlAl: {
+    kind: 'article',
+    segment: 'pest',
+    group: 'pest',
+    state: 'Alabama',
+    date: '2026-12-28',
+    parent: 'alabamaHub',
+    path: '/guides/alabama-pest-control-permit-insurance-requirements',
+    eyebrow: 'PEST CONTROL INSURANCE',
+    title: 'Alabama Pest Control Permit Insurance: Liability and WDO Errors and Omissions Minimums',
+    metaTitle: 'Alabama Pest Control Permit Insurance Requirements (WDO E&O)',
+    description: 'What the Alabama Department of Agriculture and Industries requires before it issues or reissues a structural pest control permit: $150,000 liability for WDO, household and fumigation permits, $100,000 errors and omissions for wood-destroying organism work and the Official Alabama Wood Infestation Inspection Report, the state certificate form, and what to carry beyond the minimum.',
+    lead: 'Alabama ties pest control insurance to the permit. Under Alabama Administrative Code rule 80-10-9-.28, a company can’t get or renew a permit for termite, household or fumigation work without liability insurance on file, and termite companies also need errors and omissions coverage. Proof goes in on the state’s own form. Here is what Alabama asks for.',
+    sections: [
+      { h: 'Which permits need insurance', grid: [
+        ['Wood-destroying organism control', 'Termite and other wood-destroying organism work (rule 80-10-9-.04(1)).'],
+        ['Industrial, institutional and household pest control', 'General pest work in homes, businesses and institutions (rule 80-10-9-.04(2)).'],
+        ['Fumigation', 'Fumigation pest control (rule 80-10-9-.04(3)).']
+      ] },
+      { h: 'The minimums', list: [
+        'Liability insurance of at least $150,000 for damage to persons or property arising from your work, or from property in your care, custody or control, for any of the three permit categories',
+        'For wood-destroying organism permits, errors and omissions coverage of at least $100,000 covering the Official Alabama Wood Infestation Inspection Report and damage caused by wood-destroying organisms',
+        'Coverage from an insurer authorized to do business in Alabama',
+        'Required before the permit is issued or reissued'
+      ] },
+      { h: 'The state certificate form', p: [
+        'Proof is filed on a form the Commissioner provides (rule 80-10-9-.28). The Department’s certificate of structural insurance names the Alabama Department of Agriculture and Industries, Pesticide Management Section, as certificate holder, lists the insurer, policy number and dates, asks whether the insured carries errors and omissions coverage, and is signed by the carrier or agent certifying the coverage meets the minimums. Ask your agent for the state form, not a standard certificate.'
+      ] },
+      { h: 'Why WDO inspection reports drive the E&O requirement', p: [
+        'Real estate closings in Alabama rely on the Official Alabama Wood Infestation Inspection Report. If a buyer later finds termite damage the report missed, the claim is about your inspection, which general liability usually excludes. That is why Alabama requires errors and omissions for wood-destroying organism permits, and why underwriters ask how many real estate inspections you do each year.'
+      ], link: 'termiteWdo' },
+      { h: 'The minimum is a floor', list: [
+        'Commercial accounts, property managers and schools often ask for $1,000,000 per occurrence, additional insured status and a waiver of subrogation',
+        'Termite contracts and retreatment guarantees can create claims well above $100,000; consider higher E&O limits',
+        'Pesticide drift, spills and contamination may need pollution coverage that general liability limits',
+        'Service trucks need commercial auto, and Alabama requires workers’ comp once you regularly employ five or more people, counting part-time workers and officers'
+      ], link: 'pestPollution' },
+      { h: 'How Coast & Marsh helps', p: [
+        'Coast & Marsh is an independent agency based in Florida, and Marc Kaelin is licensed in Alabama as a nonresident agent. We place liability and WDO errors and omissions at the permit minimums or higher, complete the Department’s certificate form, and add pollution, auto and workers’ comp as your work needs. By phone and email.'
+      ], link: 'alabamaHub' }
+    ],
+    faqs: [
+      ['How much insurance does an Alabama pest control permit require?', 'At least $150,000 of liability insurance for wood-destroying organism, household and institutional, and fumigation permits, under Alabama Administrative Code rule 80-10-9-.28.'],
+      ['Do Alabama termite companies need errors and omissions insurance?', 'Yes. Companies permitted for wood-destroying organism control must also carry at least $100,000 of errors and omissions coverage, covering the Official Alabama Wood Infestation Inspection Report and damage caused by wood-destroying organisms.'],
+      ['How do I file proof of insurance in Alabama?', 'On the Department of Agriculture and Industries’ certificate of structural insurance form, with the Pesticide Management Section as certificate holder, signed by your carrier or agent.'],
+      ['Is workers’ comp required for Alabama pest control companies?', 'Once you regularly employ five or more people, counting full-time and part-time workers and corporate officers or LLC members, according to the Alabama Department of Workforce.'],
+      ['Can Coast & Marsh insure an Alabama pest control company?', 'Yes. Marc Kaelin holds an Alabama nonresident license and works with Alabama pest control companies by phone and email. Send your permit categories, work mix and revenue to start.']
+    ],
+    related: ['pestControl', 'termiteWdo', 'pestPollution', 'alabamaHub', 'startupNoHistory'],
+    cta: { ...PEST_CTA, title: 'Renewing an Alabama pest control permit?', text: 'Email your permit categories, number of WDO inspections a year and revenue, or call or text 904-988-5026.' },
+    emailItems: [
+      'Business name and entity type, Alabama permit categories and number, and locations',
+      'Work mix: termite and WDO, household and commercial pest, fumigation, lawn and ornamental',
+      'Number of Official Alabama Wood Infestation Inspection Reports you issue a year, and any termite contracts or guarantees',
+      'Estimated annual revenue by type of work, number of technicians and service vehicles',
+      'Number of employees, including part-time workers and officers, and whether you carry workers’ comp',
+      'When coverage needs to start, and any prior claims or “new company, no history”'
+    ],
+    emailSubject: 'Alabama pest control insurance quote',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Requirements reflect Alabama Administrative Code rule 80-10-9-.28 and the Department of Agriculture and Industries’ certificate of structural insurance form as read in December 2026; workers’ comp references reflect the Alabama Department of Workforce. Confirm current requirements with the Department’s Pesticide Management Section. Eligibility, pricing and terms are set by the insurer.'
+  },
   pestPollution: {
     kind: 'article',
     segment: 'pest',
