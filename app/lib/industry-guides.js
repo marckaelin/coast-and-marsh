@@ -1020,6 +1020,76 @@ export const GUIDES = {
     emailSubject: 'Business insurance quote (Alabama)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Workers’ comp and licensing requirements change and depend on your situation; confirm with the Alabama Department of Workforce and your licensing board. Eligibility, pricing and terms are set by the insurer.'
   },
+  workersCompAl: {
+    kind: 'article',
+    segment: 'newBusiness',
+    group: 'local',
+    state: 'Alabama',
+    date: '2026-12-28',
+    parent: 'alabamaHub',
+    path: '/guides/alabama-workers-comp-five-employee-rule',
+    eyebrow: 'ALABAMA',
+    title: 'Alabama Workers’ Comp: The Five-Employee Rule, Part-Time Workers, Officers and Subcontractors',
+    metaTitle: 'Alabama Workers’ Comp Five-Employee Rule for Small Businesses',
+    description: 'When an Alabama business must carry workers’ comp: the five-employee rule as the Department of Workforce applies it, why part-time workers, corporate officers and LLC members count, the officer exemption form, opting in below five, the new single-family home construction exception, and how subcontractors fit.',
+    lead: 'Alabama generally requires workers’ compensation once a business regularly employs five or more people. The count catches owners off guard: part-time workers, corporate officers and LLC members all count, and home builders need coverage at any size. Here is how the rule works, and the forms that change it.',
+    sections: [
+      { h: 'Who counts toward five', p: [
+        'The Alabama Department of Workforce says a business with five or more employees is required by law to carry workers’ compensation, and that employee includes full-time and part-time workers, corporate officers and LLC members. Contractors don’t count toward the total. Employers that regularly employ fewer than five people in one business are generally not required to carry it.'
+      ], list: [
+        'Count everyone you regularly employ, not just full-time staff',
+        'Count corporate officers and LLC members, even if they are the owners',
+        'Don’t count true independent contractors, but keep their certificates of insurance',
+        'Recount when you hire for a busy season or add a location'
+      ] },
+      { h: 'Exceptions to the five-employee rule', grid: [
+        ['New single-family home construction', 'A business that builds, or helps build on site, new single-family detached homes must carry workers’ comp regardless of headcount, according to the Department of Workforce.'],
+        ['Domestic, farm and casual workers', 'Employers of domestic workers, farm laborers or casual employees are not required to cover them, but may choose to.'],
+        ['Small municipalities', 'Municipalities with fewer than 2,000 residents are not required to carry it, but may choose to.']
+      ] },
+      { h: 'Forms that change who is covered', grid: [
+        ['Officer exemption (Form WC-15)', 'A corporate officer can elect to be exempt from coverage under Code of Alabama section 25-5-50(b), signed under penalty of perjury. The Department accepts only original signatures.'],
+        ['Opting in below five (Form WC-14)', 'An employer that isn’t required to carry coverage, such as one with fewer than five employees, can elect to be covered under section 25-5-50(a). The same form lets an employer withdraw, with written notice to employees and a posted notice, or bring a previously excluded officer back in.'],
+        ['Check the count before relying on it', 'Ask the Department how an exempt officer affects your headcount before relying on it; the Department’s guidance says officers and LLC members count as employees.']
+      ] },
+      { h: 'Subcontractors and general contractors', list: [
+        'A general contractor may pass the cost of a subcontractor’s coverage down to the sub, according to the Department of Workforce, but an employer may not charge its own workers for coverage',
+        'Most GC contracts require a workers’ comp policy from every sub, even below five employees',
+        'Uninsured subs often end up rated on the GC’s workers’ comp at audit, so collect a current certificate from every sub before they start',
+        'Employee leasing companies are not a substitute for coverage, and the Department warns that some operate out of compliance'
+      ], link: 'contractorAl' },
+      { h: 'Where coverage comes from', p: [
+        'The state doesn’t sell workers’ comp. Alabama employers buy it from private insurers in the voluntary market, from the assigned risk pool once two carriers have refused them, through group self-insurance, or by qualifying as an individual self-insurer, which the Department limits to larger employers that meet financial tests.'
+      ] },
+      { h: 'Need coverage by a date?', steps: [
+        ['First', 'Send us your headcount (including part-time workers, officers and LLC members), payroll by job type and start date. New with no history is fine.'],
+        ['Next', 'We put your workers’ comp in front of our carriers and come back with options.'],
+        ['Before your deadline', 'Bind, get the certificate, and send it to the GC, landlord or customer that asked for it.']
+      ] },
+      { h: 'How Coast & Marsh helps', p: [
+        'Coast & Marsh is an independent agency based in Florida, and Marc Kaelin is licensed in Alabama as a nonresident agent. We check your count against the five-employee rule and your contracts, quote workers’ comp, and handle officer exemption paperwork with your insurer. By phone and email.'
+      ], link: 'alabamaHub' }
+    ],
+    faqs: [
+      ['How many employees before workers’ comp is required in Alabama?', 'Five. The Alabama Department of Workforce says a business with five or more employees must carry workers’ comp, counting full-time and part-time workers, corporate officers and LLC members.'],
+      ['Do part-time employees count in Alabama?', 'Yes. The Department of Workforce counts part-time workers toward the five-employee threshold.'],
+      ['Can an Alabama corporate officer opt out of workers’ comp?', 'An officer can elect to be exempt on Form WC-15 under Code of Alabama section 25-5-50(b). Ask the Department how that affects your headcount.'],
+      ['Can I carry workers’ comp with fewer than five employees?', 'Yes. Employers that aren’t required to carry it can elect coverage on Form WC-14 under section 25-5-50(a), and many GC contracts require it regardless.'],
+      ['Do Alabama home builders need workers’ comp with fewer than five employees?', 'Yes. The Department of Workforce says businesses that build new single-family detached homes, or help build them on site, must carry it regardless of headcount.']
+    ],
+    related: ['alabamaHub', 'contractorAl', 'homeCareAlGuidelines', 'homeCarePackageAl', 'startupNoHistory', 'newBusiness'],
+    cta: { short: 'Call for a quote', label: 'Call or text 904-988-5026', href: 'tel:+19049885026', title: 'Need workers’ comp in Alabama?', text: 'Call or text 904-988-5026, or email your headcount, payroll and start date to marc.kaelin@coastandmarsh.com.' },
+    emailItems: [
+      'Business name, entity type and what you do, and the Alabama cities or counties you work in',
+      'Number of employees, full-time and part-time, plus officers or LLC members',
+      'Estimated annual payroll by job type, and any subcontractors',
+      'Whether you build new single-family homes',
+      'Any contract, lease or franchise that requires workers’ comp',
+      'When coverage needs to start, and any employee injuries in the last three years'
+    ],
+    emailSubject: 'Alabama workers’ comp quote',
+    note: 'General information only, not legal advice, a quote or a coverage determination. References reflect the Alabama Department of Workforce, Workers’ Compensation Division, guidance and forms WC-14 and WC-15 (Code of Alabama section 25-5-50) as read in December 2026; the Department notes its guidance does not have the effect of law. Confirm your situation with the Division at 1-800-528-5166. Eligibility, pricing and terms are set by the insurer.'
+  },
   localBusiness: {
     kind: 'service',
     segment: 'newBusiness',
