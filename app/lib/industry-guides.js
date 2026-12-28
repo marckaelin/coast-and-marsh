@@ -1727,6 +1727,82 @@ export const GUIDES = {
     emailSubject: 'New home care business insurance package (Texas)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Statute references reflect Texas Health and Safety Code Chapter 142 and Labor Code Chapter 406 as read in December 2026; HHSC rules (26 TAC Chapter 558) and contracts may add requirements, so confirm with HHSC and the Texas Department of Insurance. Bond terms and amounts vary. Eligibility, pricing and terms are set by the insurer or surety.'
   },
+  homeCareContractedTx: {
+    kind: 'article',
+    segment: 'homeCare',
+    group: 'homecare',
+    state: 'Texas',
+    date: '2026-12-28',
+    parent: 'homeCare',
+    path: '/guides/texas-contracted-1099-caregivers-insurance',
+    eyebrow: 'HOME CARE AGENCY INSURANCE',
+    title: 'Texas Contracted (1099) Caregivers: Who Insures Them, Agency vs Individual Policies',
+    metaTitle: 'Insurance for Texas 1099 Contracted Caregivers: Agency vs Individual',
+    description: 'How insurance works when a Texas home care agency uses contracted (1099) caregivers: what HHSC’s HCSSA rules say about independent contractors, how the Texas Workforce Commission decides who is really an employee, whether the agency’s policy covers contractors, when caregivers need their own policy, and what workers’ comp means when the state lets you opt out.',
+    lead: 'Many Texas home care agencies start with caregivers on 1099s. Texas allows HCSSAs to use independent contractors, but the agency stays responsible for them under HHSC’s rules, and a 1099 doesn’t settle who is an employee. The insurance question follows from that: whose policy answers when a contracted caregiver is blamed for a fall, a theft or an injury? Here is how it works in Texas.',
+    sections: [
+      { h: 'Texas lets HCSSAs use contractors, with conditions', p: [
+        'HHSC’s training for new home and community support services agencies says an agency that uses independent contractors must have an enforced written contract with each one (26 TAC section 558.289). The contract should say that only the agency accepts clients, describe the services and how they are provided, and require the contractor to follow agency policies and meet the agency’s personnel qualifications.'
+      ], list: [
+        'The agency remains responsible for care its contractors provide, including coordination, supervision and documentation',
+        'Unlicensed contractors with client contact are checked against the employee misconduct registry and nurse aide registry before they start and every year (Health and Safety Code section 253.008)',
+        'Criminal history checks apply to unlicensed contractors with face-to-face client contact (26 TAC section 558.247)',
+        'Abuse, neglect and exploitation reporting rules apply to contractors as well as employees'
+      ], link: 'homeCareTxGuidelines' },
+      { h: 'A 1099 doesn’t decide who is an employee', p: [
+        'The Texas Workforce Commission says work for wages is employment unless the worker is, and will stay, free from the business’s direction or control (Texas Unemployment Compensation Act, section 201.041). The right to control counts even if you never use it. Calling someone a contractor, signing a contractor agreement or issuing a 1099 does not change the answer.',
+        'Caregivers often look like employees under that test: the agency accepts the client, sets the schedule, trains the caregiver, requires its policies and care plan, and pays by the hour. HHSC’s own contract requirements push in the same direction. If a caregiver is later treated as an employee, the agency can owe back unemployment tax and interest, and an insurer may see the caregiver as part of your payroll at audit.'
+      ] },
+      { h: 'Does the agency’s liability policy cover contractors?', p: [
+        'It depends on the policy, and this is the most common gap we see. Some home care liability policies define insured persons to include independent contractors working on the agency’s behalf. Others cover only employees and volunteers, cover the agency for its own liability but not the contractor personally, or exclude contractors unless they carry their own insurance.'
+      ], list: [
+        'Ask the underwriter in writing whether contracted caregivers are insureds for general liability, professional liability and abuse and molestation',
+        'Disclose contractor count and contract payments on the application, not just W-2 payroll, because premium is often rated on both',
+        'Check whether the policy requires contractors to carry their own coverage and name the agency as an additional insured',
+        'Confirm the client theft bond covers contracted caregivers, not only employees'
+      ], link: 'homeCareAbuse' },
+      { h: 'Agency policy vs individual caregiver policies', grid: [
+        ['Agency policy that covers contractors', 'One policy, one set of limits, and the agency controls the coverage. Simplest for clients and payers. The agency pays for it and needs the policy wording to include contractors.'],
+        ['Each caregiver buys their own policy', 'Individual caregiver liability policies exist. The agency then has to collect and track certificates, check limits and expiration dates, and still needs its own policy for claims against the agency.'],
+        ['Both', 'Common with larger contractor rosters: the agency carries its own liability and requires contractors to carry individual policies that list the agency. Claims about supervision, hiring and scheduling still land on the agency.']
+      ] },
+      { h: 'Workers’ comp when caregivers are contractors', p: [
+        'Workers’ comp is optional for most private Texas employers (Labor Code section 406.002), and it covers employees, not true independent contractors. If you don’t carry it, you are a non-subscriber for any caregiver who turns out to be an employee, with notice duties to the Division of Workers’ Compensation and to employees (sections 406.004 and 406.005).',
+        'An injured caregiver who is found to be an employee can sue a non-subscriber agency, and the agency can’t argue the caregiver was partly at fault, assumed the risk, or was hurt by a co-worker (section 406.033). Lifts and transfers make back injuries common, so decide this on purpose, not by default.'
+      ], link: 'texasHub' },
+      { h: 'If you are moving contractors to W-2', list: [
+        'Tell your agent before the switch so the policy is rated on W-2 payroll and the workers’ comp decision is made before the first payroll',
+        'If you carry workers’ comp, add the new employees from day one; if you don’t, file the non-subscriber notice and give each new hire written notice',
+        'Update your client theft bond and liability application to the new employee count',
+        'Keep the HHSC registry and criminal history checks on file for everyone with client contact'
+      ] },
+      { h: 'Need proof of insurance by a date?', steps: [
+        ['First', 'Send us your HCSSA service categories, how many caregivers are W-2 and how many are contracted, your counties and any payer or referral source requirement.'],
+        ['Next', 'We put your coverage in front of our carriers and ask each one, in writing, how contracted caregivers are covered.'],
+        ['Before your deadline', 'Bind, get the certificate, and send it to the payer or referral partner that asked for it.']
+      ] }
+    ],
+    faqs: [
+      ['Can a Texas home care agency use 1099 caregivers?', 'HHSC’s rules allow HCSSAs to use independent contractors under an enforced written contract (26 TAC section 558.289), and the agency stays responsible for their care, screening and documentation. Whether a caregiver is truly an independent contractor is a separate question that the Texas Workforce Commission decides on direction and control.'],
+      ['Does my agency’s liability insurance cover contracted caregivers?', 'Only if the policy says so. Some home care policies include independent contractors as insureds; others cover employees only or require contractors to carry their own coverage. Ask the underwriter in writing before you rely on it.'],
+      ['Do contracted caregivers need their own insurance in Texas?', 'We found no requirement in Health and Safety Code Chapter 142 or HHSC’s HCSSA training for a contracted caregiver to carry their own liability insurance; confirm with HHSC. Agencies, payers and clients often require it in the contract. Even then, the agency needs its own policy for claims about hiring, supervision and scheduling.'],
+      ['Is workers’ comp required for Texas caregivers?', 'Most private Texas employers may choose (Labor Code section 406.002). Workers’ comp covers employees, so if a contracted caregiver is later found to be an employee and you don’t carry it, you are treated as a non-subscriber and lose key defenses in an injury lawsuit (section 406.033).'],
+      ['Can Coast & Marsh insure a Texas agency with contracted caregivers?', 'Yes. Marc Kaelin is licensed in Texas as a nonresident agent and works with agencies by phone and email. Send your caregiver count, how many are contracted, and any payer requirements to start.']
+    ],
+    related: ['homeCareTxGuidelines', 'homeCarePackageTx', 'homeCareAbuse', 'homeCareAuto', 'homeCareWc', 'texasHub'],
+    cta: { ...HOMECARE_CTA, title: 'Using contracted caregivers in Texas?', text: 'Tell us how many caregivers are W-2 and how many are contracted, and we’ll ask each carrier how they are covered. Or call or text 904-988-5026.' },
+    emailItems: [
+      'Agency name and entity type, HCSSA license number or application date, and service categories (PAS, home health, hospice)',
+      'Texas counties you serve',
+      'Number of W-2 caregivers and number of contracted (1099) caregivers, and annual payroll and contractor payments',
+      'Annual revenue, and private pay vs Medicaid or other payers',
+      'Any payer, franchise or referral partner insurance requirement',
+      'Whether you carry workers’ comp now or are a non-subscriber',
+      'When coverage needs to start, and any prior claims or “new agency, no history”'
+    ],
+    emailSubject: 'Home care insurance quote (Texas, contracted caregivers)',
+    note: 'General information only, not legal, tax or employment advice, a quote or a coverage determination. References reflect HHSC’s HCSSA training materials (26 TAC Chapter 558), Health and Safety Code section 253.008, the Texas Workforce Commission’s guidance on Labor Code section 201.041, and Labor Code Chapter 406 as read in December 2026. Ask an employment attorney or the TWC how your caregivers should be classified. Eligibility, pricing and terms are set by the insurer.'
+  },
   homeCareAlGuidelines: {
     kind: 'article',
     segment: 'homeCare',
