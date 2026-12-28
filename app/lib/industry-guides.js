@@ -2258,6 +2258,77 @@ export const GUIDES = {
     emailSubject: 'Insurance for a new product launch',
     note: 'General information only, not legal advice, a quote or a coverage determination. Policy forms differ by insurer; read your policy and contracts for exact terms. Eligibility, pricing and terms are set by the insurer.'
   },
+  acrTx: {
+    kind: 'article',
+    segment: 'contractors',
+    group: 'contractor',
+    state: 'Texas',
+    date: '2026-12-28',
+    parent: 'texasHub',
+    path: '/guides/texas-air-conditioning-refrigeration-contractor-insurance',
+    eyebrow: 'TEXAS CONTRACTORS',
+    title: 'Texas A/C and Refrigeration Contractor Insurance: TDLR Class A vs Class B Requirements',
+    metaTitle: 'Texas A/C and Refrigeration Contractor Insurance (TDLR Class A/B)',
+    description: 'What TDLR requires of a Texas air conditioning and refrigeration contractor: Class A and Class B general liability minimums, the certificate filed after the exam, coverage kept in force while licensed, the full-time licensee each office must employ, endorsements, and what GCs and customers ask for beyond the license.',
+    lead: 'Texas splits A/C and refrigeration contractor licenses into Class A and Class B, and the class you hold sets your minimum insurance. TDLR asks for the certificate after you pass the exam, and the coverage has to stay in force every day the license is active. Here is how it works.',
+    sections: [
+      { h: 'Class A or Class B', grid: [
+        ['Class A', 'Any size or capacity of equipment (Occupations Code section 1302.253).'],
+        ['Class B', 'Cooling systems of 25 tons or less and heating systems of 1.5 million BTU per hour or less of output.'],
+        ['Endorsements', 'Each license carries an endorsement: environmental air conditioning, commercial refrigeration, or process cooling or heating. You can’t work outside your endorsement (section 1302.254).']
+      ] },
+      { h: 'The insurance TDLR requires', p: [
+        'The statute leaves insurance to TDLR’s rules (section 1302.102), and a license won’t issue without evidence of the required coverage (section 1302.260(a)(5)). TDLR’s contractor application page sets these commercial general liability minimums:'
+      ], grid: [
+        ['Class A', '$300,000 per occurrence and $600,000 aggregate for property damage and bodily injury, and $300,000 aggregate for products and completed operations.'],
+        ['Class B', '$100,000 per occurrence and $200,000 aggregate for property damage and bodily injury, and $100,000 aggregate for products and completed operations.'],
+        ['Both classes', 'One policy can cover both licenses if it meets the Class A minimums.']
+      ] },
+      { h: 'How the certificate gets filed', list: [
+        'Submit the certificate of insurance after you pass the exam; TDLR offers a sample form (ACR-COI)',
+        'The certificate must show the license holder’s name and the business name',
+        'Coverage must come from a provider authorized to sell liability insurance in Texas',
+        'Keep commercial general liability in force at all times while licensed, and line up renewal before the policy expires',
+        'Section 1302.102 lets TDLR waive the insurance requirement for licensees who don’t contract with the public; confirm with TDLR if that may apply to you'
+      ] },
+      { h: 'Each office needs a licensed contractor', p: [
+        'A contracting company must employ a full-time license holder in each permanent office, and that license must be assigned to the company (section 1302.252(a)). A license can be assigned to only one permanent office of one company (section 1302.251(c)). A company without that licensee when the contract is signed and the work is done can’t collect a fee or enforce the contract (section 1302.252(b)).',
+        'For insurance, that means the named insured, the license assignment and the office locations should line up. Tell your agent about every permanent office.'
+      ] },
+      { h: 'Technicians and helpers', p: [
+        'Technicians must be registered or certified and work under a licensed contractor’s supervision (sections 1302.501 and 1302.503). Underwriters ask how many registered and certified technicians you employ, because payroll by job type drives both workers’ comp and general liability rating.'
+      ] },
+      { h: 'Beyond the license minimum', list: [
+        'GC and commercial contracts commonly ask for $1,000,000 per occurrence and $2,000,000 aggregate, additional insured for ongoing and completed operations, primary and non-contributory wording and a waiver of subrogation',
+        'Workers’ comp is optional for most private Texas employers, but most GCs and all public projects require it (Labor Code sections 406.002 and 406.096)',
+        'Commercial auto for service vans, and inland marine for tools, gauges and equipment',
+        'Refrigerant handling, rooftop work and commercial refrigeration change the risk, so describe them up front'
+      ], link: 'contractorTx' },
+      { h: 'How Coast & Marsh helps', p: [
+        'Coast & Marsh is an independent agency based in Florida, and Marc Kaelin is licensed in Texas as a nonresident agent. We place general liability at the class minimum or your contract’s limits, whichever is higher, issue the certificate TDLR needs after your exam, and quote workers’ comp, auto and tools. By phone and email.'
+      ], link: 'texasHub' }
+    ],
+    faqs: [
+      ['What insurance does a Texas Class A A/C contractor need?', 'Commercial general liability of at least $300,000 per occurrence, $600,000 aggregate and $300,000 aggregate for products and completed operations, according to TDLR’s contractor application page.'],
+      ['What insurance does a Texas Class B A/C contractor need?', 'At least $100,000 per occurrence, $200,000 aggregate and $100,000 aggregate for products and completed operations. If you hold both classes, one policy at the Class A minimums covers both.'],
+      ['When do I send TDLR my certificate of insurance?', 'After you pass the exam. The certificate must show the license holder and business name, and the coverage must stay in force while the license is active.'],
+      ['Is workers’ comp required for Texas HVAC contractors?', 'Not by state law for most private employers (Labor Code section 406.002). Most GC contracts and all public projects require it. Non-subscribers must file a notice of no coverage with TDI and notify employees.'],
+      ['Can Coast & Marsh insure my Texas A/C company?', 'Yes. Marc Kaelin holds a Texas nonresident license and works with Texas A/C and refrigeration contractors by phone and email. Send your license class, endorsement, work mix and payroll to start.']
+    ],
+    related: ['contractorTx', 'texasHub', 'contractorFirstJob', 'startupNoHistory', 'contractorLossRuns', 'contractorPayrollClass'],
+    cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Need a certificate for TDLR after your exam?', text: 'Email your license class, endorsement, work mix and payroll, or call or text 904-988-5026.' },
+    emailItems: [
+      'Business legal name and any assumed names, entity type, and each permanent office location',
+      'TDLR license class (A or B), endorsement and license number, or exam date',
+      'Work mix: residential or commercial, new installs vs service, commercial refrigeration, rooftop units',
+      'Estimated annual revenue and payroll, number of registered and certified technicians, and any subcontractors',
+      'Service vehicles, tools and equipment',
+      'Whether you carry workers’ comp or are a non-subscriber, and any GC contract insurance page',
+      'When coverage needs to start, and any prior claims or “new company, no history”'
+    ],
+    emailSubject: 'Texas A/C contractor insurance quote',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Requirements reflect Texas Occupations Code Chapter 1302 and TDLR’s air conditioning and refrigeration contractor application page as read in December 2026; insurance rules are in 16 TAC Chapter 75, so confirm current requirements with TDLR. Eligibility, pricing and terms are set by the insurer.'
+  },
   startupNoHistory: {
     kind: 'article',
     segment: 'newBusiness',
