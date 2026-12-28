@@ -1955,6 +1955,118 @@ export const GUIDES = {
     emailSubject: 'New home care business insurance package (Florida)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Statute references reflect the 2026 Florida Statutes (sections 400.462, 400.471, 400.506, 400.509, 400.512 and 440.02) as read in December 2026; AHCA rules and your contracts may add requirements, so confirm with AHCA and the Division of Workers’ Compensation. Bond terms and amounts vary. Eligibility, pricing and terms are set by the insurer or surety.'
   },
+  homeCarePaGuide: {
+    kind: 'article',
+    segment: 'homeCare',
+    group: 'homecare',
+    noEmailQuote: true,
+    date: '2026-12-28',
+    parent: 'homeCare',
+    path: '/guides/pennsylvania-home-care-agency-insurance-guide',
+    eyebrow: 'HOME CARE AGENCY INSURANCE',
+    title: 'Pennsylvania Home Care Agency Insurance Guide: Licensing, the Worker Status Disclosure and Workers’ Comp',
+    metaTitle: 'Pennsylvania Home Care Agency Insurance Guide (28 Pa. Code 611)',
+    description: 'A general guide to insurance for Pennsylvania home care agencies and registries: what the Department of Health licenses under 28 Pa. Code Chapter 611, the disclosure every client gets about worker status and liability insurance, background and child abuse clearances, workers’ comp from the first employee, and the coverage agencies usually carry.',
+    lead: 'Pennsylvania licenses non-medical home care through the Department of Health under 28 Pa. Code Chapter 611, and it is one of the few states that makes the business tell every client, in writing, whether it carries liability insurance covering the worker. Workers’ comp is required from the first employee. This is a general guide; Coast & Marsh is not licensed in Pennsylvania and does not place coverage there.',
+    sections: [
+      { h: 'Agency or registry: Pennsylvania licenses both', grid: [
+        ['Home care agency', 'Supplies, arranges or schedules its own employees to provide home care services for a fee (28 Pa. Code section 611.5).'],
+        ['Home care registry', 'Supplies, arranges or refers independent contractors for a fee.'],
+        ['Home health agency', 'Skilled home health care is licensed separately under Chapter 601.']
+      ], list: [
+        'Operating or advertising an agency or registry requires a Department of Health license, and each physical location needs its own license (section 611.2)',
+        'The Department inspects before initial licensing and renewal'
+      ], link: 'homeCareRegistryPa' },
+      { h: 'The disclosure that puts insurance on paper', p: [
+        'Before services begin, an agency or registry must give the client a packet that includes a disclosure of whether the worker is an employee or an independent contractor, and the tax, insurance and other responsibilities that follow (section 611.57(c)). The Department’s Direct Care Worker Status Form, which goes in the licensure application, also has the business state whether it does or does not carry general and professional liability insurance covering the worker.',
+        'That means your coverage, or the lack of it, is disclosed to every client. If the form says you carry it, make sure your policy actually covers each worker you send, including contractors if you are a registry.'
+      ] },
+      { h: 'Screening rules underwriters ask about', list: [
+        'Criminal history reports for direct care workers, office staff and owners, obtained within one year before applying (section 611.52)',
+        'ChildLine verification for agencies or registries serving anyone under 18 (section 611.53)',
+        'Competency before assignment, through a nursing license, a competency exam or approved training, reviewed at least once a year (section 611.55)'
+      ] },
+      { h: 'Workers’ comp from the first employee', p: [
+        'The Pennsylvania Department of Labor and Industry says any employer with at least one employee who could be injured in Pennsylvania must carry workers’ compensation, counting part-time, limited-hour and family workers, unless every employee falls under an exclusion. Noncompliance can lead to criminal prosecution and fines for each day without coverage.'
+      ], list: [
+        'Sole proprietors and general partners are excluded as workers, but their employees are not',
+        'Executive officers can be excluded only with Department approval, and the ownership tests differ for S and C corporations',
+        'Domestic workers who haven’t elected coverage are excluded, which matters when a client hires a caregiver directly through a registry'
+      ] },
+      { h: 'Coverage Pennsylvania agencies usually carry', grid: [
+        ['General and professional liability', 'Injury or damage in a client’s home, and claims about the care itself. It is also what the worker status form asks about.'],
+        ['Abuse and molestation', 'Often excluded or sublimited on general liability, so it has to be added on purpose.'],
+        ['Workers’ comp', 'Required for agency employees from the first hire.'],
+        ['Hired and non-owned auto', 'The agency’s liability when caregivers drive their own cars for work.'],
+        ['Client theft bond', 'Pays a client when a caregiver steals from them; payers and franchisors often ask for it.']
+      ], link: 'homeCareAbuse' },
+      { h: 'About this guide', p: [
+        'Coast & Marsh is an independent agency based in Florida and licensed in Florida, Texas and Alabama. We are not licensed in Pennsylvania and don’t place Pennsylvania coverage today. Confirm licensing questions with the Pennsylvania Department of Health and workers’ comp questions with the Department of Labor and Industry, and work with a Pennsylvania-licensed agent for coverage.'
+      ] }
+    ],
+    faqs: [
+      ['Does Pennsylvania require liability insurance for a home care agency license?', 'We did not find a liability insurance requirement in 28 Pa. Code Chapter 611. The Department’s Direct Care Worker Status Form does require the agency or registry to tell clients whether it carries general and professional liability insurance covering the worker. Confirm with the Department of Health.'],
+      ['What is the difference between a home care agency and a home care registry in Pennsylvania?', 'An agency supplies its own employees; a registry refers independent contractors (28 Pa. Code section 611.5). Both need a Department of Health license.'],
+      ['Is workers’ comp required for a Pennsylvania home care agency?', 'Yes, from the first employee, counting part-time and family workers, unless every employee falls under an exclusion, according to the Department of Labor and Industry.'],
+      ['What background checks do Pennsylvania home care workers need?', 'A criminal history report within one year before applying (section 611.52), and ChildLine verification if the agency serves anyone under 18 (section 611.53).'],
+      ['Can Coast & Marsh insure my Pennsylvania agency?', 'Not today. Coast & Marsh is licensed in Florida, Texas and Alabama, not Pennsylvania. This guide is general information only.']
+    ],
+    related: ['homeCare', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise', 'homeCareWc'],
+    cta: { short: 'Home care insurance', label: 'See home care agency insurance', href: '/home-care-agency-insurance', title: 'Also run an agency in Florida, Texas or Alabama?', text: 'Coast & Marsh places home care coverage in Florida, Texas and Alabama. Call or text 904-988-5026 with questions.' },
+    note: 'General information only, not legal advice, a quote or a coverage determination. References reflect 28 Pa. Code Chapter 611 and the Department of Health’s Direct Care Worker Status Form, and Department of Labor and Industry workers’ comp compliance guidance, as read in December 2026; confirm current requirements with those departments. Coast & Marsh is not licensed in Pennsylvania and does not solicit or place insurance there.'
+  },
+  homeCareRegistryPa: {
+    kind: 'article',
+    segment: 'homeCare',
+    group: 'homecare',
+    noEmailQuote: true,
+    date: '2026-12-28',
+    parent: 'homeCarePaGuide',
+    path: '/guides/pennsylvania-home-care-agency-vs-registry-insurance',
+    eyebrow: 'HOME CARE AGENCY INSURANCE',
+    title: 'Pennsylvania Home Care Agency vs Registry: Who Insures the Caregiver?',
+    metaTitle: 'Pennsylvania Home Care Agency vs Registry: Insurance and Workers’ Comp',
+    description: 'A general guide to how insurance differs between a Pennsylvania home care agency and a home care registry: who employs the caregiver, who owes taxes and workers’ comp, what the Department of Health’s Direct Care Worker Status Form tells clients, and the liability questions registries should ask their insurer.',
+    lead: 'Pennsylvania is unusual: it licenses home care registries, which refer independent contractor caregivers, alongside agencies that send their own employees. The choice changes who owes taxes, who carries workers’ comp, and whether anyone’s liability policy covers the caregiver, and the state makes you spell it out for clients. This is a general guide; Coast & Marsh is not licensed in Pennsylvania and does not place coverage there.',
+    sections: [
+      { h: 'The two models', grid: [
+        ['Agency', 'Supplies, arranges or schedules its own employees (28 Pa. Code section 611.5). The agency withholds and reports taxes and carries workers’ comp for on-the-job injuries, according to the Department of Health’s Direct Care Worker Status Form.'],
+        ['Registry', 'Supplies, arranges or refers independent contractors. The status form says the worker is not the registry’s employee and may be the client’s employee, the client may owe withholding and reporting taxes, and the worker has no workers’ comp coverage.']
+      ] },
+      { h: 'What clients are told', p: [
+        'Before services begin, the agency or registry must give the client a written disclosure of the worker’s status and the resulting tax, insurance and other responsibilities (section 611.57(c)). On the Department’s form, the business also states whether it does or does not carry general and professional liability insurance covering the worker. If it doesn’t, and the worker has no workers’ comp, the form advises the client to check their homeowner’s or renter’s policy for injuries or accidents involving the worker in their home.'
+      ] },
+      { h: 'Liability questions for a registry', list: [
+        'Does your policy cover claims against the registry for referring, screening and matching caregivers?',
+        'Does it cover the contractor caregivers themselves, or only the registry? Many policies cover employees only',
+        'Is abuse and molestation included, and does it extend to referred caregivers?',
+        'Do you require caregivers to carry their own liability policy, and do you track their certificates?',
+        'What will you check on the worker status form, and does the policy match it?'
+      ], link: 'homeCareAbuse' },
+      { h: 'Workers’ comp: agency vs registry', p: [
+        'Pennsylvania requires workers’ comp for any employer with at least one employee who could be injured in the state, counting part-time workers (Department of Labor and Industry). An agency carries it for its caregivers. A registry’s contractors aren’t its employees, so the registry generally doesn’t cover them, but it still needs coverage for its own office staff. Domestic workers who haven’t elected coverage are excluded, which is why the status form tells registry clients the worker may have no workers’ comp.',
+        'If a registry directs and controls caregivers like employees, they may be treated as employees regardless of the label. Ask an attorney or the Department of Labor and Industry before you rely on contractor status.'
+      ] },
+      { h: 'Screening applies either way', list: [
+        'Criminal history reports for direct care workers, office staff and owners (section 611.52)',
+        'ChildLine verification when serving anyone under 18 (section 611.53)',
+        'Competency before assignment and at least annually (section 611.55)'
+      ] },
+      { h: 'About this guide', p: [
+        'Coast & Marsh is an independent agency based in Florida and licensed in Florida, Texas and Alabama. We are not licensed in Pennsylvania and don’t place Pennsylvania coverage today. Confirm licensing questions with the Pennsylvania Department of Health and work with a Pennsylvania-licensed agent for coverage.'
+      ], link: 'homeCarePaGuide' }
+    ],
+    faqs: [
+      ['Who carries workers’ comp for a Pennsylvania home care registry caregiver?', 'Usually no one. The Department of Health’s Direct Care Worker Status Form says a registry worker is not the registry’s employee, may be the client’s employee, and has no workers’ comp coverage.'],
+      ['Does a Pennsylvania registry need liability insurance?', 'We did not find a requirement in 28 Pa. Code Chapter 611, but the registry must tell clients on the worker status form whether it carries general and professional liability covering the worker. Confirm with the Department of Health.'],
+      ['Can a client’s homeowner’s policy cover a registry caregiver?', 'The status form advises clients to check their homeowner’s or renter’s policy when neither liability insurance nor workers’ comp covers the worker. Coverage depends on that policy.'],
+      ['Is a registry caregiver really an independent contractor?', 'Pennsylvania licenses registries on that basis, but direction and control can make a worker an employee regardless of the label. Ask an attorney or the Department of Labor and Industry.'],
+      ['Can Coast & Marsh insure my Pennsylvania registry?', 'Not today. Coast & Marsh is licensed in Florida, Texas and Alabama, not Pennsylvania. This guide is general information only.']
+    ],
+    related: ['homeCarePaGuide', 'homeCareAbuse', 'homeCareWc', 'homeCare'],
+    cta: { short: 'Home care insurance', label: 'See home care agency insurance', href: '/home-care-agency-insurance', title: 'Also run an agency in Florida, Texas or Alabama?', text: 'Coast & Marsh places home care coverage in Florida, Texas and Alabama. Call or text 904-988-5026 with questions.' },
+    note: 'General information only, not legal, tax or employment advice, a quote or a coverage determination. References reflect 28 Pa. Code Chapter 611, the Department of Health’s Direct Care Worker Status Form and Department of Labor and Industry workers’ comp guidance as read in December 2026. Coast & Marsh is not licensed in Pennsylvania and does not solicit or place insurance there.'
+  },
   homeCareTxGuidelines: {
     kind: 'article',
     segment: 'homeCare',
