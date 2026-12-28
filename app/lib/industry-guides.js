@@ -1500,6 +1500,115 @@ export const GUIDES = {
     emailSubject: 'Home care insurance quote (Florida)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Statute references reflect the 2026 Florida Statutes (sections 400.462, 400.471, 400.506, 400.509, 400.512 and Chapter 440) as read in December 2026; AHCA rules may add requirements, so confirm with AHCA. Eligibility, pricing and terms are set by the insurer.'
   },
+  homeCareGaGuide: {
+    kind: 'article',
+    segment: 'homeCare',
+    group: 'homecare',
+    noEmailQuote: true,
+    date: '2026-12-28',
+    parent: 'homeCare',
+    path: '/guides/georgia-home-care-agency-insurance-guide',
+    eyebrow: 'HOME CARE AGENCY INSURANCE',
+    title: 'Georgia Home Care Agency Insurance Guide: Private Home Care Licensing, Bonding and What Agencies Carry',
+    metaTitle: 'Georgia Private Home Care Provider Insurance Guide (DCH Rules)',
+    description: 'A general guide to insurance for Georgia private home care providers: what the Department of Community Health’s rules (Chapter 111-8-65) license, the employee bonding rule for staff with access to client funds, the transportation insurance rule, contractors, background checks, workers’ comp at three employees, and the coverage agencies usually carry.',
+    lead: 'Georgia licenses non-medical and personal care agencies as private home care providers through the Department of Community Health (DCH), Healthcare Facility Regulation. The rules don’t set a liability insurance minimum that we found, but they do have two insurance-related rules Georgia owners should know: bonding for staff who handle client money, and auto insurance when you drive clients. This is a general guide; Coast & Marsh is not licensed in Georgia and does not place coverage there.',
+    sections: [
+      { h: 'Who needs a private home care provider license', p: [
+        'Under Rule 111-8-65-.05, a private home care provider may not operate without a license from DCH, and each separate office location is licensed separately. The rules define three kinds of services (Rule 111-8-65-.03):'
+      ], grid: [
+        ['Companion or sitter tasks', 'Transport and escort, meal preparation and serving, and essential household cleaning and safety tasks for elderly, disabled or recovering clients.'],
+        ['Personal care tasks', 'Help with bathing, toileting, grooming, shaving, dental care, dressing and eating, and related tasks such as mobility help.'],
+        ['Nursing services', 'Only a licensed RN or LPN may provide them.']
+      ], list: [
+        'The rules don’t apply to an individual who provides care directly with no employees, agents or contractors (Rule 111-8-65-.07)',
+        'Licensed home health agencies are regulated separately and need a certificate of need; a private home care provider generally does not (Rule 111-8-65-.07(2))'
+      ] },
+      { h: 'Georgia’s bonding rule', p: [
+        'Employees who have unlimited access to a client’s personal funds for home management must be bonded through the provider (Rule 111-8-65-.03(g)), and the bonding documentation goes in the employee’s personnel file (Rule 111-8-65-.09(4)(c)9). That is a state rule, not just a contract term, so if your caregivers pay bills, shop or manage household money for clients, ask how your bond is written and who it covers.'
+      ], link: 'homeCareAbuse' },
+      { h: 'Driving clients', p: [
+        'If your staff transport clients, Rule 111-8-65-.03(s) says the provider must either get a client waiver of damage claims or make reasonable efforts to ensure there is current auto insurance with medical coverage for the client. Caregivers usually drive their own cars, so the agency’s own exposure is typically handled with hired and non-owned auto coverage, and the caregiver’s personal auto policy comes first.'
+      ], link: 'homeCareAuto' },
+      { h: 'Contractors and background checks', list: [
+        'Independent contractors are allowed, but the arrangement must be in writing, the contractor must meet the rules and be qualified, and a provider supervisor must oversee the services (Rule 111-8-65-.09(7))',
+        'Owners complete criminal background checks before a new license is issued (Rule 111-8-65-.05(1)(b)), and administrators and direct-access staff need satisfactory fingerprint checks (Rule 111-8-65-.09)',
+        'Ask your insurer in writing whether contracted caregivers are covered under the agency’s policy'
+      ] },
+      { h: 'Workers’ comp starts at three employees', p: [
+        'Georgia’s State Board of Workers’ Compensation says a business that regularly employs three or more people must provide workers’ compensation, counting regular part-time workers and, for corporations and LLCs, officers and members.'
+      ], link: 'homeCareWcGa' },
+      { h: 'Coverage Georgia agencies usually carry', grid: [
+        ['General and professional liability', 'Injury or damage in a client’s home, and claims about the care itself, such as a fall during a transfer.'],
+        ['Abuse and molestation', 'Often excluded or sublimited on general liability, so it has to be added on purpose.'],
+        ['Employee dishonesty or client theft bond', 'Georgia requires bonding for staff with unlimited access to client funds; many agencies bond all caregivers.'],
+        ['Hired and non-owned auto', 'The agency’s liability when caregivers drive their own cars for work.'],
+        ['Workers’ comp', 'Required at three or more employees, and often required by franchise agreements and payers sooner.']
+      ] },
+      { h: 'About this guide', p: [
+        'Coast & Marsh is an independent agency based in Florida and licensed in Florida, Texas and Alabama. We are not licensed in Georgia and don’t place Georgia coverage today. Use this page as general information, confirm licensing questions with DCH Healthcare Facility Regulation, and work with a Georgia-licensed agent for coverage.'
+      ] }
+    ],
+    faqs: [
+      ['Does Georgia require liability insurance for a private home care license?', 'We did not find a liability insurance minimum in Georgia’s private home care provider rules (Chapter 111-8-65). Confirm with DCH Healthcare Facility Regulation, and check your payer, franchise and referral contracts, which usually set requirements.'],
+      ['Do Georgia home care caregivers need to be bonded?', 'Employees with unlimited access to a client’s personal funds for home management must be bonded through the provider (Rule 111-8-65-.03(g)).'],
+      ['Do I need a license for companion or sitter services in Georgia?', 'Companion or sitter tasks are one of the service types in the private home care provider rules, so an agency providing them generally needs a license. An individual working alone with no employees or contractors is outside the rules. Confirm with DCH.'],
+      ['When is workers’ comp required for a Georgia home care agency?', 'When the business regularly employs three or more people, counting regular part-time workers and corporate officers or LLC members, according to the State Board of Workers’ Compensation.'],
+      ['Can Coast & Marsh insure my Georgia agency?', 'Not today. Coast & Marsh is licensed in Florida, Texas and Alabama, not Georgia. This guide is general information only.']
+    ],
+    related: ['homeCare', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise', 'homeCareWc'],
+    cta: { short: 'Home care insurance', label: 'See home care agency insurance', href: '/home-care-agency-insurance', title: 'Also run an agency in Florida, Texas or Alabama?', text: 'Coast & Marsh places home care coverage in Florida, Texas and Alabama. Call or text 904-988-5026 with questions.' },
+    note: 'General information only, not legal advice, a quote or a coverage determination. References reflect Georgia DCH Rules for Private Home Care Providers (Chapter 111-8-65) and State Board of Workers’ Compensation guidance as read in December 2026; confirm current requirements with DCH Healthcare Facility Regulation and the State Board. Coast & Marsh is not licensed in Georgia and does not solicit or place insurance there.'
+  },
+  homeCareWcGa: {
+    kind: 'article',
+    segment: 'homeCare',
+    group: 'homecare',
+    noEmailQuote: true,
+    date: '2026-12-28',
+    parent: 'homeCareGaGuide',
+    path: '/guides/georgia-workers-comp-home-care-agencies',
+    eyebrow: 'HOME CARE AGENCY INSURANCE',
+    title: 'Georgia Workers’ Comp for Home Care Agencies: The Three-Employee Rule, Part-Time Caregivers and Officers',
+    metaTitle: 'Georgia Workers’ Comp for Home Care Agencies (3-Employee Rule)',
+    description: 'A general guide to when a Georgia home care agency must carry workers’ comp: the three-employee rule, why regular part-time caregivers and weekend staff count, how corporate officers and LLC members count, officer waivers on Form WC-10, sole proprietors, and contracted caregivers.',
+    lead: 'Georgia’s workers’ comp threshold is lower than many owners expect: three employees, and part-time caregivers count. For a home care agency that adds weekend and fill-in staff quickly, the requirement can arrive with the third hire. This is a general guide; Coast & Marsh is not licensed in Georgia and does not place coverage there.',
+    sections: [
+      { h: 'The three-employee rule', p: [
+        'The State Board of Workers’ Compensation says a Georgia business that regularly employs three or more people must provide workers’ compensation benefits.'
+      ], list: [
+        'Part-time workers count when they are a regular part of how the business operates, such as weekend-only staff or seasonal hires brought on each year',
+        'For corporations and LLCs, officers and members count toward the three',
+        'Sole proprietors and partners are employers, not employees, but can elect coverage by notifying their insurer in writing'
+      ] },
+      { h: 'Officer and member waivers', p: [
+        'Up to five corporate officers or LLC members can waive their own coverage by filing Form WC-10 with the insurer, according to the State Board. The waiver removes that person from coverage, but it does not reduce the employee count. An agency with two owner-officers and one caregiver is still at three.'
+      ] },
+      { h: 'Counting caregivers the way the Board does', grid: [
+        ['Weekend and fill-in caregivers', 'Count them if they are a regular part of your schedule, even at a few hours a week.'],
+        ['Owners who work cases', 'In an LLC or corporation, owners count as members or officers.'],
+        ['Contracted caregivers', 'Georgia’s private home care rules allow contractors under a written agreement with provider supervision (Rule 111-8-65-.09(7)). Whether a caregiver is truly a contractor for workers’ comp is a separate question; ask the State Board or an attorney before leaving anyone out of your count.']
+      ] },
+      { h: 'Why agencies often carry it before three', list: [
+        'Franchise agreements and payer contracts commonly require it from the first employee',
+        'Lifts, transfers and driving make caregiver injuries common, and a single claim can be expensive',
+        'Your general liability policy almost always excludes injury to your own employees'
+      ], link: 'homeCareWc' },
+      { h: 'About this guide', p: [
+        'Coast & Marsh is an independent agency based in Florida and licensed in Florida, Texas and Alabama. We are not licensed in Georgia and don’t place Georgia coverage today. Confirm your situation with the Georgia State Board of Workers’ Compensation and work with a Georgia-licensed agent for coverage.'
+      ], link: 'homeCareGaGuide' }
+    ],
+    faqs: [
+      ['How many employees before workers’ comp is required in Georgia?', 'Three. The State Board of Workers’ Compensation says a business that regularly employs three or more people must provide workers’ compensation.'],
+      ['Do part-time caregivers count in Georgia?', 'Yes, when they are a regular part of how the business operates, such as weekend-only staff.'],
+      ['Do LLC members count toward Georgia’s three-employee rule?', 'Yes. For corporations and LLCs, officers and members count toward the three, even if they waive their own coverage on Form WC-10.'],
+      ['Can a Georgia sole proprietor get workers’ comp?', 'Yes. Sole proprietors and partners are treated as employers, but can elect coverage by notifying their insurer in writing.'],
+      ['Can Coast & Marsh write workers’ comp for my Georgia agency?', 'Not today. Coast & Marsh is licensed in Florida, Texas and Alabama, not Georgia. This guide is general information only.']
+    ],
+    related: ['homeCareGaGuide', 'homeCareWc', 'homeCare', 'homeCareAuto'],
+    cta: { short: 'Home care insurance', label: 'See home care agency insurance', href: '/home-care-agency-insurance', title: 'Also run an agency in Florida, Texas or Alabama?', text: 'Coast & Marsh places home care coverage in Florida, Texas and Alabama. Call or text 904-988-5026 with questions.' },
+    note: 'General information only, not legal advice, a quote or a coverage determination. References reflect Georgia State Board of Workers’ Compensation guidance and DCH Rule 111-8-65-.09 as read in December 2026; confirm with the State Board. Coast & Marsh is not licensed in Georgia and does not solicit or place insurance there.'
+  },
   homeCarePackageFl: {
     kind: 'article',
     segment: 'homeCare',
