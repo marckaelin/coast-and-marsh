@@ -2114,6 +2114,84 @@ export const GUIDES = {
     emailSubject: 'Texas contractor insurance quote',
     note: 'General information only, not legal advice, a quote or a coverage determination. License minimums reflect 16 TAC section 73.40, TDLR’s A/C and refrigeration contractor application page, and Occupations Code sections 1301.552 and 1305.159; workers’ comp references reflect Labor Code Chapter 406, as read in December 2026. Confirm current requirements with TDLR, the Texas State Board of Plumbing Examiners, your city and the Texas Department of Insurance. Eligibility, pricing and terms are set by the insurer.'
   },
+  plumbingTx: {
+    kind: 'article',
+    segment: 'contractors',
+    group: 'contractor',
+    state: 'Texas',
+    date: '2026-12-28',
+    parent: 'texasHub',
+    path: '/guides/texas-plumbing-contractor-insurance-responsible-master-plumber',
+    eyebrow: 'TEXAS CONTRACTORS',
+    title: 'Texas Plumbing Contractor Insurance: What TSBPE Requires of a Responsible Master Plumber',
+    metaTitle: 'Texas Plumber Insurance: TSBPE Responsible Master Plumber Rules',
+    description: 'What the Texas State Board of Plumbing Examiners requires before a master plumber can act as a Responsible Master Plumber (RMP): the $300,000 general liability certificate, the board’s own certificate form (not ACORD), covering LP gas, medical gas and fire sprinkler work, keeping it current, and what plumbing companies need beyond the board minimum.',
+    lead: 'In Texas, a plumbing company can’t advertise or offer plumbing without a Responsible Master Plumber, and a master plumber can’t act as one until the plumbing board has a certificate of insurance on file. Cities check that certificate before they issue permits. Get it wrong and permits stop. Here is how the Texas rules work.',
+    sections: [
+      { h: 'What a Responsible Master Plumber is', p: [
+        'Under Occupations Code section 1301.002(9-a) and the board’s rules (22 TAC section 361.1), a Responsible Master Plumber, or RMP, is a licensed master plumber who lets one plumbing company use the license, may pull permits, is responsible for plumbing work done under the license, and has filed a certificate of insurance with the board.'
+      ], list: [
+        'Anyone who advertises or offers plumbing services must employ an RMP (section 1301.351(a-2))',
+        'Proposals, invoices and contracts must show the RMP’s name and license number and the board’s name, address and phone number (section 1301.302)',
+        'An RMP may sign contracts, pull permits and supervise other licensees and registrants (22 TAC section 365.1)'
+      ] },
+      { h: 'The insurance the board requires', p: [
+        'Before acting as an RMP, the master plumber must give the board a certificate of insurance (section 1301.3576). Section 1301.552 and the board’s RMP application set what it must show:'
+      ], list: [
+        'Commercial general liability covering property damage or bodily injury claims, whether based on negligence or contract',
+        'At least $300,000 for all claims arising in a one-year period',
+        'Issued by an insurer authorized in Texas or an eligible surplus lines insurer',
+        'Covering every type of plumbing done under the license, including LP gas, medical gas and multipurpose residential fire sprinkler work where it applies',
+        'The board named as certificate holder'
+      ] },
+      { h: 'The details that hold up permits', grid: [
+        ['Board form only', 'The board accepts only its own certificate of insurance form. It doesn’t accept ACORD certificates, so ask your agent for the TSBPE form.'],
+        ['Upload vs email', 'The board’s RMP application says a certificate uploaded through its online licensing system is valid for permitting right away, while an emailed one can take up to 10 days.'],
+        ['Keep it current', 'The RMP must always have a current certificate on file, and a new one is due no later than the old one’s expiration date. Renew the policy early enough to file the new certificate before the old one runs out.'],
+        ['Cities check', 'A city or other political subdivision that requires a permit from an RMP must verify, on the board’s website or by phone, that a certificate is on file (section 1301.552).']
+      ] },
+      { h: 'Match the policy to your work', p: [
+        'The certificate has to cover each type of plumbing done under the license. If your company does gas lines, medical gas or residential fire sprinkler work, check that your general liability doesn’t exclude it before the agent signs the board form. Underwriters ask about these separately, along with water heater, sewer and excavation work, because they change the risk.'
+      ] },
+      { h: 'The board minimum is a floor', p: [
+        'The $300,000 annual minimum keeps your license usable. It is far below what most Texas general contractors, property managers and commercial customers ask for. Before you sign a contract, check its insurance section for:'
+      ], list: [
+        'General liability limits, often $1,000,000 per occurrence and $2,000,000 aggregate, with products and completed operations',
+        'Additional insured status for ongoing and completed operations, primary and non-contributory wording, and a waiver of subrogation',
+        'Workers’ comp, which Texas makes optional for most private employers but most GCs and all public projects require (Labor Code sections 406.002 and 406.096)',
+        'Commercial auto for service vans, and coverage for tools and equipment'
+      ], link: 'contractorTx' },
+      { h: 'Changing companies or opening your own', list: [
+        'An RMP’s license can be used by only one plumbing company at a time, so a new company needs its own RMP and its own certificate on file',
+        'If you are leaving an employer to start your own company, line up the new policy and the board certificate before your first permit date',
+        'New plumbing companies with no loss history can be quoted on the RMP’s experience; tell us your first permit or job date on the first call'
+      ], link: 'startupNoHistory' },
+      { h: 'How Coast & Marsh helps Texas plumbers', p: [
+        'Coast & Marsh is an independent agency based in Florida, and Marc Kaelin is licensed in Texas as a nonresident agent. We put your general liability in front of our carriers, check that it covers the work your license allows, complete the board’s certificate form, and handle additional insured requests from your GCs, all by phone and email.'
+      ], link: 'texasHub' }
+    ],
+    faqs: [
+      ['How much insurance does a Texas Responsible Master Plumber need?', 'Commercial general liability of at least $300,000 for all claims in a one-year period, from an insurer authorized in Texas or an eligible surplus lines insurer (Occupations Code section 1301.552). Contracts usually require more.'],
+      ['Can I send TSBPE an ACORD certificate?', 'No. The board’s RMP application says it accepts only the board’s own certificate of insurance form, with the board named as certificate holder.'],
+      ['Does the certificate have to cover gas and medical gas work?', 'Yes. The board requires the coverage to include every type of plumbing performed under the license, including LP gas, medical gas and multipurpose residential fire sprinkler work where it applies.'],
+      ['What happens if my certificate expires?', 'The RMP must keep a current certificate on file, with the new one due by the old one’s expiration date. Cities verify the certificate before issuing permits, so a gap can stop your permits. Renew early.'],
+      ['Is workers’ comp required for Texas plumbing companies?', 'Not by state law for most private work (Labor Code section 406.002). Public projects require it (section 406.096), and most GC contracts do too. Non-subscribers must file notices with the Division of Workers’ Compensation.'],
+      ['Can Coast & Marsh insure my Texas plumbing company?', 'Yes. Marc Kaelin holds a Texas nonresident license and works with Texas plumbers by phone and email. Send your RMP license number, the work you do and your payroll to start.']
+    ],
+    related: ['contractorTx', 'texasHub', 'contractorFirstJob', 'startupNoHistory', 'contractorLossRuns', 'contractorPayrollClass'],
+    cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Need a TSBPE certificate on file?', text: 'Email your RMP license number, the plumbing work you do and your first permit date, or call or text 904-988-5026.' },
+    emailItems: [
+      'Plumbing company name and entity type, and the Texas cities or counties you work in',
+      'RMP name and master plumber license number',
+      'Work you do: residential or commercial, service or new construction, gas lines, medical gas, fire sprinklers, sewer or excavation',
+      'Estimated annual revenue and payroll, number of plumbers and apprentices, and any subcontractors',
+      'Service vehicles and tools',
+      'Whether you carry workers’ comp or are a non-subscriber, and any GC contract insurance page',
+      'When coverage needs to start, and any prior claims or “new company, no history”'
+    ],
+    emailSubject: 'Texas plumbing contractor insurance quote',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Requirements reflect Texas Occupations Code Chapter 1301, the Texas State Board of Plumbing Examiners’ rules (22 TAC sections 361.1 and 365.1) and its Responsible Master Plumber designation application as read in December 2026; confirm current requirements with TSBPE. Eligibility, pricing and terms are set by the insurer.'
+  },
   contractorAl: {
     kind: 'article',
     segment: 'contractors',
