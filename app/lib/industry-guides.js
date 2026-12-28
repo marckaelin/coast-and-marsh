@@ -1391,10 +1391,70 @@ export const GUIDES = {
       ['Can my teenager drive our golf cart?', 'On public roads designated for golf carts, Florida law requires a driver under 18 to have a learner’s license or driver license. Tell your agent who drives the cart.'],
       ['How do I insure a wine or memorabilia collection?', 'Schedule it at agreed value on a valuables policy or use a policy built for that kind of collection. Keep appraisals and photos current and stored off the property.']
     ],
-    related: ['privateValuables', 'privateRebuildCost', 'privateFlood', 'privateClient'],
+    related: ['privateValuables', 'privateRebuildCost', 'privateUmbrella', 'privateClient'],
     cta: PRIVATE_CTA,
     emailItems: EMAIL_QUOTE_PRIVATE_CLIENT,
     emailSubject: 'Boat, golf cart and collections review',
+    note: PRIVATE_NOTE
+  },
+  privateUmbrella: {
+    kind: 'article',
+    segment: 'personal',
+    group: 'private',
+    date: '2026-12-28',
+    parent: 'privateClient',
+    path: '/guides/how-much-personal-umbrella-insurance-florida',
+    eyebrow: 'PRIVATE CLIENT',
+    title: 'How Much Personal Umbrella Insurance Do You Need in Florida?',
+    metaTitle: 'How Much Umbrella Insurance Do You Need in Florida?',
+    description: 'How to size a personal umbrella in Florida: why the state’s basic auto requirement is far below what an umbrella expects underneath it, the underlying limits that must line up, uninsured motorist coverage on an umbrella under Florida law, and common gaps.',
+    lead: 'A personal umbrella adds liability limits on top of your home, auto, boat and golf cart policies. The right amount depends on what you have to protect and what you do, and it only works if every policy underneath carries the limits the umbrella requires. Coast & Marsh, an independent agency in Ponte Vedra Beach, sizes the umbrella and the policies under it together.',
+    sections: [
+      { h: 'What an umbrella does', p: ['When a liability claim against you is bigger than the limit on your home, auto or boat policy, the umbrella pays above that limit, up to its own limit. Many umbrellas also cover some claims the underlying policies do not, after you pay a set amount called the retention. Umbrellas usually also pay legal defense. What is covered, and what is excluded, is set by each policy, so read the umbrella itself.'] },
+      { h: 'Florida’s basic auto requirement is low', p: ['Under Florida law, the basic insurance requirement for a car is personal injury protection with a $10,000 limit and property damage liability of $10,000 per crash. Bodily injury liability, which pays when you injure someone else, is not part of that basic requirement for most drivers, although Florida’s financial responsibility law can require it after certain crashes or violations. An umbrella expects much more underneath it. If your auto policy carries only what the state requires, a serious injury claim can fall into a gap the umbrella will not fill.'] },
+      { h: 'Underlying limits must line up', list: [
+        'The umbrella application or declarations lists the minimum liability limit each underlying policy must carry: auto, home, boat, golf cart or low-speed vehicle, and any rental homes',
+        'If an underlying limit is lower than required, many umbrellas pay only above the required amount, so you pay the difference yourself',
+        'Every car, boat, cart and home you own should be on the list, including a second or seasonal home and one held in a trust or LLC',
+        'Lowering an auto or home liability limit at renewal to cut cost can open a gap. Check the umbrella first',
+        'A new teen driver, a new boat or a newly rented-out condo changes what the umbrella needs to see'
+      ] },
+      { h: 'How much umbrella is enough', p: ['There is no formula in the law. Most people start with what a lawsuit could reach: savings and investments, home equity, other property and future earnings. Then they add for exposures that make large claims more likely.'], grid: [
+        ['Drivers', 'Teen or newly licensed drivers, a long commute, or several cars in the household.'],
+        ['Water and recreation', 'A pool, dock, boat or personal watercraft, and guests who use them.'],
+        ['Property', 'Rental homes, a second home, or a home where you host events or employ household staff.'],
+        ['Public roles', 'Serving on a nonprofit or HOA board, coaching, or a visible online presence. Ask how the umbrella treats each one.']
+      ] },
+      { h: 'Uninsured motorist coverage on an umbrella', p: ['Uninsured and underinsured motorist coverage pays you and your family when the other driver has little or no insurance, which matters in a state where bodily injury liability is not part of the basic requirement. Under Florida law, an auto policy with bodily injury liability includes uninsured motorist coverage unless a named insured rejects it in writing on an approved form. An umbrella is treated differently: the insurer must make uninsured motorist coverage available as part of the application, at your written request, up to the umbrella’s bodily injury limit or $1 million, whichever is less. It is not automatic, so ask for it if you want it.'] },
+      { h: 'Gaps to ask about', list: [
+        'Business activities and home-based businesses, which are often excluded',
+        'Rental homes, and short-term rentals in particular, which some umbrellas exclude or require to be listed',
+        'Larger boats or personal watercraft, which may need to be listed with a stated underlying limit',
+        'Board service: some umbrellas exclude directors and officers claims unless the board is a nonprofit or the coverage is added',
+        'Household employees: injuries to your own staff are usually a workers’ comp question, not an umbrella one',
+        'Homes or vehicles in another state, and homes owned by a trust or LLC'
+      ] },
+      { h: 'Coverage needed by a date', p: ['A teen getting a license, a closing on a new home, a boat purchase or a board seat often comes with a date. Start a few weeks ahead if you can. Buying a first umbrella, with no prior umbrella history, is common; the insurer will want the driver list, the underlying policies and any claims or violations. If an underlying limit has to be raised first, that change has to be in place before the umbrella starts.'] },
+      { h: 'How Coast & Marsh helps', p: ['We list everything the umbrella sits over, check each underlying limit against what the umbrella requires, ask about uninsured motorist coverage on the umbrella, and put the home, autos, boat and umbrella in front of our carriers together. You get one contact for all of it. We cannot promise availability or a lower price for any household.'], link: 'privateClient' }
+    ],
+    faqs: [
+      ['How much umbrella insurance do I need in Florida?', 'Florida law does not set an amount. Start with what a lawsuit could reach, including savings, home equity and future earnings, then add for teen drivers, a pool, dock or boat, rental homes and board roles.'],
+      ['Does Florida require bodily injury liability on my car?', 'Not as part of the basic requirement for most drivers. Florida requires $10,000 of personal injury protection and $10,000 of property damage liability, and bodily injury liability can be required after certain crashes or violations. An umbrella will expect bodily injury liability underneath it.'],
+      ['Does my umbrella include uninsured motorist coverage?', 'Not automatically. Under Florida law, the insurer must make it available on an umbrella at your written request, up to the umbrella’s bodily injury limit or $1 million, whichever is less.'],
+      ['What happens if my auto limit is lower than the umbrella requires?', 'Many umbrellas then pay only above the limit you were supposed to carry, leaving you to pay the gap. Check the required underlying limits before lowering any liability limit.'],
+      ['Does an umbrella cover my rental property or home business?', 'Often only if it is listed, and business activities are commonly excluded. Ask how your umbrella treats rentals, short-term rentals, a home business and board service.']
+    ],
+    related: ['privateBoatsCartsCollections', 'privateRebuildCost', 'privateNonRenewal', 'privateClient'],
+    cta: PRIVATE_CTA,
+    emailItems: [
+      'Everyone in the household who drives, with ages, and any tickets or claims in the last few years',
+      'Each car, boat, golf cart or low-speed vehicle, and each home or rental you own, with the current liability limit on each policy',
+      'Your current umbrella limit, or “first umbrella, no prior umbrella”',
+      'Any board seats, home business, household staff or short-term rentals',
+      'The date you need coverage by (a new teen driver, closing or purchase), and your renewal months',
+      'Your current policy pages, if you happen to have them handy'
+    ],
+    emailSubject: 'Personal umbrella review',
     note: PRIVATE_NOTE
   },
   // ---------- Contractors ----------
