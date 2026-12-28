@@ -403,6 +403,71 @@ export const GUIDES = {
     cta: PEST_CTA,
     note: PEST_NOTE
   },
+  pestControlTx: {
+    kind: 'article',
+    segment: 'pest',
+    group: 'pest',
+    state: 'Texas',
+    date: '2026-12-28',
+    parent: 'texasHub',
+    path: '/guides/texas-pest-control-business-insurance-requirements',
+    eyebrow: 'PEST CONTROL INSURANCE',
+    title: 'Texas Pest Control Business Insurance: What the TDA Structural Pest Control License Requires',
+    metaTitle: 'Texas Pest Control Business Insurance Requirements (TDA)',
+    description: 'What the Texas Department of Agriculture requires before it issues or renews a structural pest control business license: the liability minimums on TDA’s insurance page, care, custody or control coverage with the exclusion removed, a license for each branch, a certified commercial applicator on staff, and the coverage pest companies carry beyond the license.',
+    lead: 'Texas regulates pest control companies through the Texas Department of Agriculture (TDA), and a structural pest control business license won’t issue or renew without insurance on file. TDA’s requirement has a detail most general liability policies fail: the care, custody or control exclusion has to come off. Here is what Texas asks for.',
+    sections: [
+      { h: 'Who needs a business license', list: [
+        'A business that does structural pest control needs a structural pest control business license for each place of business, including each branch office (Occupations Code section 1951.301(d))',
+        'Each business license holder must employ a certified commercial applicator at all times (section 1951.301(e))',
+        'Technicians and applicators are licensed individually and work under a certified commercial applicator’s supervision',
+        'Some work is exempt, such as treating your own home or certain non-pesticide methods (sections 1951.051 to 1951.059); confirm with TDA before relying on an exemption'
+      ] },
+      { h: 'The insurance TDA requires', p: [
+        'Section 1951.312 says TDA may not issue or renew a business license until the applicant files proof of liability coverage, and that the license holder must keep it in force at all times. The statute sets a lower floor and lets TDA set the amounts by rule. TDA’s current structural pest control insurance page says business license applicants must file:'
+      ], list: [
+        'A policy with at least $500,000 for bodily injury and property damage, with at least $1,000,000 aggregate for all occurrences',
+        'Coverage that extends to damage to persons or property in the business’s care, custody or control',
+        'A policy with the care, custody and control exclusion deleted by the insurance agent'
+      ] },
+      { h: 'Why the care, custody or control wording matters', p: [
+        'Most general liability policies exclude damage to property in your care, custody or control. For a pest company, that can be the customer’s home, crawlspace or contents while you are treating it. TDA requires that exclusion to be removed. Ask your agent to confirm in writing that the policy and the certificate show it, before you file.'
+      ] },
+      { h: 'Alternatives and keeping it current', grid: [
+        ['Certificate instead of the policy', 'If you already have an unexpired policy on file, section 1951.312(a)(2) lets you submit the insurer’s certificate showing the coverage and amount.'],
+        ['Bond or other security', 'The statute allows a bond, certificate of deposit or other proof instead of a policy, with a named unaffiliated third party to handle claims (section 1951.312(a)(3)). Confirm the current amount with TDA.'],
+        ['Always in force', 'Letting coverage lapse is grounds for suspension or revocation of the license (section 1951.312(b)). Renew early.']
+      ] },
+      { h: 'What the license minimum doesn’t cover', grid: [
+        ['Pesticide and pollution exposure', 'Many general liability forms limit pollution claims. Ask how drift, spills and contamination from chemicals you apply and store are covered.'],
+        ['Termite and inspection errors', 'Claims that you missed termites or that a treatment failed usually need errors and omissions coverage, which general liability alone often excludes.'],
+        ['Autos and employees', 'Service trucks with chemical tanks need commercial auto. Workers’ comp is optional for most private Texas employers (Labor Code section 406.002), and non-subscribers have notice duties.'],
+        ['Commercial accounts', 'Property managers, schools and restaurants often ask for $1,000,000 per occurrence, additional insured status and a waiver of subrogation.']
+      ], link: 'termiteWdo' },
+      { h: 'How Coast & Marsh helps', p: [
+        'Coast & Marsh is an independent agency based in Florida, and Marc Kaelin is licensed in Texas as a nonresident agent. We place pest control coverage that meets TDA’s requirement, with the care, custody and control exclusion removed, and add errors and omissions, pollution, auto and workers’ comp or a non-subscriber plan as your work needs. By phone and email.'
+      ], link: 'texasHub' }
+    ],
+    faqs: [
+      ['How much insurance does a Texas pest control business license require?', 'TDA’s insurance page says at least $500,000 for bodily injury and property damage, with a $1,000,000 aggregate, under Occupations Code section 1951.312. Confirm current amounts with TDA before you file.'],
+      ['What is the care, custody and control exclusion?', 'Wording in most general liability policies that excludes damage to property in your care, custody or control. TDA requires the exclusion to be deleted from a structural pest control business’s policy.'],
+      ['Do I need a separate license for a branch office in Texas?', 'Yes. Section 1951.301(d) requires a separate structural pest control business license for each place of business, including each branch office.'],
+      ['What happens if my pest control insurance lapses?', 'The license holder must keep coverage in force at all times, and failing to is grounds for suspension or revocation (section 1951.312(b)).'],
+      ['Can Coast & Marsh insure a Texas pest control company?', 'Yes. Marc Kaelin holds a Texas nonresident license and works with Texas pest control companies by phone and email. Send your TDA license, work mix and revenue to start.']
+    ],
+    related: ['pestControl', 'termiteWdo', 'pestPollution', 'texasHub', 'startupNoHistory'],
+    cta: { ...PEST_CTA, title: 'Filing insurance with TDA?', text: 'Email your TDA license number, branch locations and work mix, or call or text 904-988-5026.' },
+    emailItems: [
+      'Business name and entity type, TDA business license number, and each branch location',
+      'Certified commercial applicator and number of technicians',
+      'Work mix: general pest, termite, weed control, lawn and ornamental, fumigation, wood-destroying insect inspections, commercial accounts',
+      'Estimated annual revenue by type of work, and number of service vehicles',
+      'Whether you carry workers’ comp or are a non-subscriber',
+      'When coverage needs to start, and any prior claims or “new company, no history”'
+    ],
+    emailSubject: 'Texas pest control insurance quote',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Requirements reflect Texas Occupations Code Chapter 1951 and the Texas Department of Agriculture’s structural pest control insurance page as read in December 2026; TDA’s rules are in 4 TAC Chapter 7, so confirm current amounts and filing steps with TDA. Eligibility, pricing and terms are set by the insurer.'
+  },
   termiteWdo: {
     kind: 'article',
     segment: 'pest',
