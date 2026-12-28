@@ -780,6 +780,80 @@ export const GUIDES = {
     emailSubject: 'Business insurance quote (Texas)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Texas workers’ comp references reflect Labor Code Chapter 406 as read in December 2026; licensing boards and contracts may add requirements. Eligibility, pricing and terms are set by the insurer.'
   },
+  workersCompNonSubscriberTx: {
+    kind: 'article',
+    segment: 'newBusiness',
+    group: 'local',
+    state: 'Texas',
+    date: '2026-12-28',
+    parent: 'texasHub',
+    path: '/guides/texas-workers-comp-non-subscriber-small-business',
+    eyebrow: 'TEXAS',
+    title: 'Texas Workers’ Comp Non-Subscribers: What Opting Out Means for a Small Business',
+    metaTitle: 'Texas Workers’ Comp Non-Subscriber Rules for Small Businesses',
+    description: 'Texas is the one state where most private employers can choose not to carry workers’ comp. What becoming a non-subscriber means under Labor Code Chapter 406: the annual notice to the Division of Workers’ Compensation, notices to employees, the defenses you give up in an injury lawsuit, injury reporting, and when contracts or public projects take the choice away.',
+    lead: 'Texas lets most private employers decide whether to carry workers’ compensation (Labor Code section 406.002). Employers that don’t are called non-subscribers. Opting out isn’t the same as doing nothing: it comes with filings, notices and a lawsuit exposure that a workers’ comp policy would otherwise handle. Here is what it means for a small business.',
+    sections: [
+      { h: 'The trade-off in one paragraph', p: [
+        'With workers’ comp, an injured employee gets benefits regardless of fault, and in most cases can’t also sue the employer. Without it, the employee keeps the right to sue for negligence, and the business loses the defenses it would normally use. Section 406.033 says a non-subscriber can’t defend by arguing the employee was partly at fault, assumed the risk, or was hurt by a co-worker’s negligence. The business can still argue the injury came from the employee’s intoxication or was intended by the employee, and the employee still has to prove the business was negligent.'
+      ] },
+      { h: 'What a non-subscriber has to file and post', list: [
+        'File a notice of no coverage with the Texas Department of Insurance, Division of Workers’ Compensation (section 406.004). TDI’s instructions say to file within 30 days of hiring your first employee, within 10 days of ending a workers’ comp policy, and every year between February 1 and April 30. A prior filing doesn’t replace the annual one',
+        'File online through TDI’s Employer E-File system',
+        'Tell each new employee in writing whether you carry coverage (section 406.005)',
+        'Post a notice of no coverage where employees will see it, in English, Spanish and other languages your workforce needs',
+        'Tell employees within 15 days when coverage is obtained, ends or is canceled (section 406.005(d))',
+        'If you have five or more employees, report injuries that cause more than one day of lost time, and occupational illnesses and deaths, to the Division (TDI cites Labor Code section 411.032 and 28 TAC section 160.2)'
+      ], p: [
+        'Missing the notice to the Division, or the notices to employees, is an administrative violation (sections 406.004(e) and 406.005(e)).'
+      ] },
+      { h: 'Waivers and employee elections', grid: [
+        ['Pre-injury waivers are void', 'An agreement signed before an injury that waives an employee’s right to sue a non-subscriber is void (section 406.033(e)).'],
+        ['Post-injury waivers have conditions', 'A waiver after an injury is valid only if signed at least 10 business days after the injury was reported, after a medical evaluation by a non-emergency doctor, and with conspicuous wording, among other conditions (section 406.033(f)–(g)).'],
+        ['Employees of a subscriber can keep their common-law rights', 'Where an employer does carry coverage, an employee can keep the right to sue by giving written notice within five days of starting work or of learning that coverage was obtained (section 406.034).'],
+        ['Exempt workers', 'Domestic or casual workers at a private home and most farm and ranch workers are exempt, and an employer that doesn’t cover them keeps its usual defenses (section 406.091).']
+      ] },
+      { h: 'When the choice is made for you', list: [
+        'Public building and construction contracts: the governmental entity must require the contractor to certify coverage for every employee on the project, and subs give certificates to the GC (section 406.096)',
+        'General contractor subcontracts, which usually require a workers’ comp policy from every sub',
+        'Franchise agreements, office and shop leases, and customer contracts that list workers’ comp as a requirement',
+        'Licensing boards that ask: TDLR, for example, asks electrical contractors for proof of coverage or a statement that they elected not to carry it'
+      ], link: 'contractorTx' },
+      { h: 'If you go without workers’ comp, insure the exposure', p: [
+        'Non-subscribers don’t lose the exposure, they keep it. Your general liability policy almost always excludes injuries to your own employees, so it won’t answer an employee’s lawsuit. Businesses that opt out often look at coverage written specifically for non-subscribers, which may include employer’s liability for employee injury lawsuits and an occupational accident benefit plan. Terms and limits vary a lot by insurer, so compare the wording, not just the price.'
+      ] },
+      { h: 'Questions to answer before you decide', list: [
+        'How physical is the work, and what would one serious injury cost in medical bills, lost wages and legal defense?',
+        'Do any of your contracts, leases, franchise agreements or licenses require a workers’ comp policy?',
+        'Will you bid public work, or work for GCs who will?',
+        'Will you keep up with the annual filing, posting and new-hire notices every year?',
+        'Do you have, or plan to have, five or more employees, which adds injury reporting?'
+      ] },
+      { h: 'How Coast & Marsh helps', p: [
+        'Coast & Marsh is an independent agency based in Florida, and Marc Kaelin is licensed in Texas as a nonresident agent. We quote workers’ comp, and if you are weighing non-subscription we lay out what you’d give up and what coverage is available for the exposure, so the choice is made on purpose. By phone and email.'
+      ], link: 'texasHub' }
+    ],
+    faqs: [
+      ['Is workers’ comp required in Texas?', 'For most private employers, no. Labor Code section 406.002 lets them choose. Public employers must carry it, public construction projects require it from contractors (section 406.096), and many contracts and franchise agreements require it.'],
+      ['What is a non-subscriber in Texas?', 'A private employer that has chosen not to carry workers’ compensation. It must notify the Division of Workers’ Compensation and its employees, and it loses key defenses if an injured employee sues (sections 406.004, 406.005 and 406.033).'],
+      ['When do Texas non-subscribers file the notice of no coverage?', 'TDI says within 30 days of hiring the first employee, within 10 days of ending a workers’ comp policy, within 10 days of a Division request, and every year between February 1 and April 30. File through TDI’s Employer E-File system.'],
+      ['Can a non-subscriber be sued by an injured employee?', 'Yes. The employee must prove the employer was negligent, but the employer can’t argue contributory negligence, assumption of risk or a co-worker’s negligence (section 406.033). Intoxication and an intentional act by the employee remain defenses.'],
+      ['Can I have employees sign a waiver instead?', 'Not before an injury: pre-injury waivers are void (section 406.033(e)). A post-injury waiver is valid only under strict conditions, including a 10-business-day wait after the injury report and a medical evaluation.'],
+      ['Does general liability cover my employees’ injuries?', 'Almost never. General liability typically excludes injury to your own employees. That gap is what workers’ comp, or coverage written for non-subscribers, fills.']
+    ],
+    related: ['texasHub', 'contractorTx', 'homeCareTxGuidelines', 'homeCarePackageTx', 'startupNoHistory', 'newBusiness'],
+    cta: { short: 'Call for a quote', label: 'Call or text 904-988-5026', href: 'tel:+19049885026', title: 'Deciding on workers’ comp in Texas?', text: 'Call or text 904-988-5026, or email what you do, your payroll and any contract requirement to marc.kaelin@coastandmarsh.com.' },
+    emailItems: [
+      'Business name, entity type and what you do, and the Texas cities or counties you work in',
+      'Number of employees, full-time and part-time, and estimated annual payroll by job type',
+      'Whether you carry workers’ comp now, or have filed as a non-subscriber',
+      'Any contract, lease, franchise or license that requires workers’ comp',
+      'Any employee injuries in the last three years',
+      'When coverage needs to start'
+    ],
+    emailSubject: 'Texas workers’ comp or non-subscriber options',
+    note: 'General information only, not legal advice, a quote or a coverage determination. References reflect Texas Labor Code Chapter 406 and the Texas Department of Insurance, Division of Workers’ Compensation, non-subscriber instructions as read in December 2026; confirm current filing rules with TDI-DWC and ask an attorney about employee waivers. Eligibility, pricing and terms are set by the insurer.'
+  },
   alabamaHub: {
     kind: 'service',
     segment: 'newBusiness',
