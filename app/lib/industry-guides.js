@@ -660,7 +660,7 @@ export const GUIDES = {
       ['Can you quote to my franchise agreement?', 'Yes. Send the insurance section of your franchise agreement or operations manual, and we check every limit, rating and endorsement against it before we send the quote. Coast & Marsh is an independent agency and is not affiliated with or endorsed by any franchisor.'],
       ['Do you work with home care agencies across Florida?', 'Yes. Coast & Marsh is an independent agency in Ponte Vedra Beach and works with home care and home health agencies statewide, by phone and email.']
     ],
-    related: ['homeCareFlGuidelines', 'homeCareTxGuidelines', 'homeCareAlGuidelines', 'homeCareAhca', 'homeCareWc', 'homeCareFranchise', 'homeCareAbuse', 'homeCareAuto'],
+    related: ['homeCareFlGuidelines', 'homeCareTxGuidelines', 'homeCareAlGuidelines', 'homeCareAhca', 'homeCareWc', 'homeCareFranchise', 'homeCareAbuse', 'homeCareAuto', 'homeCareCyber'],
     cta: HOMECARE_CTA,
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home care agency insurance quote',
@@ -1764,7 +1764,7 @@ export const GUIDES = {
       ['Can a companion agency provide personal care?', 'Florida’s definitions in section 400.462 say a companion or homemaker may not provide hands-on personal care. Talk to AHCA about licensure before adding it, and tell your insurer.'],
       ['When does a Florida home care business need workers’ comp?', 'Outside construction, generally once it has four or more employees, including part-time caregivers. Franchise agreements and contracts often require it sooner.']
     ],
-    related: ['homeCarePackageFl', 'homeCare', 'homeCareTxGuidelines', 'homeCareAlGuidelines', 'homeCareAhca', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise'],
+    related: ['homeCarePackageFl', 'homeCare', 'homeCareTxGuidelines', 'homeCareAlGuidelines', 'homeCareAhca', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise', 'homeCareCyber'],
     cta: { ...HOMECARE_CTA, title: 'Need a certificate for AHCA, a franchisor or a contract?', text: 'Tell us your license type, services and deadline, and we’ll put your coverage in front of our carriers. Or call or text 904-988-5026.' },
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'Home care insurance quote (Florida)',
@@ -1944,7 +1944,7 @@ export const GUIDES = {
       ['When does a Florida home care startup need workers’ comp?', 'Generally at four or more employees outside construction, counting part-time caregivers (section 440.02). Owners who are corporate officers can elect an exemption for themselves. Contracts often require coverage sooner.'],
       ['Can I buy the package before I have clients or a license?', 'Yes. New home care businesses with no loss history can be written, and a home health agency has to, since proof of coverage goes in with the license application.']
     ],
-    related: ['homeCareFlGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise', 'startupNoHistory', 'homeCare'],
+    related: ['homeCareFlGuidelines', 'homeCareWc', 'homeCareAbuse', 'homeCareAuto', 'homeCareFranchise', 'homeCareCyber', 'startupNoHistory', 'homeCare'],
     cta: { ...HOMECARE_CTA, title: 'Starting a home aide business in Florida?', text: 'Tell us your license type, services, caregiver count and start date, and we’ll put the liability, bond and workers’ comp in front of our carriers as one package. Or call or text 904-988-5026.' },
     emailItems: EMAIL_QUOTE_HOME_CARE,
     emailSubject: 'New home care business insurance package (Florida)',
@@ -2056,6 +2056,83 @@ export const GUIDES = {
     related: ['homeCarePaGuide', 'homeCareAbuse', 'homeCareWc', 'homeCare'],
     cta: { short: 'Home care insurance', label: 'See home care agency insurance', href: '/home-care-agency-insurance', title: 'Also run an agency in Florida, Texas or Alabama?', text: 'Coast & Marsh places home care coverage in Florida, Texas and Alabama. Call or text 904-988-5026 with questions.' },
     note: 'General information only, not legal, tax or employment advice, a quote or a coverage determination. References reflect 28 Pa. Code Chapter 611, the Department of Health’s Direct Care Worker Status Form and Department of Labor and Industry workers’ comp guidance as read in December 2026.'
+  },
+  homeCareCyber: {
+    kind: 'article',
+    segment: 'homeCare',
+    group: 'homecare',
+    date: '2026-12-29',
+    parent: 'homeCare',
+    path: '/guides/home-care-agency-data-breach-cyber-insurance-florida',
+    eyebrow: 'HOME CARE AGENCY INSURANCE',
+    title: 'Data Breaches and Cyber Insurance for Florida Home Care Agencies: Section 501.171 and HIPAA',
+    metaTitle: 'Cyber Insurance for Florida Home Care Agencies: 501.171 and HIPAA',
+    description: 'What Florida’s data breach law (section 501.171, Florida Statutes) and the federal HIPAA breach notification rule require of a home care or home health agency after a breach, which deadlines apply, and what a cyber policy is built to pay for.',
+    lead: 'A home care agency holds exactly the records thieves want: client names with diagnoses, care plans, Medicare and insurance numbers, caregiver Social Security numbers and bank details for payroll. Most of it sits in a scheduling app, a shared inbox and a few phones. When something goes wrong, the law sets a clock, and the costs start the same day. Here is what Florida and federal rules require, and where cyber insurance fits.',
+    sections: [
+      { h: 'Florida’s law applies to almost every agency', p: [
+        'Section 501.171, Florida Statutes, applies to any commercial entity that acquires, maintains, stores or uses personal information. That includes companion and homemaker providers, nurse registries and home health agencies alike, whatever their size.',
+        'Personal information means a person’s name together with something sensitive. For a home care agency, the items that matter most are:'
+      ], list: [
+        'Social Security, driver license or passport numbers (clients and caregivers)',
+        'Medical history, condition, treatment or diagnosis',
+        'Health insurance policy or subscriber numbers',
+        'Bank account or card numbers with the code needed to use them',
+        'A username or email with the password for an online account'
+      ] },
+      { h: 'The Florida deadlines', grid: [
+        ['Notice to affected people', 'As fast as practicable and no later than 30 days after you determine, or have reason to believe, a breach happened (section 501.171(4)). Law enforcement can ask in writing for a delay.'],
+        ['Notice to the Attorney General', 'Required when 500 or more Florida residents are affected, within 30 days (section 501.171(3)).'],
+        ['Notice to credit bureaus', 'Required when you notify more than 1,000 people at one time (section 501.171(5)).'],
+        ['Your vendors', 'A third-party agent, such as a scheduling, billing or IT vendor, must tell you within 10 days of finding a breach (section 501.171(6)). Their failure to notify people on your behalf still counts against you.'],
+        ['Penalties', 'Failing to give the required notices can bring civil penalties enforced by the Attorney General, up to $500,000 per breach (section 501.171(9)). The statute does not create a private right to sue.']
+      ] },
+      { h: 'When HIPAA applies too', p: [
+        'Under HIPAA, a health care provider of any size is a covered entity if it sends health information electronically for standard transactions such as claims or eligibility checks. A home health agency that bills Medicare or Medicaid is usually in. A private-pay companion agency that never bills a health plan electronically may not be. If you aren’t sure, confirm with an attorney or the HHS Office for Civil Rights.',
+        'For covered entities, the federal breach notification rule requires notice to affected people without unreasonable delay and no later than 60 days after discovery, notice to HHS (within 60 days if 500 or more people are affected, otherwise in an annual report), and notice to prominent media when more than 500 residents of a state are affected. Florida’s 30-day clock is shorter, so plan to the Florida date. Florida treats notice given under your federal regulator’s rules as meeting its individual notice requirement (section 501.171(4)(g)); confirm the timing with an attorney when a breach happens.'
+      ] },
+      { h: 'What a breach costs a small agency', p: [
+        'The fines get the headlines, but the first bills are usually ordinary ones. A cyber policy is built around them:'
+      ], grid: [
+        ['Breach response', 'A breach attorney, forensic investigators to find what was taken, mailed notices, a call center and credit monitoring for affected clients and caregivers.'],
+        ['Ransomware and restoration', 'Getting scheduling and records systems back, rebuilding data, and in some policies extortion payments, subject to the insurer’s terms.'],
+        ['Business interruption', 'Lost income while you can’t schedule visits or bill.'],
+        ['Funds transfer fraud', 'A spoofed email that redirects payroll or a client payment. Often a separate insuring agreement or sublimit, so ask for it by name.'],
+        ['Liability and regulatory', 'Claims from clients or families, and regulatory defense and fines or penalties where the law allows them to be insured.']
+      ] },
+      { h: 'Don’t assume your other policies cover it', p: [
+        'General liability policies commonly exclude data breaches and electronic data. Professional liability covers claims about the care you give, not a hacked inbox. Some package policies add a small data compromise endorsement, which can help with notices but often has low limits and no liability or ransomware coverage. Read the endorsement, or ask us to, before you count on it.'
+      ], link: 'homeCareAbuse' },
+      { h: 'What underwriters ask a home care agency', list: [
+        'Multi-factor authentication on email, remote access and your scheduling and billing systems',
+        'Regular backups kept separate from your network',
+        'Encryption on laptops and phones caregivers use',
+        'How you confirm a change to bank or payroll instructions (call-back to a known number)',
+        'How many client and caregiver records you hold, and revenue',
+        'Any past breach or incident, or “new agency, none”'
+      ] },
+      { h: 'Contracts and franchisors often ask first', p: [
+        'Many franchise agreements, Medicaid managed care plans and referral partners now list cyber coverage with a minimum limit. If you are starting out with no loss history, a cyber policy is usually quoted on a short application, and it can be added to the rest of your home care package so the certificate shows every line the contract asks for.'
+      ], link: 'homeCareFranchise' },
+      { h: 'Need proof of cyber coverage by a date?', steps: [
+        ['Day 1', 'Send us the contract or franchise requirement, your record count, revenue and the security items above. New with no history is fine.'],
+        ['Next', 'We put your coverage in front of our carriers with the rest of your package and come back with options and what each needs to bind.'],
+        ['Before your deadline', 'Bind, get the certificate, and send it to whoever asked.']
+      ] }
+    ],
+    faqs: [
+      ['Does Florida’s data breach law apply to a small home care agency?', 'Yes. Section 501.171, Florida Statutes, applies to any commercial entity that acquires, maintains, stores or uses personal information, including client medical and insurance information and caregiver Social Security numbers.'],
+      ['How long do I have to notify clients after a breach in Florida?', 'No later than 30 days after you determine or have reason to believe a breach occurred, unless law enforcement asks in writing for a delay. If 500 or more Florida residents are affected, you must also notify the Attorney General within 30 days.'],
+      ['Is a non-medical home care agency covered by HIPAA?', 'It depends on billing. A provider is a HIPAA covered entity if it sends health information electronically for standard transactions such as claims. Many private-pay companion agencies are not; most home health agencies that bill Medicare or Medicaid are. Florida’s law applies either way. Confirm your status with an attorney or HHS.'],
+      ['Does general liability cover a data breach?', 'Usually not. General liability policies commonly exclude data breaches and electronic data. A cyber policy, or at least a data compromise endorsement, is needed.'],
+      ['Can a new home care agency get cyber insurance?', 'Generally yes. Cyber is often quoted on a short application. Underwriters focus on multi-factor authentication, backups, record count and revenue more than on years in business.'],
+      ['What if my scheduling software vendor has the breach?', 'Florida requires a third-party agent to tell you within 10 days, but the duty to notify clients stays with you. Check your vendor contract and make sure your cyber policy covers breaches of data held by vendors.']
+    ],
+    related: ['homeCare', 'homeCareFlGuidelines', 'homeCarePackageFl', 'homeCareFranchise', 'homeCareAbuse'],
+    cta: { ...HOMECARE_CTA, title: 'Does a contract or franchisor want cyber coverage?', text: 'Tell us the requirement, your record count and revenue, and we’ll put cyber in front of our carriers with the rest of your package. Or call or text 904-988-5026.' },
+    emailItems: EMAIL_QUOTE_HOME_CARE,
+    emailSubject: 'Cyber insurance for my home care agency',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Florida references reflect section 501.171, Florida Statutes (2026), and federal references reflect the HHS summary of the HIPAA Breach Notification Rule (45 CFR 164.400-414), both as read in December 2026. After a breach, talk to an attorney about your specific notice duties. Eligibility, pricing and terms are set by the insurer.'
   },
   homeCareTxGuidelines: {
     kind: 'article',
