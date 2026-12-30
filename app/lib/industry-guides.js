@@ -1453,7 +1453,7 @@ export const GUIDES = {
       ['Can I exempt my employees or helpers?', 'No. Only qualifying officers and LLC members can be exempt. A construction business with one or more employees generally must carry workers’ compensation.'],
       ['What if I get declined for workers’ comp?', 'Declines are common for contractors with no prior coverage. Coast & Marsh works with markets that write new construction accounts and with employee leasing companies, and can put your coverage in front of several of them at once.']
     ],
-    related: ['contractorHub', 'contractorLossRuns', 'newContractors', 'contractorFirstJob'],
+    related: ['contractorHub', 'contractorLossRuns', 'newContractors', 'contractorFirstJob', 'contractorOutOfState'],
     cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Need a certificate before the job starts?', text: 'Send your trade, exemption certificate and the GC’s requirement, or call or text 904-988-5026.' },
     emailSubject: 'Contractor workers’ comp quote (exempt owner)',
     note: 'General information only, not legal advice, a quote or a coverage determination. Workers’ compensation rules reflect sections 440.02, 440.05 and 440.10, Florida Statutes, and Division of Workers’ Compensation guidance as of November 2026; confirm current rules with the Division. Eligibility, pricing and terms are set by the insurer.'
@@ -2565,7 +2565,7 @@ export const GUIDES = {
       ['What if I sub out all of the work?', 'You still need general liability, and you are responsible for workers’ comp for your subs’ employees if a sub doesn’t have its own coverage. Collect a certificate from every sub before they start.'],
       ['How fast can a new contractor get a certificate?', 'It depends on the trade and the information you send. Send your license type, the work you do, estimates and the contract’s insurance page at the same time and we can usually move quickly.']
     ],
-    related: ['contractorHub', 'newContractors', 'contractorExemptWc', 'startupNoHistory', 'contractorPayrollClass', 'contractorTx', 'contractorAl'],
+    related: ['contractorHub', 'newContractors', 'contractorExemptWc', 'startupNoHistory', 'contractorPayrollClass', 'contractorOutOfState', 'contractorTx', 'contractorAl'],
     cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Starting your first job soon?', text: 'Email your license type, the work you do, your start date and the contract’s insurance page, or call or text 904-988-5026.' },
     emailItems: [
       'Business name and entity type (LLC, corporation or sole proprietor), and the counties you work in',
@@ -3044,6 +3044,89 @@ export const GUIDES = {
     ],
     emailSubject: 'Texas A/C contractor insurance quote',
     note: 'General information only, not legal advice, a quote or a coverage determination. Requirements reflect Texas Occupations Code Chapter 1302 and TDLR’s air conditioning and refrigeration contractor application page as read in December 2026; insurance rules are in 16 TAC Chapter 75, so confirm current requirements with TDLR. Eligibility, pricing and terms are set by the insurer.'
+  },
+  contractorOutOfState: {
+    kind: 'article',
+    segment: 'contractors',
+    group: 'contractor',
+    date: '2026-12-30',
+    parent: 'contractorHub',
+    path: '/guides/out-of-state-contractor-working-in-florida-insurance',
+    eyebrow: 'CONTRACTOR INSURANCE',
+    title: 'Out-of-State Contractor Starting Work in Florida: Workers’ Comp, License and Insurance',
+    metaTitle: 'Out-of-State Contractor Working in Florida: Insurance Rules',
+    description: 'What an out-of-state contractor needs before working in Florida: a Florida workers’ comp policy or Florida listed in Item 3.A, the short reciprocity window, stop-work order risk, a Florida contractor license with proof of liability insurance, and registering your company with the state.',
+    lead: 'A contractor licensed and insured in another state often assumes the same paperwork works in Florida. For workers’ comp it usually doesn’t, and Florida enforces it on the job site with stop-work orders. Here is what to line up before your crew starts a Florida project.',
+    sections: [
+      { h: 'The short version', steps: [
+        ['Workers’ comp', 'Get a Florida policy, or have Florida added to Item 3.A of your home-state policy with Florida class codes and payroll. Florida listed only in Item 3.C is not proof of coverage.'],
+        ['Contractor license', 'Most construction trades need a Florida license. Your home-state license does not carry over, though certification by endorsement may be available.'],
+        ['Your company', 'A business formed in another state generally needs authority to transact business in Florida before it starts work here.'],
+        ['Liability and contracts', 'Confirm your general liability, auto and umbrella cover Florida work, then buy to the limits in the Florida contract.']
+      ] },
+      { h: 'Workers’ comp: Florida wants Florida coverage', p: [
+        'Section 440.10(1)(g), Florida Statutes, requires any employer with employees engaged in work in Florida to carry a Florida policy or endorsement that uses Florida class codes, rates, rules and manuals. Florida’s rule on this (69L-6.019, Florida Administrative Code) spells out what counts:'
+      ], list: [
+        'A policy from an insurer authorized in Florida, with “Florida” in Item 3.A of the information page and Florida class codes, rates and estimated Florida payroll in Item 4',
+        'Or an endorsement to your home-state policy that does the same thing',
+        'A policy that lists Florida only in Item 3.C (“other states”) is not valid proof of coverage for Florida work',
+        'For out-of-state construction employers, employees count as engaged in work in Florida when they do construction work here, when a superintendent or permanent staff member is assigned to a Florida project, or when you hire Florida workers for Florida contracts'
+      ] },
+      { h: 'The reciprocity window is short', p: [
+        'Section 440.094, Florida Statutes, lets an employee who is temporarily in Florida stay under the home state’s workers’ comp, but only when the home-state policy covers the Florida work and the home state has a reciprocal arrangement with Florida. “Temporarily” means no more than 10 consecutive days, or 25 total days, in a calendar year.',
+        'The Division of Workers’ Compensation keeps the list of states that qualify, and it notes at least one listed state’s reciprocity does not apply to construction. If your project will run longer than that, or your state isn’t on the list, plan on Florida coverage from day one. Confirm your state with the Division before you rely on reciprocity.'
+      ] },
+      { h: 'What happens if the coverage is wrong', p: [
+        'The Division says an out-of-state contractor that doesn’t meet these requirements gets a stop-work order and a penalty of two times the workers’ comp premium it would have paid, looking back up to two years. A stop-work order shuts the job down until it is resolved, which is usually worse for the schedule than the penalty is for the budget.'
+      ], list: [
+        'Ask your home-state agent today whether Florida is in Item 3.A, not just Item 3.C',
+        'Get a certificate that shows Florida coverage before mobilizing a crew',
+        'Florida also requires proof of workers’ comp, or a construction exemption certificate, before a building permit is issued (section 440.103)'
+      ] },
+      { h: 'Owner exemptions and your company registration', p: [
+        'In construction, Florida requires workers’ comp once a business has one employee. Owners can apply for a construction exemption, but the officer must be listed on the records of the Florida Division of Corporations, and the application lists any Florida contractor licenses held (section 440.05). The certificate is $50 and valid for two years. An exemption covers only the exempt owners, never employees.',
+        'Section 605.0902, Florida Statutes, says a foreign LLC may not transact business in Florida until it obtains a certificate of authority. Registering your company in Florida usually comes first, because the license, the exemption and the policy all need to show the same business name.'
+      ], link: 'contractorExemptWc' },
+      { h: 'Your Florida contractor license needs proof of liability insurance', p: [
+        'The Division says most construction trades in Florida require a contractor license. Under section 489.115, the Construction Industry Licensing Board can certify by endorsement an applicant who holds another state’s license with substantially equivalent criteria, holds a license from a state with a reciprocal agreement with the board, or has held another state’s license for at least 10 years and applies for the same or a similar license. Confirm which path fits you with the DBPR.',
+        'Either way, the license application requires an affidavit of public liability and property damage insurance in the amounts set by board rule, and the certificate must show the business name on the application.'
+      ], link: 'contractorLicenseReq' },
+      { h: 'General liability, auto and the Florida contract', grid: [
+        ['General liability', 'Many contractor policies cover work anywhere in the United States, but some limit the states or project types they will cover, or exclude certain Florida work. Read the declarations and any designated-location or state exclusions before you bid.'],
+        ['Contract requirements', 'Florida GCs and owners set their own limits, usually $1,000,000 per occurrence and $2,000,000 aggregate, with additional insured, primary and non-contributory and waiver of subrogation wording. Send us the insurance page early.'],
+        ['Trucks and equipment', 'Tell your auto carrier when vehicles will be garaged in Florida for a project. Tools and equipment (inland marine) coverage should follow your equipment to the job site.'],
+        ['Subcontractors', 'If you hire Florida subs, collect a certificate of workers’ comp, or the owner’s exemption, before they start. Florida can hold you responsible for uninsured subs’ employees (section 440.10).']
+      ] },
+      { h: 'Coverage needed by a start date, and no Florida loss history', p: [
+        'Most out-of-state contractors find out about the Florida rules when the GC asks for a certificate a week before mobilization. A Florida policy or a Florida endorsement can take time to arrange, so start when you sign the contract, not when you ship equipment.',
+        'Having no Florida history is not a problem by itself. Underwriters look at your loss runs from your home state, years in business, the work you will do here and your estimated Florida payroll. Send those together and the quote moves faster.'
+      ], link: 'contractorLossRuns' },
+      { h: 'How Coast & Marsh helps', p: [
+        'We are an independent Florida agency licensed to place contractor coverage here. We read your current policies and the Florida contract, sort out whether you need a Florida policy or an endorsement, line up general liability, auto and tools for the Florida work, and put your coverage in front of our carriers so certificates are ready by your start date. One contact for the Florida side of your business.'
+      ], link: 'newContractors' }
+    ],
+    faqs: [
+      ['Does my home-state workers’ comp policy cover my crew in Florida?', 'Only if Florida is listed in Item 3.A of the policy with Florida class codes and payroll, or your employees qualify under reciprocity for a short stay (no more than 10 consecutive days or 25 total days a year, from a qualifying state). Florida listed only in Item 3.C is not valid proof of coverage.'],
+      ['What is the difference between Item 3.A and Item 3.C?', 'Item 3.A lists the states where the policy applies as if it were that state’s policy. Item 3.C lists other states where coverage may extend later. Florida’s rule says a policy that lists Florida only in 3.C does not meet the requirement.'],
+      ['What happens if Florida finds my crew without Florida coverage?', 'The Division of Workers’ Compensation says it issues a stop-work order and assesses a penalty of two times the premium you would have paid, for up to two years back.'],
+      ['Can I use my license from another state in Florida?', 'Not directly. Most construction trades need a Florida license. Section 489.115 allows certification by endorsement in some cases, such as a substantially equivalent license or 10 years licensed in another state. Confirm with the DBPR.'],
+      ['Do I need to register my out-of-state company in Florida?', 'A foreign LLC may not transact business in Florida until it obtains a certificate of authority (section 605.0902). Officers also need to be on Division of Corporations records to apply for a construction exemption.'],
+      ['Will my general liability policy cover a Florida job?', 'Often, but not always. Some policies limit the states or kinds of projects they cover. Send us the declarations and the Florida contract’s insurance page and we will tell you what we see.']
+    ],
+    related: ['contractorHub', 'contractorFirstJob', 'contractorExemptWc', 'contractorLicenseReq', 'contractorLossRuns', 'contractorPayrollClass'],
+    cta: { short: 'Request a quote', label: 'Start a contractor quote', href: '/contractor-insurance#review', title: 'Starting a Florida project soon?', text: 'Email your current policies, the Florida contract’s insurance page and your start date, or call or text 904-988-5026.' },
+    emailItems: [
+      'Business name, home state, entity type, and whether the company is registered in Florida yet',
+      'Florida license held or applied for, or your home-state license and trade',
+      'The Florida project: city or county, type of work, start date and expected length',
+      'Estimated Florida payroll by type of work, and how many workers will be in Florida',
+      'Your current workers’ comp information page (Items 3.A and 3.C) and general liability declarations',
+      'Vehicles and equipment coming to Florida, and any Florida subcontractors',
+      'The insurance page of the Florida contract',
+      'Loss runs for the last three to five years, or “new business, no history”'
+    ],
+    emailSubject: 'Out-of-state contractor working in Florida: insurance quote',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Workers’ comp points reflect sections 440.05, 440.094, 440.10 and 440.103, Florida Statutes (2026), rule 69L-6.019, Florida Administrative Code, and the Division of Workers’ Compensation out-of-state contractor page as read in December 2026; licensing points reflect section 489.115 and company registration section 605.0902. Confirm your situation with the Division of Workers’ Compensation and the DBPR. Eligibility, pricing and terms are set by the insurer.'
   },
   startupNoHistory: {
     kind: 'article',
