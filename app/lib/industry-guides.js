@@ -244,7 +244,7 @@ export const GUIDES = {
       ['Does my general liability cover customer cars?', 'Usually not. General liability normally excludes property in your care, custody or control, which includes cars left for repair. That gap is what garagekeepers fills.'],
       ['How do I get a quote?', 'Text QUOTE to 904-988-5026 and answer six quick questions, or email your current policy’s declarations page to marc.kaelin@coastandmarsh.com.']
     ],
-    related: ['autoNewShop', 'autoSecondLocation', 'autoLease', 'garagekeepers', 'autoWc'],
+    related: ['autoNewShop', 'autoSecondLocation', 'autoTowingPaintWelding', 'autoLease', 'garagekeepers', 'autoWc'],
     cta: AUTO_CTA,
     note: AUTO_NOTE
   },
@@ -274,7 +274,7 @@ export const GUIDES = {
       ['Does garagekeepers cover my tools or my own vehicles?', 'No. Tools and equipment need property or inland marine coverage, and shop-owned vehicles need commercial auto.'],
       ['Which garagekeepers option should I buy?', 'Shops that hold cars overnight in a hurricane area are usually better served by direct coverage than legal liability, because storm and theft losses often aren’t anyone’s fault.']
     ],
-    related: ['autoRepair', 'autoWc'],
+    related: ['autoRepair', 'autoWc', 'autoTowingPaintWelding'],
     cta: AUTO_CTA,
     note: AUTO_NOTE
   },
@@ -1619,7 +1619,7 @@ export const GUIDES = {
       ['Does a second location change my workers’ comp requirement?', 'It can. Florida counts employees employed by the same employer, so employees at both shops count together toward the four-employee threshold for non-construction businesses.'],
       ['Should both shops be on one policy?', 'Often that is simplest, with each location listed. If the shops are owned by different entities, they may need separate named insureds or separate policies. We can lay out both ways.']
     ],
-    related: ['autoRepair', 'autoNewShop', 'autoLease', 'garagekeepers'],
+    related: ['autoRepair', 'autoNewShop', 'autoLease', 'garagekeepers', 'autoTowingPaintWelding'],
     cta: { ...AUTO_CTA, title: 'Adding a second shop?', text: 'Email your current declarations pages, the new address, your opening date and the new lease’s insurance section to marc.kaelin@coastandmarsh.com, or call or text 904-988-5026.' },
     emailItems: [
       'Business name and entity type for each location (same company or a separate LLC)',
@@ -1633,6 +1633,70 @@ export const GUIDES = {
     ],
     emailSubject: 'Insurance for a second auto repair shop location',
     note: 'General information only, not legal advice, a quote or a coverage determination. Registration and workers’ comp rules summarized here reflect sections 559.904 and 440.02, Florida Statutes, as of December 2026; confirm current requirements with FDACS and the Division of Workers’ Compensation. Policy wording differs by insurer. Eligibility, pricing and terms are set by the insurer.'
+  },
+  autoTowingPaintWelding: {
+    kind: 'article',
+    segment: 'autoRepair',
+    date: '2026-12-31',
+    parent: 'autoRepair',
+    path: '/guides/auto-repair-shop-towing-paint-booth-welding-insurance-florida',
+    eyebrow: 'AUTO REPAIR SHOP INSURANCE',
+    title: 'Towing, Paint Booths and Welding: Insurance for Florida Auto Repair Shops That Do More',
+    metaTitle: 'Towing, Paint Booth and Welding Insurance for Florida Shops',
+    description: 'How adding a tow truck, a spray booth or welding work changes a Florida auto repair shop’s insurance: on-hook coverage and the limits in section 323.002 and FHP rotation rule 15B-9.006, commercial auto by truck weight under section 627.7415, EPA paint booth rules, hot work precautions, and what to tell your agent.',
+    lead: 'A shop that only turns wrenches is one risk. Add a tow truck, a paint booth or a welder and it becomes three or four different risks, each with its own coverage, its own rules and its own questions from underwriters. The trouble usually starts when the new work begins before anyone tells the insurer.',
+    sections: [
+      { h: 'Why these three change your policy', p: [
+        'Most garage and general liability policies are rated on the work you described when you applied. Towing puts customer cars on your truck and on public roads. Body and paint work brings flammable coatings and solvents into the building. Welding and cutting is hot work, one of the most common causes of shop fires. If any of these is new, tell your agent before you start so the policy describes what you actually do.'
+      ] },
+      { h: 'Towing: three coverages, not one', grid: [
+        ['Commercial auto for the truck', 'A tow truck needs commercial auto liability. A personal auto policy is not built for a truck used in the business. Section 627.7415, Florida Statutes, sets minimum liability for commercial motor vehicles of 26,000 pounds or more by gross vehicle weight, and trucks under federal motor carrier rules must meet the federal minimums instead.'],
+        ['On-hook coverage', 'Covers damage to the customer’s car while it is hooked up, on the bed or being towed. Garagekeepers alone may not cover a car in transit, so ask how your policy treats a vehicle on the truck.'],
+        ['Garagekeepers at the yard', 'Once the towed car is dropped at your lot, it is in your care. Size garagekeepers to the most cars you hold at once, including cars waiting on storage liens or insurance adjusters.']
+      ] },
+      { h: 'Rotation lists and local tow rules', p: [
+        'If you want police tows, the rules come from whoever runs the list. The Florida Highway Patrol’s wrecker rule (15B-9.006, Florida Administrative Code) asks rotation operators for workers’ comp and employer’s liability as required by law, garage liability of at least $300,000 combined single limit, garagekeepers legal liability of at least $50,000 per loss including damage to a vehicle in tow, and auto liability by truck weight. Certificates go to the troop commander before approval and again 30 days before each policy expires.',
+        'Counties and cities that run their own wrecker systems set their own requirements in local ordinances, and they often ask to be named on the policy and to receive notice of cancellation. Under section 323.002, Florida Statutes, an operator who is not part of a local system and is flagged down by an owner must disclose in writing whether it carries at least $300,000 of liability insurance and at least $50,000 of on-hook cargo insurance. Confirm the current requirements with FHP or the local agency before you apply.'
+      ], link: 'garagekeepers' },
+      { h: 'Paint booths: what inspectors and insurers look at', p: [
+        'Under the EPA’s rule for auto body refinishing (40 CFR part 63, subpart HHHHHH, often called 6H), shops that spray coatings on vehicles generally must paint in a booth or enclosure with filters rated to capture at least 98 percent of overspray, use high-volume low-pressure or equivalent spray guns, clean guns without creating a solvent mist, train and certify painters within 180 days of hire, and file an initial notification. Records of training and filter efficiency must be kept on hand.',
+        'Insurers ask similar questions for their own reasons: whether the booth is a listed, manufactured unit, whether it has its own fire suppression, how paints and solvents are stored, and how often filters are changed. Your local fire marshal inspects the booth under the fire code. Confirm current air rules with the EPA or the Florida Department of Environmental Protection.'
+      ] },
+      { h: 'Pollution and the paint shop', p: [
+        'Most garage and general liability policies exclude pollution. A spill of solvent or waste paint, or a claim from a neighbor about fumes, may not be covered without a pollution endorsement or a separate pollution policy. If you paint, strip paint or store used solvent and oil, ask what your policy says about pollution before a landlord or lender asks you.'
+      ] },
+      { h: 'Welding and cutting is hot work', p: [
+        'OSHA’s welding rule (29 CFR 1910.252) sets the basics: move combustibles at least 35 feet away where practical or guard them, keep a trained fire watch with an extinguisher where a more than minor fire could start and for at least 30 minutes after the work ends, and have the person in charge inspect the area and preferably issue a written permit before work starts. Hot work in a paint area or near fuel is where shops get hurt.',
+        'Some liability and property policies add hot work conditions or exclusions, and many charge differently for frame, exhaust or fabrication work. Tell us if you weld on vehicles, fabricate parts, or do any welding away from the shop, such as on a customer’s trailer or equipment at their site.'
+      ] },
+      { h: 'Starting a new service by a date', p: [
+        'Adding towing or paint often comes with a deadline: a rotation list application, a dealer or fleet contract, or a landlord who wants an updated certificate. Start at least 30 days ahead. A tow truck with no loss history and a new driver is still insurable, but carriers want motor vehicle records, the truck’s weight and value, and where it is garaged. If your current insurer won’t take on towing or paint, we can put the whole account in front of our carriers.'
+      ] },
+      { h: 'How Coast & Marsh helps', p: [
+        'Coast & Marsh is an independent Florida agency and one contact for the shop, the tow truck and the paint booth. We read the rotation list or contract requirements, line up the certificates, and make sure each new service is on the policy before it starts.'
+      ], link: 'autoRepair' }
+    ],
+    faqs: [
+      ['Does garagekeepers cover a car on my tow truck?', 'Not always. Garagekeepers covers customer cars in your care, but many policies treat a car being towed separately. On-hook coverage is built for cars on the hook or bed. Ask how your policy handles each.'],
+      ['What insurance do I need to be on the FHP tow rotation list?', 'FHP rule 15B-9.006 lists workers’ comp and employer’s liability as required by law, garage liability of at least $300,000 combined single limit, garagekeepers of at least $50,000 per loss including vehicles in tow, and auto liability by truck weight. Confirm the current rule with FHP before you apply.'],
+      ['Do local towing rules require insurance?', 'Often, yes. Counties and cities that run wrecker systems set their own insurance requirements by ordinance. Get the list from the agency and send it to us before you apply.'],
+      ['Does the EPA paint booth rule apply to my shop?', 'If you spray coatings on motor vehicles, it likely does. The rule (40 CFR part 63, subpart HHHHHH) covers booths and filters, spray guns, painter training and notification. Confirm with the EPA or the Florida Department of Environmental Protection.'],
+      ['Will welding change my premium?', 'It can. Insurers price frame, exhaust and fabrication work differently from general repair, and some add hot work conditions. Tell us what you weld and where.']
+    ],
+    related: ['autoRepair', 'garagekeepers', 'autoNewShop', 'autoSecondLocation'],
+    cta: { ...AUTO_CTA, title: 'Adding towing, paint or welding?', text: 'Email your current declarations pages, what you are adding and your start date to marc.kaelin@coastandmarsh.com, or call or text 904-988-5026.' },
+    emailItems: [
+      'Business name, entity type and shop address',
+      'Services now and what you are adding: towing, body and paint, welding or fabrication',
+      'Start date for the new service, and any rotation list, contract or landlord requirement',
+      'For towing: each truck’s year, make, gross vehicle weight and value, drivers’ names and dates of birth for motor vehicle records, and where trucks are garaged',
+      'For paint: booth make and type, fire suppression, and how paints and solvents are stored',
+      'Most customer cars held at once, inside and outside',
+      'Estimated revenue, employees and payroll',
+      'Any claims in the last three years, or “new service, no history”'
+    ],
+    emailSubject: 'Insurance for towing, paint booth or welding work',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Rules summarized here reflect sections 323.002 and 627.7415, Florida Statutes, FHP rule 15B-9.006, 40 CFR part 63 subpart HHHHHH and 29 CFR 1910.252 as of December 2026; confirm current requirements with FHP, your local wrecker authority, the EPA, the Florida Department of Environmental Protection and OSHA. Policy wording differs by insurer. Eligibility, pricing and terms are set by the insurer.'
   },
   homeCareWc: {
     kind: 'article',
