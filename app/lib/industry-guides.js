@@ -1128,7 +1128,7 @@ export const GUIDES = {
       ['What areas do you serve?', 'Ponte Vedra Beach, Nocatee, St. Johns, St. Augustine, the Jacksonville Beaches and the rest of St. Johns and Duval counties, plus businesses anywhere in Florida.'],
       ['What should I send to get a quote?', 'Your current declarations page if you have one, what your business does, your annual sales, number of employees, vehicles, and the insurance section of your lease or any contract that sets requirements.']
     ],
-    related: ['newBusiness', 'startupNoHistory', 'cleaningBusiness', 'coiCertificateHolder', 'productLaunch', 'contractorHub', 'autoRepair', 'pestControl', 'hempStore'],
+    related: ['newBusiness', 'startupNoHistory', 'cleaningBusiness', 'coiCertificateHolder', 'ownerOnlyWc', 'productLaunch', 'contractorHub', 'autoRepair', 'pestControl', 'hempStore'],
     cta: LOCAL_CTA,
     note: LOCAL_NOTE
   },
@@ -1166,7 +1166,7 @@ export const GUIDES = {
       ['When should I buy insurance for a new business?', 'Before you sign a lease, start a job, hire or open to customers. Landlords and customers usually want a certificate of insurance before you start.'],
       ['Do you help new businesses in St. Johns County?', 'Yes. Coast & Marsh is based in Ponte Vedra Beach and works with new businesses in St. Johns County and across Florida.']
     ],
-    related: ['localBusiness', 'startupNoHistory', 'cleaningBusiness', 'coiCertificateHolder', 'productLaunch', 'newContractors', 'contractorHub'],
+    related: ['localBusiness', 'startupNoHistory', 'cleaningBusiness', 'coiCertificateHolder', 'ownerOnlyWc', 'productLaunch', 'newContractors', 'contractorHub'],
     cta: { ...LOCAL_CTA, title: 'Starting a business?', text: 'Call or text 904-988-5026 with what you do, your lease and your start date.' },
     note: LOCAL_NOTE
   },
@@ -3244,7 +3244,7 @@ export const GUIDES = {
       ['Can I get a certificate if my business is brand new?', 'Yes. A new business with no loss history can be quoted on the owners’ experience, the work you will do and your first-year estimates. The certificate is issued once the policy is bound.'],
       ['Is a workers’ comp exemption the same as a workers’ comp certificate?', 'No. A Florida exemption covers only the officer or member named on it. If a contract asks for a workers’ comp policy, an exemption won’t satisfy it.']
     ],
-    related: ['newBusiness', 'startupNoHistory', 'cleaningBusiness', 'autoLease', 'contractorExemptWc'],
+    related: ['newBusiness', 'startupNoHistory', 'cleaningBusiness', 'ownerOnlyWc', 'autoLease', 'contractorExemptWc'],
     cta: { ...LOCAL_CTA, title: 'Need a certificate by a date?', text: 'Email the insurance page of your contract or lease, the names to list and the due date, or call or text 904-988-5026.' },
     emailItems: [
       'Business name and entity type (LLC, corporation or sole proprietor), and your business address',
@@ -3257,6 +3257,77 @@ export const GUIDES = {
     ],
     emailSubject: 'Certificate of insurance request',
     note: 'General information only, not legal advice, a quote or a coverage determination. Endorsement wording, availability and any fees differ by insurer and policy. Contract insurance requirements are set by your contract, not this page. Workers’ comp points reflect section 440.10, Florida Statutes, and Division of Workers’ Compensation guidance as of December 2026.'
+  },
+  ownerOnlyWc: {
+    kind: 'article',
+    segment: 'newBusiness',
+    group: 'local',
+    date: '2027-01-01',
+    parent: 'localBusiness',
+    path: '/guides/owner-only-business-workers-comp-florida',
+    eyebrow: 'WORKERS’ COMP FOR OWNERS',
+    title: 'Owner-Only Business in Florida: Do You Need Workers’ Comp?',
+    metaTitle: 'Owner-Only Business in Florida: Do You Need Workers’ Comp?',
+    description: 'When a Florida business with no employees has to carry workers’ compensation: the four-employee rule for non-construction work, how sole proprietors, corporate officers and LLC members are treated, the officer exemption, 1099 helpers, and what to do when a client asks for a workers’ comp certificate anyway.',
+    lead: 'You are the only person in the business. Do you need workers’ comp? In Florida the answer depends on three things: whether you are in construction, how your business is set up (sole proprietor, corporation or LLC), and who else helps you, even part time or on a 1099. Then there is a fourth thing the law doesn’t control: what your clients and contracts ask for.',
+    sections: [
+      { h: 'The Florida rule in one line', grid: [
+        ['Not construction', 'Coverage is required once the business has four or more employees, full-time or part-time (section 440.02(20)(b)2, Florida Statutes). A true owner-only business outside construction usually isn’t required to carry it.'],
+        ['Construction', 'Coverage is required with one or more employees, and the Division counts owners who are corporate officers or LLC members. Owners in construction need either a policy or a certificate of election to be exempt.'],
+        ['Agriculture', 'Different thresholds apply to farm employers. Confirm with the Division of Workers’ Compensation if you farm.']
+      ] },
+      { h: 'How your business setup changes the answer', grid: [
+        ['Sole proprietor or partner', 'Outside construction, a sole proprietor or partner is not an employee unless they choose to be covered by filing a notice with the Division (sections 440.02(18)(c)1 and 440.05(2)). So you don’t count yourself toward the four.'],
+        ['Corporation officer', 'An officer who is paid for work in Florida is an employee under the law (section 440.02(18)(b)), and the Division counts officers toward the threshold. An officer can elect to be exempt. Outside construction there is no fee and no limit on how many corporate officers can be exempt.'],
+        ['LLC member', 'A member who owns at least 10 percent of the LLC is treated like a corporate officer (section 440.02(11)). Outside construction, up to 10 members of an LLC can elect to be exempt, and each must attest to at least 10 percent ownership.']
+      ] },
+      { h: 'The officer exemption, briefly', list: [
+        'You apply online with the Division of Workers’ Compensation. The company must be active with the Division of Corporations and you must be listed as an officer or member',
+        'You need a valid driver license or Florida ID and must complete the Division’s online tutorial',
+        'A certificate is valid for 2 years, and the Division sends a notice before it expires (section 440.05(6))',
+        'An exempt officer can’t collect workers’ comp benefits for their own injuries. Your health insurance may not cover a work injury either, so check before you rely on it',
+        'The exemption covers only the person named on it. It never covers an employee, a helper or a family member who works for you'
+      ], link: 'contractorExemptWc' },
+      { h: 'The helpers who change the count', p: [
+        'Most owner-only businesses aren’t really alone. A spouse who answers the phone, a part-time helper on busy weeks, a cousin paid in cash, a crew you pay on a 1099: each one can count as an employee. Part-time workers count the same as full-time.',
+        'Outside construction, a worker is treated as an independent contractor only if the facts support it. Florida’s test looks at things like whether the worker has their own business, tools and bank account, a federal tax ID, is paid as a business rather than an individual, and works for others too. Four of six factors must be met, and the person claiming independent contractor status has to prove it (section 440.02(18)(d)1). A 1099 by itself doesn’t decide it.',
+        'If the Division finds a business needed coverage and didn’t have it, it can issue a stop-work order and a penalty of twice the premium the business would have paid, looking back up to two years.'
+      ], link: 'cleaningBusiness' },
+      { h: 'When a client or contract asks for workers’ comp anyway', p: [
+        'Many property managers, general contractors, franchisors, facilities and government agencies require a workers’ comp certificate from every vendor, no matter the headcount. An exemption certificate may or may not satisfy them. Ask in writing before you buy anything.',
+        'If they insist on a policy, there are two common ways to get one for an owner-only business: a minimum-premium policy that keeps exempt owners excluded (sometimes called an “if any” policy), or revoking your exemption and covering yourself. Which one fits depends on your trade, your contract and whether you want your own injuries covered.'
+      ] },
+      { h: 'Need proof by a start date?', steps: [
+        ['Day 1', 'Send us the contract’s insurance page and the date proof is due, plus your entity type, what you do and everyone who helps you, including part-time and 1099 workers.'],
+        ['Day 1-2', 'We check whether Florida law requires coverage and what the contract requires, then put your coverage in front of our carriers. No prior policy or loss history is normal for a new business; it is quoted on what you do and your estimates.'],
+        ['When you accept a quote', 'The policy is bound once the application is signed and the down payment is made. Waiver of subrogation can be added if the contract asks for it and the insurer allows it.'],
+        ['Same day as binding', 'We issue the certificate to the client. If you hire later, tell us before the first day so the policy and estimate keep up.']
+      ], link: 'coiCertificateHolder' },
+      { h: 'How Coast & Marsh helps', p: [
+        'We are an independent Florida agency. We look at your setup and your contracts together, tell you plainly whether you need a policy, an exemption or nothing yet, and handle the certificate when a client asks. One contact for the policy and every certificate.'
+      ], link: 'newBusiness' }
+    ],
+    faqs: [
+      ['Does a one-person business in Florida need workers’ comp?', 'Outside construction, usually not by law. Coverage is required once a non-construction business has four or more employees, full-time or part-time. A client or contract can still require a policy.'],
+      ['Do I count myself toward the four employees?', 'It depends on your setup. A sole proprietor or partner outside construction is not an employee unless they elect coverage. Corporate officers and LLC members who own at least 10 percent are counted by the Division, and each can elect to be exempt.'],
+      ['Is there a fee for a non-construction exemption?', 'No. The Division charges no fee for a non-construction certificate of election to be exempt. Construction exemptions cost $50. Either kind is valid for 2 years.'],
+      ['Do 1099 workers count as employees?', 'They can. Outside construction, a worker is an independent contractor only if the facts meet Florida’s test, and the business claiming it has to prove it. A 1099 alone doesn’t settle it.'],
+      ['What happens if I needed coverage and didn’t have it?', 'The Division can issue a stop-work order and a penalty of twice the premium you would have paid, looking back up to two years.'],
+      ['My client wants a workers’ comp certificate but I have no employees. What now?', 'Ask whether an exemption certificate is acceptable. If not, a minimum-premium policy for an owner-only business, or a policy that covers you, can provide the certificate.']
+    ],
+    related: ['newBusiness', 'coiCertificateHolder', 'cleaningBusiness', 'startupNoHistory', 'contractorExemptWc'],
+    cta: { ...LOCAL_CTA, title: 'Not sure if you need workers’ comp?', text: 'Email your entity type, what you do and who helps you, plus any contract insurance page, or call or text 904-988-5026.' },
+    emailItems: [
+      'Business name and entity type (sole proprietor, LLC or corporation), and your business address',
+      'What you do, in a sentence or two, and whether any of it is construction work',
+      'Everyone who works in the business: owners, family, part-time and 1099 workers, and estimated payroll or amounts paid',
+      'Any exemption certificate you already hold',
+      'The insurance page of any contract or lease that asks for workers’ comp, and the date proof is due',
+      'Your current policy and expiration date, or “no policy yet”',
+      'Any prior claims, cancellations or non-renewals, or “new business, no history”'
+    ],
+    emailSubject: 'Owner-only workers’ comp question',
+    note: 'General information only, not legal advice, a quote or a coverage determination. Workers’ comp rules summarized here reflect sections 440.02 and 440.05, Florida Statutes (2026), and Division of Workers’ Compensation guidance as of January 2027. Confirm your own situation with the Division of Workers’ Compensation. Contract insurance requirements are set by your contract, not this page.'
   },
   privateClient: { path: '/private-client', title: 'Private client insurance for coastal Florida homes' },
   boatHub: { path: '/boat-insurance', title: 'Florida boat and yacht insurance' },
