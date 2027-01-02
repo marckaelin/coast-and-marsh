@@ -119,6 +119,7 @@ export default function PrivateClient() {
         <li><a href="/guides/insure-jewelry-watches-art-florida">How to insure jewelry, watches and art in Florida</a></li>
         <li><a href="/guides/rebuild-cost-replacement-cost-coastal-florida-home">Rebuild cost vs market value for coastal Florida homes</a></li>
         <li><a href="/guides/insure-boats-golf-carts-collections-with-florida-home">Insuring boats, golf carts and collections with the Florida home</a></li>
+        <li><a href="/guides/florida-condo-loss-assessment-coverage-special-assessments">Florida condo owners: loss assessment coverage and special assessments</a></li>
         <li><a href="/boat-insurance">Florida boat and yacht insurance</a></li>
       </ul>
 

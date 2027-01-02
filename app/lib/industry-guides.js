@@ -1215,7 +1215,7 @@ export const GUIDES = {
       ['Should I just go to Citizens?', 'Citizens can be an option, but it has eligibility rules, coverage limits and flood requirements, and you may be required to take a private offer if one is available within a set range of the Citizens premium. A higher-value home often needs a different market.'],
       ['Is a surplus lines policy safe?', 'Surplus lines insurers are regulated differently and are not backed by the Florida Insurance Guaranty Association. They can be the right fit for homes the standard market will not write. We explain the differences before you decide.']
     ],
-    related: ['privateFlood', 'privateValuables', 'privateRebuildCost', 'privateClient'],
+    related: ['privateFlood', 'privateCondoLossAssessment', 'privateRebuildCost', 'privateClient'],
     cta: PRIVATE_CTA,
     emailItems: EMAIL_QUOTE_PRIVATE_CLIENT,
     emailSubject: 'Home insurance non-renewal',
@@ -1256,7 +1256,7 @@ export const GUIDES = {
       ['Is there a waiting period on flood insurance?', 'Most new NFIP policies have a 30-day waiting period, with some exceptions. Private flood waiting periods vary, and insurers usually stop binding new coverage when a storm is approaching.'],
       ['Does flood insurance cover my pool, seawall or dock?', 'NFIP policies generally exclude them. Some private flood policies include limited coverage. Check the policy wording, and ask us to compare.']
     ],
-    related: ['privateNonRenewal', 'privateValuables', 'privateRebuildCost', 'privateClient'],
+    related: ['privateNonRenewal', 'privateCondoLossAssessment', 'privateRebuildCost', 'privateClient'],
     cta: PRIVATE_CTA,
     emailItems: EMAIL_QUOTE_PRIVATE_CLIENT,
     emailSubject: 'Flood insurance review',
@@ -1395,6 +1395,65 @@ export const GUIDES = {
     cta: PRIVATE_CTA,
     emailItems: EMAIL_QUOTE_PRIVATE_CLIENT,
     emailSubject: 'Boat, golf cart and collections review',
+    note: PRIVATE_NOTE
+  },
+  privateCondoLossAssessment: {
+    kind: 'article',
+    segment: 'personal',
+    group: 'private',
+    date: '2027-01-02',
+    parent: 'privateClient',
+    path: '/guides/florida-condo-loss-assessment-coverage-special-assessments',
+    eyebrow: 'PRIVATE CLIENT',
+    title: 'Florida Condo Owners: Loss Assessment Coverage and Special Assessments',
+    metaTitle: 'Florida Condo Loss Assessment Coverage Explained',
+    description: 'What a Florida condo unit owner policy pays when the association assesses owners: the $2,000 loss assessment minimum under Florida law, why structural reserve and milestone repair assessments are usually not covered, who insures what in the unit, and how to set your limits.',
+    lead: 'Florida condo owners are seeing larger assessments since the state’s condo safety laws added milestone inspections and structural reserve requirements. Your unit owner policy (often called an HO-6) can help with some assessments, but not most of the ones in the news. Coast & Marsh, an independent agency in Ponte Vedra Beach, reviews unit owner policies against the association’s master policy so owners know what they carry.',
+    sections: [
+      { h: 'Two very different kinds of assessment', grid: [
+        ['Assessment after an insured loss', 'The building is damaged by a covered cause, or the association is sued, and the master policy does not pay it all. The shortfall, such as the master policy deductible, is shared among owners. This is what loss assessment coverage on your unit owner policy is for.'],
+        ['Assessment for repairs, reserves or upgrades', 'Repairs found in a milestone inspection, underfunded reserves for the roof, structure or waterproofing, or planned upgrades. These come from wear, age and maintenance, not from a sudden covered loss, so unit owner policies generally do not pay them.']
+      ] },
+      { h: 'What Florida law requires in a unit owner policy', p: ['Under Florida law, a condo unit owner policy must include at least $2,000 of loss assessment coverage for all assessments from the same direct loss, with a deductible of no more than $250. It applies only if the loss is the type your own policy covers. The most it pays is the limit in effect the day before the loss, so raising the limit after a loss does not help with that loss. Many policies offer a higher limit, and the statutory minimum is small next to a master policy deductible on a larger building.'] },
+      { h: 'The condo safety laws and why assessments grew', p: ['After the 2021 Surfside collapse, Florida added milestone inspections and structural integrity reserve studies for condo buildings three habitable stories or higher. A milestone inspection is generally due by December 31 of the year the building turns 30, then every 10 years, and the local building department may set 25 years based on conditions such as closeness to salt water. The reserve study covers items like the roof, structure, fireproofing, plumbing, electrical, waterproofing, exterior painting, windows and exterior doors, and owners can no longer vote to waive or cut reserves for those items. The law lets associations fund them with regular assessments, special assessments, lines of credit or loans. Deadlines and relief options have changed more than once, so confirm your building’s status with the association and the DBPR Division of Florida Condominiums, Timeshares and Mobile Homes.'] },
+      { h: 'Who insures what in the unit', p: ['Florida law has the association insure the building under an adequate property policy. The master policy must exclude personal property inside the unit, and it also excludes these items when they are inside the unit and serve only that unit. Those are the owner’s to insure:'], list: [
+        'Floor, wall and ceiling coverings',
+        'Electrical fixtures, appliances, water heaters and water filters',
+        'Built-in cabinets and countertops',
+        'Window treatments, including blinds and hardware',
+        'Improvements you or a prior owner added that benefit only your unit',
+        'Your furniture, clothing and other belongings'
+      ] },
+      { h: 'Damage that starts in your unit', p: ['Under Florida law, master policy deductibles and damage above the master policy are generally a common expense shared by all owners. But if damage is caused by an owner’s, tenant’s or guest’s negligence, intentional act or failure to follow the condo rules, the cost not paid by insurance can be charged to that owner and collected as an assessment. A leaking water heater or washer hose that damages the unit below is a common example. The liability and building coverage on your unit owner policy is what responds, so the limits matter.'] },
+      { h: 'Setting your limits', list: [
+        'Ask the association for the master policy declarations, the deductibles and whether the policy insures to replacement cost',
+        'Compare the loss assessment limit on your policy to your share of the largest master policy deductible',
+        'Set building coverage for the interior items the master policy leaves to you, at today’s finish cost',
+        'Check personal property, loss of use and liability limits, and line liability up with any personal umbrella',
+        'If you rent the unit out, tell your agent: a rented unit often needs a different policy form',
+        'Read what your policy says about assessments from the association’s deductible, because wording differs by insurer'
+      ] },
+      { h: 'Coverage needed by a closing date', p: ['Lenders want proof of unit owner coverage before a condo closing, and many condo documents require it too. Start when you sign the contract: ask for the master policy declarations, the most recent milestone inspection and reserve study, and any special assessment already approved. A buyer with no prior Florida policy, or moving from out of state, can still be insured. It just takes a little more lead time.'] },
+      { h: 'How Coast & Marsh helps', p: ['We read the association’s master policy next to your unit owner policy, show where the gaps are, and put your unit owner coverage in front of our carriers with the loss assessment, building and liability limits set to your building. We look at the umbrella and any second home at the same time. We cannot promise availability or a lower price for any unit, and we cannot say whether a particular assessment will be covered until the insurer reviews it.'], link: 'privateClient' }
+    ],
+    faqs: [
+      ['Does my condo insurance pay special assessments?', 'Only some. Loss assessment coverage on a unit owner policy pays your share of assessments from a covered loss, such as the master policy deductible after covered damage. Assessments for milestone repairs, reserves or upgrades are generally not covered.'],
+      ['How much loss assessment coverage does Florida require?', 'Florida law requires at least $2,000 per direct loss on a unit owner policy, with a deductible of no more than $250, for losses of a type the policy covers. Higher limits are often available.'],
+      ['Can I raise my loss assessment limit after a storm or a lawsuit?', 'It will not help with that loss. Florida law caps the payment at the limit in effect the day before the loss.'],
+      ['What does the association’s master policy not cover in my unit?', 'Your belongings, and interior items that serve only your unit, such as floor and wall coverings, appliances, water heaters, cabinets, countertops and window treatments. Those are yours to insure.'],
+      ['Who pays if a leak from my unit damages the unit below?', 'If the damage came from negligence or a rules violation by you, your tenant or a guest, the uninsured cost can be charged to you as an assessment. Your unit owner policy’s liability and building coverage is what responds.']
+    ],
+    related: ['privateRebuildCost', 'privateFlood', 'privateNonRenewal', 'privateClient'],
+    cta: PRIVATE_CTA,
+    emailItems: [
+      'The condo building name, city, and how many stories the building has',
+      'Whether you live in the unit, use it seasonally or rent it out',
+      'Your closing date, or your current policy expiration date',
+      'The association’s master policy declarations and deductibles, if you have them',
+      'Any special assessment already approved, and the latest milestone inspection or reserve study, if you have them',
+      'Upgrades inside the unit, and any prior claims (or "no prior Florida policy")'
+    ],
+    emailSubject: 'Condo unit owner and loss assessment review',
     note: PRIVATE_NOTE
   },
   // ---------- Contractors ----------
